@@ -1,23 +1,13 @@
 {
-  "updated": "November 30, 2026 at 13:21 UTC",
+  "updated": "December 01, 2026 at 20:47 UTC",
   "top_stories": [
     {
-      "title": "MadApe phishing kit steals Microsoft 365 access without ever asking for a password",
-      "url": "https://www.helpnetsecurity.com/2026/11/30/madape-phishing-kit-microsoft-365-device-code/",
-      "source": "Help Net Security",
-      "date": "2026-11-30",
-      "summary": "A phishing kit named MadApe abuses Microsoft's Device Code authentication flow to gain access to Microsoft 365 accounts without capturing passwords, instead harvesting OAuth access and refresh tokens. Group-IB's threat intelligence team documented the previously unknown kit, which can grant operators access to victims' mailboxes and files if access controls permit token issuance.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/03083011/phishing-1500.webp",
-      "importance": 8,
-      "paywall": false
-    },
-    {
-      "title": "1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach",
-      "url": "https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html",
-      "source": "The Hacker News",
-      "date": "2026-11-26",
-      "summary": "1Password disclosed a security incident in which an attacker gained unauthorized access to its backend systems via a GitHub account breach, compromising some customer information. Customer password vaults and other stored secrets were confirmed to not have been accessed during the breach.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgbu9vulg5_P2PLmwCbF5nNRu8UujJDFNLLCGackgRWjz4lmkQcAom8TerCouyPh1pF8sgBAiJTwO7qAQN3kLVd-_0e7czxqhyphenhyphenUQuSG6WyCJvoNsI92X7tl1ukE6h8QDLmQBUBJaKBCyTYXjaGMUeaczy-sTIjMvDHdQjphWmWyCsUyIG4Y7WD4J2FoQfgY/s1600/1password.jpg",
+      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-01",
+      "summary": "Microsoft is rolling out new Entra ID defenses specifically designed to block automated fraud targeting accounts that use telephony-based multifactor authentication. The update addresses automated attack vectors against telephony-based MFA methods within the Entra ID platform.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/Microsoft-headpic.jpg",
       "importance": 8,
       "paywall": false
     },
@@ -26,7 +16,7 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
       "source": "Amazon.com",
       "date": "2026-11-29",
-      "summary": "AWS has launched the public preview of AWS IAM Credential Broker, a new service that enables applications and agents to access external systems such as Snowflake, Databricks, Salesforce, Azure, and GCP without requiring custom OAuth and credential handling implementations. The service centralizes cross-platform credential management within AWS IAM, reducing the need for teams to rebuild authentication flows for each third-party integration.",
+      "summary": "AWS has announced the public preview of AWS IAM Credential Broker, a new service that enables applications and agents to access external systems including Snowflake, Databricks, Salesforce, Azure, and GCP without custom OAuth and credential handling implementations. The service centralizes credential management and brokering across multi-cloud and SaaS environments directly through AWS IAM.",
       "image": null,
       "importance": 8,
       "paywall": false
@@ -36,50 +26,70 @@
       "url": "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/",
       "source": "InfoQ.com",
       "date": "2026-11-28",
-      "summary": "AWS introduced Account Access Manager, a new feature enabling centralized assignment of workforce users and groups to IAM roles across multiple accounts in an organization. The feature preserves custom trust policies and attribute-based access control (ABAC) configurations while improving individual identity attribution and auditability.",
+      "summary": "AWS introduced Account Access Manager, a new feature enabling centralized assignment of workforce users and groups to IAM roles across multiple accounts in an organization. The feature preserves custom trust policies and ABAC configurations while improving individual identity attribution and auditability.",
       "image": "https://res.infoq.com/news/2026/11/aws-centralized-workforce-access/en/headerimage/generatedHeaderImage-1794557351701.jpg",
       "importance": 8,
       "paywall": false
     },
     {
-      "title": "Attacker used 1Password employee’s GitHub account to copy customer records",
-      "url": "https://siliconangle.com/2026/11/25/attacker-used-1password-employees-github-account-to-copy-customer-records/",
-      "source": "SiliconANGLE News",
-      "date": "2026-11-25",
-      "summary": "1Password disclosed a security incident in which an attacker accessed a corporate GitHub account belonging to an employee and copied account records from a subset of customers. The breach involved an identity security company's own customer data, with the attacker leveraging compromised employee credentials to gain unauthorized access.",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/07/1password1.png",
-      "importance": 8,
+      "title": "Why the Service Desk Must Rethink Identity Verification",
+      "url": "https://www.bleepingcomputer.com/news/security/why-the-service-desk-must-rethink-identity-verification/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-01",
+      "summary": "Specops Software highlights how AI-powered voice cloning and deepfakes are undermining traditional identity verification methods used by IT service desks. The piece outlines recommendations for mandatory identity verification protocols and stronger account recovery controls to defend against impersonation attacks.",
+      "image": "https://www.bleepstatic.com/content/posts/2026/11/24/specops-vishing.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "New Google Authenticator update locks iOS 27 users out of accounts",
+      "url": "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "source": "Bleeping Computer",
+      "date": "2026-11-30",
+      "summary": "A Google Authenticator update is causing the app to crash on launch for iOS 27 users, blocking access to 2FA codes. The issue is preventing affected users from logging into accounts that rely on Google Authenticator for two-factor authentication.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2024/07/31/google-authenticator.jpg",
+      "importance": 7,
       "paywall": false
     }
   ],
   "news": [
     {
-      "title": "AI-powered React2Keys campaign steals secrets from 400 organizations",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
+      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
       "source": "Bleeping Computer",
-      "date": "2026-11-30",
-      "summary": "An AI-powered credential theft campaign called \"React2Keys\" has stolen over 50,000 credentials from 19,000 hosts across 400 organizations. The automated campaign targets authentication secrets, making it directly relevant to credential security and access management practices.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/30/keys.jpg",
+      "date": "2026-12-01",
+      "summary": "Fake applications disguised as two-factor authentication tools were distributed through the Microsoft Store between September and November, containing hidden backdoors. The malicious apps impersonated legitimate 2FA software to target users seeking authentication tools on Microsoft's official marketplace.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg",
       "importance": 6,
       "paywall": false
     },
     {
-      "title": "Boston Scientific hit by vishing attack impacting 177,789 people",
-      "url": "https://www.helpnetsecurity.com/2026/11/30/boston-scientific-data-breach-vishing/",
-      "source": "Help Net Security",
+      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+      "source": "The Hacker News",
+      "date": "2026-12-01",
+      "summary": "Hackers breached Canada's New Export Controls Online (NEXCOL) military export permit system, with unauthorized activity persisting for weeks before discovery. The Canadian government suspects AI-enabled tools were used in the attack, prompting Global Affairs Canada to take the system offline before restoring it.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
+      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "source": "The Hacker News",
       "date": "2026-11-30",
-      "summary": "Boston Scientific suffered a data breach affecting 177,789 people after attackers used a vishing (voice phishing) attack to gain unauthorized access to its cloud business applications. Personal and medical data was stolen, with the company discovering the breach on May 12, 2026, and subsequently activating incident response protocols.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/02152935/healthcare_breach-1500.webp",
+      "summary": "EasyDNS suffered a breach exposing customer-stored AWS access keys and easyMail password hashes, with confirmed unauthorized use of those keys reported by customers. The attacker gained access via an unauthorized login to easyDNS's own AWS account, compromising both credential storage and authentication data.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
       "importance": 6,
       "paywall": false
     },
     {
-      "title": "RuneScape maker Jagex confirms breach, resets authentication tokens",
-      "url": "https://www.helpnetsecurity.com/2026/11/30/runescape-disruption-data-breach/",
-      "source": "Help Net Security",
+      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
+      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "source": "The Hacker News",
       "date": "2026-11-30",
-      "summary": "Jagex, the developer of RuneScape, confirmed a data breach in which attackers may have accessed user email addresses, hashed passwords, and authenticator token information used for MFA. The company responded by resetting authentication tokens and stated that no payment details or other sensitive data were exposed.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/11/30115756/runescape.webp",
+      "summary": "This weekly security recap covers a 1Password breach alongside several other cybersecurity incidents including iPhone attacks and Drupal exploits. The 1Password breach is directly relevant to IAM professionals as it involves a major password management and identity security vendor.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
       "importance": 6,
       "paywall": false
     },
@@ -88,9 +98,49 @@
       "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
       "source": "The Hacker News",
       "date": "2026-11-30",
-      "summary": "A critical vulnerability in RabbitMQ's OAuth2 implementation allows unauthenticated users to generate privileged access tokens on affected deployments using the management plugin's OAuth2 login. Fixed versions 4.4.1 and 4.3.8 were released on November 16, addressing the flaw tracked as GHSA-cfvg-5q96-8mhm.",
+      "summary": "A critical vulnerability in RabbitMQ's OAuth2 implementation allows unauthenticated users to generate privileged access tokens on deployments using the management plugin's OAuth2 login feature. Fixed releases 4.4.1 and 4.3.8 were made available on November 16, with the flaw tracked as GHSA-cfvg-5q96-8mhm.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
       "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Norway's biggest universities resist an identity crisis made in America",
+      "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
+      "source": "Theregister.com",
+      "date": "2026-11-30",
+      "summary": "Norwegian universities NTNU and Oslo are resisting a government mandate to adopt a US-owned identity and access management system, citing concerns over costs, missing features, and data sovereignty. The dispute centers on institutional control over access systems and the implications of relying on US-owned infrastructure for managing university identity data.",
+      "image": "https://image.theregister.com/244169.webp?width=1200",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Two Breaches, One Day: How Secure Are the Keys in Your Management APIs?",
+      "url": "https://www.imperva.com/blog/two-breaches-one-day-how-secure-are-the-keys-in-your-management-apis/",
+      "source": "Imperva.com",
+      "date": "2026-11-29",
+      "summary": "Two security incidents occurring on the same day involved attackers targeting management APIs rather than data planes, exposing weaknesses in Cloud WAF and Azure API Management systems. The breaches highlight risks in API key management and access control mechanisms relevant to IAM and zero trust architectures.",
+      "image": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "authentik version/2026.11.0-rc3",
+      "url": "https://kitploit.com/en/posts/authentik-4bccc37061094f52",
+      "source": "Kitploit.com",
+      "date": "2026-11-29",
+      "summary": "Authentik released version 2026.11.0-rc3, a release candidate for the open-source identity provider platform. The release supports SSO protocols including SAML, OAuth2/OIDC, LDAP, and RADIUS for authentication and access management.",
+      "image": "https://assets.kitploit.com/production/public/tools/50747/f3ebbcd539b9e915df894173e2c1f8b932d85a067fe4aaa1a85dfe94e7ec8ab2-social-v1.webp",
+      "importance": 3,
+      "paywall": false
+    },
+    {
+      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-for-analytics-and-storage/",
+      "source": "Amazon.com",
+      "date": "2026-11-29",
+      "summary": "AWS has expanded Trusted Identity Propagation (TIP) support to additional services including Amazon SageMaker, AWS Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, MWAA Serverless, and Amazon S3 Access Grants for IAM federation. This extends the ability to propagate end-user identities through data analytics and storage services, enabling fine-grained, identity-aware access controls across the AWS data ecosystem.",
+      "image": null,
+      "importance": 7,
       "paywall": false
     },
     {
@@ -98,18 +148,8 @@
       "url": "https://www.helpnetsecurity.com/2026/11/29/week-in-review-exploited-microsoft-entra-connect-health-flaw-gl-inet-cloud-compromised/",
       "source": "Help Net Security",
       "date": "2026-11-29",
-      "summary": "A weekly security news roundup highlights an exploited flaw in Microsoft Entra Connect Health as one of the notable stories from the previous week. Microsoft Entra Connect Health is an IAM monitoring component used to track on-premises identity infrastructure synced with Azure Active Directory/Entra ID.",
+      "summary": "The week-in-review article highlights a recently exploited flaw in Microsoft Entra Connect Health as one of the notable security stories. Microsoft Entra Connect Health is a monitoring component tied to hybrid identity infrastructure, making vulnerabilities in it directly relevant to IAM environments.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2023/07/16184416/week-in-review2.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "College Board confirms data breach after unauthorized password changes",
-      "url": "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
-      "source": "Bleeping Computer",
-      "date": "2026-11-28",
-      "summary": "College Board confirmed a data breach in which threat actors gained unauthorized access to its account registration and financial aid application systems. The breach was detected when students reported unexpected password changes, indicating attackers had the ability to modify credentials within the platform.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/28/0_college-board-attack.jpg",
       "importance": 6,
       "paywall": false
     },
@@ -118,19 +158,9 @@
       "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
       "source": "The Hacker News",
       "date": "2026-11-28",
-      "summary": "pCloud Pass, a cross-platform password manager, confirmed it was targeted by a cyber attack that resulted in the exposure of user email addresses and unauthorized login attempts via unknown devices. The Swiss company stated the attack was contained, with a small number of user email addresses affected.",
+      "summary": "pCloud Pass, a cross-platform password manager, confirmed it was targeted by a cyber attack that resulted in exposure of user email addresses and unauthorized login attempts via unknown devices. The Swiss company stated the attack was contained, with a small number of user email addresses affected.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "pCloud confirms password manager hack after suspicious login alerts",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
-      "source": "Bleeping Computer",
-      "date": "2026-11-27",
-      "summary": "pCloud's password manager, pCloud Pass, suffered a cyberattack in which unauthorized devices accessed user accounts despite two-factor authentication (2FA) being enabled. Users reported receiving suspicious login alerts, raising concerns about the effectiveness of the MFA controls in place.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/27/pcloud-logo.jpg",
-      "importance": 7,
       "paywall": false
     },
     {
@@ -138,7 +168,7 @@
       "url": "https://biztoc.com/x/6d4cfd238d24f388",
       "source": "Biztoc.com",
       "date": "2026-11-27",
-      "summary": "Okta is set to report Q3 earnings on December 1, with analysts forecasting $0.93 EPS and $816.17M in revenue. Analysts covering the IAM vendor have revised their forecasts ahead of the earnings call and remain mostly bullish.",
+      "summary": "Okta is set to report Q3 earnings on December 1, with analysts forecasting $0.93 EPS and $816.17M in revenue. Analysts covering the IAM vendor have revised their forecasts ahead of the earnings call and remain mostly bullish on the stock.",
       "image": "https://cdn.biztoc.com/6d4cfd238d24f388_s.webp",
       "importance": 4,
       "paywall": false
@@ -148,7 +178,7 @@
       "url": "https://www.helpnetsecurity.com/2026/11/27/sailpoint-2027-ai-identity-security-predictions-report/",
       "source": "Help Net Security",
       "date": "2026-11-27",
-      "summary": "A forecast predicts that by 2027, enterprises will face increasing pressure from regulators, boards, and insurers to establish accountability frameworks for autonomous AI agents. The governance requirements will specifically address how organizations manage access privileges and control automated decision-making by AI agents.",
+      "summary": "A forecast predicts that by 2027, enterprises will face growing pressure from regulators, boards, and insurers to establish accountability for autonomous AI agents. The focus centers on how organizations govern automated decisions, manage access privileges, and prevent unauthorized actions by AI agents.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/10/22104948/predictions.webp",
       "importance": 7,
       "paywall": false
@@ -158,7 +188,7 @@
       "url": "https://www.bleepingcomputer.com/news/apple/fake-paid-expert-interviews-impersonate-brands-to-steal-google-logins/",
       "source": "BleepingComputer",
       "date": "2026-11-26",
-      "summary": "A phishing campaign called \"GoodGuys\" is actively stealing corporate Google and Okta credentials by impersonating major brands through fake paid expert interview and webinar invitations. The campaign specifically targets corporate identity credentials, making it directly relevant to organizations using Google Workspace and Okta for authentication.",
+      "summary": "A phishing campaign called \"GoodGuys\" is actively targeting corporate users by impersonating major brands like Google, Nvidia, Accenture, and SpaceX to steal Google and Okta credentials. The attack vector uses fake paid expert interview and webinar invitations as lures to harvest identity credentials.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/11/06/Phishing.jpg",
       "importance": 7,
       "paywall": false
@@ -168,7 +198,7 @@
       "url": "https://www.infosecurity-magazine.com/news/google-cloud-ai-agents-workspace/",
       "source": "Infosecurity Magazine",
       "date": "2026-11-26",
-      "summary": "Google Cloud is mandating that AI agents access Workspace services (Gmail, Google Drive, Docs) only through approved methods, specifically Workspace MCP servers or CLI. This represents an access control and authorization policy change governing how AI agents authenticate and interact with enterprise productivity services.",
+      "summary": "Google Cloud is implementing a requirement that AI agents access Workspace services (Gmail, Google Drive, Docs) only through approved methods, specifically Workspace MCP servers or command line interface. This policy change establishes controlled access pathways for AI agents connecting to enterprise productivity tools, introducing an authorization and access management layer for agentic AI interactions.",
       "image": "https://assets.infosecurity-magazine.com/webpage/og/443083c6-a8c0-4def-a533-3d960f4bc7ae.jpg",
       "importance": 6,
       "paywall": false
@@ -178,7 +208,7 @@
       "url": "https://www.infoq.com/news/2026/11/microsoft-ignite-2026-recap/",
       "source": "InfoQ.com",
       "date": "2026-11-26",
-      "summary": "Microsoft Ignite 2026 featured announcements extending agent identity and governance capabilities across Azure, Entra, and Defender platforms. The event included updates to agent identity controls and governance frameworks as part of Microsoft's broader Copilot and AI agent strategy.",
+      "summary": "Microsoft Ignite 2026 featured announcements extending agent identity and governance capabilities across Azure, Foundry, Entra, and Defender. The event highlighted Copilot positioning as a work operating system with associated identity and agent governance controls integrated into Microsoft Entra.",
       "image": "https://res.infoq.com/news/2026/11/microsoft-ignite-2026-recap/en/headerimage/generatedHeaderImage-1795605995597.jpg",
       "importance": 6,
       "paywall": false
@@ -188,7 +218,7 @@
       "url": "https://www.helpnetsecurity.com/2026/11/26/google-ai-agent-security-requirements/",
       "source": "Help Net Security",
       "date": "2026-11-26",
-      "summary": "Google has announced security controls for Google Workspace and Google Cloud requiring AI agents to use MCP (Model Context Protocol) or CLI access starting February 2027. The measures introduce dedicated authentication and authorization frameworks for autonomous AI agents accessing enterprise data and cloud infrastructure.",
+      "summary": "Google has announced that AI agents accessing Google Workspace and Google Cloud will be required to use MCP (Model Context Protocol) or CLI access starting February 2027. The security controls are designed to govern how autonomous AI agents authenticate and interact with enterprise data and cloud infrastructure.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/10114938/google-ai-robot.webp",
       "importance": 7,
       "paywall": false
@@ -198,109 +228,9 @@
       "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
       "source": "Dark Reading",
       "date": "2026-11-25",
-      "summary": "The article argues that bot detection has become ineffective as a primary security strategy. It advocates for applying privileged access management principles equally to human users and automated machine identities.",
+      "summary": "The article argues that bot detection has become ineffective as a security strategy. It advocates for applying privileged access management principles equally to human users and automated machine/bot accounts.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&quality=80&disable=upscale",
       "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Credential Remediation Is Slow When You Don’t Know What Will Break",
-      "url": "https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html",
-      "source": "The Hacker News",
-      "date": "2026-11-25",
-      "summary": "GitGuardian's State of Secrets Sprawl 2026 report found that over 64% of valid secrets discovered in 2022 remained active as of January 2026, due to teams' reluctance to revoke credentials without knowing the downstream impact. The report also highlights that validity-only triage approaches miss 46% of critical secrets, recommending impact-based prioritization that considers what a credential can access and whether it was publicly exposed.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEil06YVYkZZwt0a8nA97RyMZvYZEQIoZ7r9_YHMtjx5eWc7RNAB4ol6OWb7NIsJOpC0v4w11xynwGgR1SsTnArvWAF7yJseVMbQfoawpTPEKYDdmH6O5UrbIZgJ2Fz9MGBFC6kF95oLeubdwlrdVKaVTPz4kjrOCH0X1neixvpNSYHhotL5WuzdYM12tUo/s1600/GitGuardian.gif",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Com-Affiliated Hackers Hijack Cloud Accounts via Vishing for Data Theft and Extortion",
-      "url": "https://thehackernews.com/2026/11/com-affiliated-hackers-hijack-cloud.html",
-      "source": "The Hacker News",
-      "date": "2026-11-25",
-      "summary": "Palo Alto Networks Unit 42 has disclosed it tracked and responded to numerous waves of vishing (voice phishing) attacks by Com-affiliated threat actors since August 2026, resulting in cloud account hijacking, data theft, and extortion. The attacks targeted organizations in financial services, healthcare, legal services, and construction sectors across the U.S., U.K., and Australia, with threat actors using social engineering to compromise cloud accounts.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgoCQn2zL8-RpfdhDeb1Zmyn46vLk1s9lerpXtGlcMkN5IGF9nlhEejtwoOXwhznjS7JVrix_FeG_G6yJ6Jb8mI31CU4Mi2dndKvLp-4nG4wWsqMaBpI60HFIk5d8_5uIxj6XEjSt4sixJYkJN8Xeqs4OrgSzOPK48esNtXbQ_FgtVe67B_WZkfpuUSEiD7/s1600/vishing.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Secure agentic access to AWS with Enterprise-Managed Authorization",
-      "url": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
-      "source": "Amazon.com",
-      "date": "2026-11-25",
-      "summary": "AWS Sign-In is introducing Enterprise-Managed Authorization (EMA) using the Identity Assertion JWT Authorization Grant (ID-JAG) to authorize AI agents to access AWS MCP Server. The feature integrates with existing enterprise identity systems, extending OAuth-based authorization flows to support agentic AI workloads within AWS environments.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/25/Secure-Agentic-Access-to-AWS-4.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "What defenders need to know about ARTEX, the agentic AI framework threat actors abuse",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/",
-      "source": "Microsoft.com",
-      "date": "2026-11-25",
-      "summary": "The AI-powered penetration testing framework ARTEX is being abused by multiple threat actor groups including Storm-0940, Storm-3358, and others to accelerate network reconnaissance and credential attacks. The framework's capabilities directly target credential theft and access-related workflows, making it relevant to IAM and authentication security professionals.",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/11/ARTEX-featured.png",
-      "importance": 6,
-      "paywall": true
-    },
-    {
-      "title": "Planning for 99.99 percent availability with the Amazon Cognito Plus feature plan",
-      "url": "https://aws.amazon.com/blogs/security/planning-for-99-99-percent-availability-with-the-amazon-cognito-plus-feature-plan/",
-      "source": "Amazon.com",
-      "date": "2026-11-25",
-      "summary": "Amazon Cognito has introduced a Plus feature plan designed to support 99.99% availability for sign-in and access control workloads. The plan covers managed user directories, enterprise federation, and passwordless authentication methods including passkeys and one-time passwords.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/23/AWS-Security-Blog-99.99_-Hero-Image.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
-      "source": "Amazon.com",
-      "date": "2026-11-25",
-      "summary": "AWS has extended its Trusted Identity Propagation (TIP) feature to IAM federation and IAM Roles Anywhere, while also simplifying its implementation in IAM Identity Center. TIP carries human user or workload identity with requests to supported AWS services, enabling its use in IAM policy conditions for access control and originating identity attribution.",
-      "image": null,
-      "importance": 8,
-      "paywall": false
-    },
-    {
-      "title": "VMware vCenter Hit by Another Critical 9.8-Rated Auth Bypass Flaw After Zero-Day Exploitation",
-      "url": "https://thehackernews.com/2026/11/vmware-vcenter-hit-by-another-critical.html",
-      "source": "The Hacker News",
-      "date": "2026-11-24",
-      "summary": "Broadcom has released patches for 23 vulnerabilities across VMware products including ESXi, vCenter, Workstation, Fusion, and Avi Load Balancer. The most critical flaw, CVE-2026-123903 (CVSS 9.8), is an authentication bypass vulnerability residing in the VMware Directory Service (vmdir), which handles identity and directory services for vCenter environments.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0zpQTclLnhVQHphFdBZZ_hrxhsZvA5G50sGBz5qq1iOg2B1YLu8rE5e_HM1GZOE24SNpwexwst80NTKP7_Wwexq7EzIl-I7ykIXCtTGQjeZhBGVVuAgzxac5JwaquTQuMNRstBFo8JzMDyqgsNbM_KtxGF3wHPBIM9GfaclNu0OTPlpF5YhNvqoKKytAY/s1600/vmware-exploit.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "New Inception extortion gang launches large-scale vishing campaign",
-      "url": "https://www.bleepingcomputer.com/news/security/new-inception-extortion-gang-launches-large-scale-vishing-campaign/",
-      "source": "BleepingComputer",
-      "date": "2026-11-24",
-      "summary": "A new data extortion group called 'Inception' has launched a large-scale vishing (voice phishing) campaign targeting single sign-on (SSO) credentials across multiple global organizations. The campaign focuses on compromising SSO credentials as an entry point for data extortion operations.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/24/inception.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Delegate user access to AI agents with Amazon Cognito token exchange",
-      "url": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
-      "source": "Amazon.com",
-      "date": "2026-11-24",
-      "summary": "Amazon Cognito is introducing a token exchange capability that enables delegated user access for AI agents using OAuth 2.0. The feature allows applications to grant AI agents scoped access on behalf of users through standard token exchange flows with an authorization server.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/11/24/Token-Exchange-Image.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "New Inception Extortion Brand Tied to SSO Vishing Campaign",
-      "url": "https://www.infosecurity-magazine.com/news/inception-extortion-sso-vishing/",
-      "source": "Infosecurity Magazine",
-      "date": "2026-11-24",
-      "summary": "A new extortion group called Inception has been linked to an SSO vishing campaign targeting employee credentials. Okta and ReversingLabs collaborated to attribute the campaign, which uses social engineering via voice phishing to compromise SSO access.",
-      "image": "https://assets.infosecurity-magazine.com/webpage/og/2bd86c25-0229-486f-af2d-02ffae45d64f.jpg",
-      "importance": 8,
       "paywall": false
     },
     {
@@ -308,7 +238,7 @@
       "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
       "source": "Dark Reading",
       "date": "2026-11-23",
-      "summary": "CrowdStrike is reportedly pursuing a $44 billion acquisition of Zscaler, which would combine endpoint protection with zero-trust network security capabilities. The deal would unite two major cybersecurity platforms, with a focus on securing AI agents through integrated zero-trust architecture.",
+      "summary": "CrowdStrike is reportedly pursuing a $44 billion acquisition of Zscaler to combine endpoint protection with zero-trust network security. The deal would unite two major cybersecurity platforms, with a focus on securing AI agents through integrated zero-trust architecture.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltffaa274e5fcd829e/68386b0dd0a57a8348fa8ace/Zscaler_SundryPhotography_Alamy.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
@@ -318,7 +248,7 @@
       "url": "https://www.darkreading.com/identity-access-management-security/ai-agents-bring-enterprises-new-access-control-challenges",
       "source": "Dark Reading",
       "date": "2026-11-21",
-      "summary": "Security vendors are developing converging approaches across identity, runtime, and development controls to address access-control challenges for AI agents in enterprise environments. Vendors' approaches to keeping AI agents within their assigned authorization boundaries vary, leaving CISOs to evaluate competing solutions.",
+      "summary": "Security vendors are developing converging approaches across identity, runtime, and development controls to address access-control challenges for AI agents in enterprise environments. Vendors' approaches vary significantly, requiring CISOs to evaluate differing solutions for keeping AI agents within their authorized scope of action.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt64d615142d7be882/6882572f618f869f048e5227/Agentic_AI_(1800)_Pattara_Alamy.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
@@ -328,9 +258,19 @@
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "source": "Krebs on Security",
       "date": "2026-11-10",
-      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities, including 63 critical flaws. The update includes a zero-day vulnerability in Microsoft Outlook, alongside security updates from Adobe, Apple, Google, and Mozilla.",
+      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities across Windows and supported software, including 63 critical flaws. Among the vulnerabilities patched is a zero-day in Microsoft Outlook, alongside updates from Adobe, Apple, Google, and Mozilla.",
       "image": null,
       "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "Microsoft Patches More Than 1,400 Security Flaws",
+      "url": "https://krebsonsecurity.com/2026/10/microsoft-patches-more-than-1400-security-flaws/",
+      "source": "Krebs on Security",
+      "date": "2026-10-13",
+      "summary": "Microsoft released a patch update addressing more than 1,400 security vulnerabilities across Windows and other software products. This exceeds the previous record of approximately 1,000 fixes issued in September, which itself was roughly ten times the typical monthly volume.",
+      "image": null,
+      "importance": 4,
       "paywall": false
     }
   ]
