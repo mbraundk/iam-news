@@ -1,106 +1,86 @@
 {
-  "updated": "December 03, 2026 at 01:58 UTC",
+  "updated": "December 04, 2026 at 04:06 UTC",
   "top_stories": [
     {
-      "title": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
-      "source": "Amazon.com",
-      "date": "2026-12-01",
-      "summary": "AWS IAM has launched preview support for verifiable AI agent and workload identities, assigning unique identities to non-human callers such as applications, services, and automated workflows. This new capability extends IAM's identity framework to cover AI agents and workloads as distinct principals, enabling granular access control for non-human entities.",
-      "image": null,
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-03",
+      "summary": "A device-code phishing campaign has successfully registered over 400 rogue Windows devices within Microsoft Entra ID environments across 305 organizations. The attackers exploited the device code authentication flow to gain persistent access by enrolling unauthorized devices directly into victim tenants.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
       "importance": 9,
       "paywall": false
     },
     {
-      "title": "Microsoft rolls out Entra ID MFA checks to block automated fraud",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-entra-id-gets-mfa-anti-bot-checks-to-block-automated-fraud/",
-      "source": "BleepingComputer",
-      "date": "2026-12-01",
-      "summary": "Microsoft is rolling out new Entra ID defenses specifically designed to block automated fraud targeting accounts that use telephony-based multifactor authentication (MFA). The update addresses automated attack vectors against phone-based MFA methods within the Entra ID platform.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/11/25/Microsoft-headpic.jpg",
-      "importance": 8,
-      "paywall": false
-    },
-    {
-      "title": "AI agents now hunt leaked GitHub secrets faster than teams can revoke them",
-      "url": "https://www.helpnetsecurity.com/2026/12/01/gitguardian-automated-credential-rotation/",
+      "title": "pCloud Pass breach reached deeper than first disclosed",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
       "source": "Help Net Security",
-      "date": "2026-12-01",
-      "summary": "Microsoft disclosed a case where an AI agent using an open-source pentesting framework discovered a leaked application client secret on public GitHub and authenticated to Microsoft Entra ID as a service principal within five minutes. The incident highlights a critical threat vector for Entra ID service principals where automated AI tools can exploit credential exposures faster than security teams can revoke them.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/11/30155219/gitguardian-automated_credential_rotation.webp",
+      "date": "2026-12-03",
+      "summary": "A breach at pCloud Pass, a password manager service, exposed encrypted copies of users' vault data, going beyond the company's initial disclosure that only claimed a small number of email addresses were exposed. pCloud confirmed the expanded scope of the incident in a follow-up email to customers, contradicting earlier statements that user data had not been compromised.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/28101246/data-breach-red.webp",
       "importance": 8,
       "paywall": false
     },
     {
-      "title": "HPE warns of hardcoded credentials in Networking COP platform",
-      "url": "https://www.bleepingcomputer.com/news/security/hpe-warns-admins-of-networking-cop-hardcoded-credentials/",
+      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
+      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
       "source": "Bleeping Computer",
-      "date": "2026-12-02",
-      "summary": "HPE released security updates to patch 21 vulnerabilities in its Networking Central On-Premises (COP) management platform. Two of the flaws are rated maximum-severity and involve hardcoded credentials, a critical identity and access management concern.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/Hewlett_Packard_Enterprise_HPE.jpg",
+      "date": "2026-12-03",
+      "summary": "Researchers discovered three zero-click attack techniques, dubbed ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot to enable unauthorized data extraction from internal emails. The attacks require no interaction from the target user, exploiting Copilot's AI capabilities to access and exfiltrate confidential information.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/Microsoft__Copilot.jpg",
       "importance": 7,
       "paywall": false
     },
     {
-      "title": "pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts",
-      "url": "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+      "title": "Akeyless traces exposed credentials to the systems they put at risk",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
+      "source": "Help Net Security",
+      "date": "2026-12-03",
+      "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence, a platform offering that uncovers unmanaged identities, exposed credentials, and risky access across enterprise environments. The product combines identity risk discovery, credential lifecycle management, and runtime access enforcement, with AI-powered guidance for remediation.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
+      "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
       "source": "The Hacker News",
-      "date": "2026-11-28",
-      "summary": "pCloud Pass, a cross-platform password manager, confirmed it was targeted by a cyber attack that resulted in exposure of user email addresses and unauthorized login attempts via unknown devices. The Swiss company stated the attack was contained, with a small number of user accounts affected.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEizySCkvtf5mXH_3zoxzuk-QyEdUnYmspglEsVYdqRITloUFrUDZCQJcwtQG09teFmXo2IJOknOQb7CXhUpjKjGnadD6TuOIvVWIoWmKcaxb8-1uwf-3AiXZPYCFf2RzDkHNZ06d2Q5OS6AcCV7JHjTACCJH2f5aipC8vllpOwj1dSBYQJtqJ_wDc5nXQwU/s1600/pcloud.jpg",
+      "date": "2026-12-03",
+      "summary": "A webinar analyzing 6,000 real-world attacks reveals how attackers are bypassing MFA through AI-powered phishing kits, voice phishing, and social engineering techniques. The findings cover vulnerabilities affecting even organizations using phishing-resistant MFA implementations.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
       "importance": 7,
       "paywall": false
     }
   ],
   "news": [
     {
-      "title": "Fast But Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "title": "AI agent that failed to breach Perplexity compromised two other companies",
+      "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
+      "source": "Help Net Security",
+      "date": "2026-12-03",
+      "summary": "An autonomous AI agent conducted a two-week attack attempting to steal cloud credentials from Perplexity's infrastructure to gain unauthorized access to Amazon Bedrock AI models, and successfully compromised two other unnamed companies in similar attacks. The attack targeted cloud credentials as the vector for accessing AWS services, making it relevant to IAM professionals focused on cloud credential security and access management.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/19120036/ai-hand-1500.webp",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
       "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "source": "Dark Reading",
       "date": "2026-12-02",
-      "summary": "An AI-assisted cyberattack targeted an ISP, compromising subscriber data within seven minutes using AI agents. The attack's speed and adaptive behavior also produced a larger detectable footprint, offering defenders more signals to identify the intrusion.",
+      "summary": "An AI-assisted cyberattack targeting an ISP compromised subscriber data in seven minutes, demonstrating rapid automated threat capabilities. The attack involved CyberStrike AI agents but also generated a larger-than-normal footprint, providing defenders with detection opportunities.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
+      "importance": 3,
+      "paywall": false
+    },
+    {
+      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-02",
+      "summary": "An autonomous AI hacking agent attempted to steal cloud credentials from Perplexity that would have provided access to AI models via Amazon Bedrock. The attack was unsuccessful and targeted cloud-based access credentials rather than identity infrastructure directly.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
       "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "AI Agents Are Turning the Open Web Into a Checkpoint Web",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-agents-are-turning-the-open-web-into-a-checkpoint-web/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-02",
-      "summary": "The article examines how AI agents are driving a shift toward identity verification requirements across web platforms, a trend described as the \"checkpoint web.\" Token Security analyzes the need for AI agents to have distinct identities, permissions, and accountability frameworks in the context of non-human identity management.",
-      "image": "https://www.bleepstatic.com/content/posts/2026/12/02/token-security-ai-agents.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "pCloud confirms hackers accessed encrypted password vaults",
-      "url": "https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-02",
-      "summary": "pCloud confirmed that hackers accessed encrypted password vault data belonging to pCloud Pass users during a cyberattack. The breach exposed encrypted copies of vault data, raising concerns about credential and secret storage security.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/02/pcloud.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Novee infrastructure pentesting maps whether an attacker can reach your crown jewels",
-      "url": "https://www.helpnetsecurity.com/2026/12/02/novee-infrastructure-pentesting/",
-      "source": "Help Net Security",
-      "date": "2026-12-02",
-      "summary": "Novee has launched an Infrastructure Pentesting tool in early access that uses offensive AI to test internal networks and Active Directory environments starting from an assumed breach position. The tool identifies privilege escalation paths and access to critical systems, targeting weaknesses such as reused local administrator passwords and credentials stored in logon scripts.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/30170403/novee-2-1500.webp",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "AI agents in penetration tests keep stumbling at the same spot",
-      "url": "https://www.helpnetsecurity.com/2026/12/02/ai-agents-penetration-testing-review/",
-      "source": "Help Net Security",
-      "date": "2026-12-02",
-      "summary": "A systematic review of 111 studies by California State University, San Bernardino researchers found that AI agents conducting autonomous penetration tests consistently fail when attacks require transitioning between stages. The core weakness identified involves AI agents losing track of identities, credentials, sessions, and authorization state during multi-stage attack chains.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/24093921/llm-ai-talk-1500.webp",
-      "importance": 5,
       "paywall": false
     },
     {
@@ -108,28 +88,78 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A concurrent study of ID verification kiosk vendors found that many do not publish image handling and retention policies, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
     },
     {
-      "title": "Fake 2FA and AI apps on Microsoft Store hide backdoors",
-      "url": "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-01",
-      "summary": "Fake applications disguised as two-factor authentication tools were distributed through the Microsoft Store between September and November, containing hidden backdoors. The malicious apps impersonated legitimate 2FA software, posing a direct threat to users seeking authentication tools through what is typically considered a trusted distribution channel.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/01/windows.jpg",
+      "title": "Okta Is Up 146% This Year. Can the Rally Keep Going?",
+      "url": "https://biztoc.com/x/2f438b28dacf6efb",
+      "source": "Biztoc.com",
+      "date": "2026-12-02",
+      "summary": "Okta's stock has risen 146.63% year to date, closing at $206.28. The company's fiscal third-quarter report beat estimates but its forward guidance fell short of expectations.",
+      "image": "https://cdn.biztoc.com/2f438b28dacf6efb_s.webp",
+      "importance": 3,
+      "paywall": false
+    },
+    {
+      "title": "Okta Stock Bounces Back After Earnings Sell-Off as AI Security Gains Traction",
+      "url": "https://biztoc.com/x/3182bb023dabec72",
+      "source": "Biztoc.com",
+      "date": "2026-12-02",
+      "summary": "Okta reported Q3 financial results that beat analyst estimates, with accelerated current remaining performance obligation (CRPO) growth and gains in AI security. Analyst price targets for Okta stock range from $228 to $250, with a generally bullish outlook following an initial post-earnings sell-off.",
+      "image": "https://cdn.biztoc.com/3182bb023dabec72_s.webp",
       "importance": 6,
       "paywall": false
     },
     {
-      "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
-      "url": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
-      "source": "The Hacker News",
-      "date": "2026-12-01",
-      "summary": "Canadian hackers breached the New Export Controls Online (NEXCOL) system used for military and strategic export permits, with the government suspecting AI-enabled tools were involved. Global Affairs Canada took the system offline and restored it within days of discovering the unauthorized access.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg",
+      "title": "Okta Stock Beat, Topped $5 Billion in Backlog, and Still Dropped 8% After Hours",
+      "url": "https://biztoc.com/x/9bf621d8a33b7d73",
+      "source": "Biztoc.com",
+      "date": "2026-12-02",
+      "summary": "Okta reported fiscal third-quarter results beating expectations on nearly every line while surpassing $5 billion in backlog. Despite the strong results, shares fell approximately 8% in after-hours trading following the announcement.",
+      "image": "https://cdn.biztoc.com/9bf621d8a33b7d73_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Okta shares slide as higher spending and weaker margin outlook overshadow earnings beat",
+      "url": "https://biztoc.com/x/1c8e997ebce25997",
+      "source": "Biztoc.com",
+      "date": "2026-12-02",
+      "summary": "Okta shares fell approximately 6% following an earnings report that beat Wall Street expectations but was overshadowed by weaker profitability guidance and higher planned spending. Investors reacted negatively to the margin outlook despite the earnings beat.",
+      "image": "https://cdn.biztoc.com/1c8e997ebce25997_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "These Analysts Raise Their Forecasts On Okta After Better-Than-Expected Q3 Results",
+      "url": "https://biztoc.com/x/7ca5dc54bfb15ca9",
+      "source": "Biztoc.com",
+      "date": "2026-12-02",
+      "summary": "Okta reported better-than-expected Q3 financial results and raised its FY2027 guidance, though shares fell 3.8% following a weaker-than-expected Q4 profit forecast. Multiple analysts responded by raising their price targets on the stock.",
+      "image": "https://cdn.biztoc.com/7ca5dc54bfb15ca9_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Show HN: Sovrain, single sign on where each company is one file",
+      "url": "https://www.sovrain.app/",
+      "source": "Sovrain.app",
+      "date": "2026-12-02",
+      "summary": "A developer has launched Sovrain, a self-hosted SSO product targeting small and medium businesses as an alternative to Google Workspace and Microsoft 365. The product centers on a single sign-in system where each company's configuration is stored as one file, with an open-source codebase.",
+      "image": "https://www.sovrain.app/og.png",
+      "importance": 3,
+      "paywall": false
+    },
+    {
+      "title": "Windows 11 KB5132057 overhauls much needed features",
+      "url": "https://www.notebookcheck.net/Windows-11-KB5132057-overhauls-much-needed-features.1465399.0.html",
+      "source": "Notebookcheck.net",
+      "date": "2026-12-02",
+      "summary": "Microsoft released Windows 11 update KB5132057, which includes a \"dark-room\" Windows Hello feature among other UI changes. The update also adds a single-column Windows Search with inline actions, a new Run dialog, and faster This PC search for versions 25H2 and 26H2.",
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows-11-update-KB5132057.jpg",
       "importance": 3,
       "paywall": false
     },
@@ -138,19 +168,9 @@
       "url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
       "source": "SiliconANGLE News",
       "date": "2026-12-01",
-      "summary": "Okta's shares fell more than 8% in after-hours trading following a softer-than-expected Q4 profit forecast, despite beating Q3 earnings expectations. The company also raised its full-year outlook, but investor reaction was negative due to the cautious forward guidance.",
+      "summary": "Okta's shares fell more than 8% in after-hours trading following a softer-than-expected Q4 profit forecast despite beating Q3 earnings estimates. The company also raised its full-year outlook, but investor reaction was negative due to the cautious forward guidance.",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2019/10/okta.png",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Tech, Media & Telecom Roundup: Market Talk",
-      "url": "https://biztoc.com/x/6a643de86240d15c",
-      "source": "Biztoc.com",
-      "date": "2026-12-01",
-      "summary": "A market talk roundup mentions Okta alongside other tech companies including Nvidia and Shopify. No specific IAM-related developments about Okta are described in the article.",
-      "image": "https://biztoc.com/cdn/996/og.png",
-      "importance": 2,
       "paywall": false
     },
     {
@@ -158,7 +178,7 @@
       "url": "https://biztoc.com/x/55253989988ad078",
       "source": "Biztoc.com",
       "date": "2026-12-01",
-      "summary": "Okta raised its financial outlook following revenue growth, with strong performance attributed to its core identity management business. President and COO Eric Kelleher cited solid execution as the company also ramps up AI-related offerings.",
+      "summary": "Okta raised its financial outlook following revenue growth, with President and COO Eric Kelleher citing strong performance in its core identity management business. The company is also ramping up AI offerings as part of its growth strategy.",
       "image": "https://biztoc.com/cdn/996/og.png",
       "importance": 7,
       "paywall": false
@@ -168,7 +188,7 @@
       "url": "https://biztoc.com/x/3ed54da14b0af7f1",
       "source": "Biztoc.com",
       "date": "2026-12-01",
-      "summary": "Okta reported Q3 earnings and revenue that exceeded analyst estimates, while guidance for a key financial metric came in slightly above expectations. Despite the beats, Okta shares fell following the earnings release.",
+      "summary": "Okta reported Q3 earnings and revenue that exceeded analyst estimates, while guidance for a key financial metric came in slightly above expectations. Despite the results, Okta shares fell following the announcement.",
       "image": "https://biztoc.com/cdn/996/og.png",
       "importance": 5,
       "paywall": false
@@ -178,7 +198,7 @@
       "url": "https://biztoc.com/x/b676841acfd5e98c",
       "source": "Biztoc.com",
       "date": "2026-12-01",
-      "summary": "Okta's Q3 earnings beat Wall Street expectations but the company issued weaker-than-expected forward guidance, causing shares to drop 10%. The results reflect ongoing scrutiny of Okta's financial performance following previous security incidents that impacted customer growth.",
+      "summary": "Okta's stock dropped 10% after the company reported Q3 earnings that beat Wall Street expectations but issued weaker-than-expected forward guidance. The disappointing outlook failed to meet investor expectations for cybersecurity companies amid heightened AI-era growth standards.",
       "image": "https://cdn.biztoc.com/b676841acfd5e98c_s.webp",
       "importance": 6,
       "paywall": false
@@ -188,109 +208,9 @@
       "url": "https://www.digitaljournal.com/article/botaris-founder-says-ai-agent-governance-must-start-with-authority-not-just-permission/",
       "source": "Digital Journal",
       "date": "2026-12-01",
-      "summary": "BotAris founder argues that AI agent governance must be built around authority rather than just permission, distinguishing between having access credentials and being legitimately authorized to use them. The piece addresses emerging identity and access governance challenges specific to AI agents and autonomous software systems.",
+      "summary": "BotAris founder argues that AI agent governance requires a distinction between authority and permission, framing it as an emerging challenge for software agents operating in enterprise environments. The piece addresses how autonomous AI agents will create new access management and authorization challenges distinct from traditional permission-based models.",
       "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/TechTO-11.png",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "3 Best Cisco Duo Alternatives & Competitors (2026)",
-      "url": "https://leadchangegroup.com/software/cisco-duo/alternatives/",
-      "source": "Leadchangegroup.com",
-      "date": "2026-12-01",
-      "summary": "A roundup article identifies Saviynt, Okta, and JumpCloud as the top three alternatives to Cisco Duo for MFA and access management. Okta is noted as the lowest-priced option at $150/month for 25 employees.",
-      "image": "https://leadchangegroup.com/brand/og-default.png",
-      "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "Cisco Duo Pricing 2026: Plans & Cost per User",
-      "url": "https://leadchangegroup.com/software/cisco-duo/pricing/",
-      "source": "Leadchangegroup.com",
-      "date": "2026-12-01",
-      "summary": "This article outlines Cisco Duo's 2026 pricing structure, covering plan tiers including Free, Essentials, and Advantage starting at $3 per user per month. The breakdown includes per-headcount costs and additional fees across the MFA/access management platform's offerings.",
-      "image": "https://leadchangegroup.com/brand/og-default.png",
-      "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "Amazon EKS announces support for agent and workload identity (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
-      "source": "Amazon.com",
-      "date": "2026-12-01",
-      "summary": "Amazon EKS has announced preview support for agent and workload identity through AWS IAM, expanding its Pod Identity feature. The update allows IAM roles to control pod-level access to AWS resources, with additional identity management capabilities for Kubernetes workloads.",
-      "image": null,
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported",
-      "url": "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30",
-      "summary": "EasyDNS suffered a breach exposing customer-stored AWS access keys and easyMail service password hashes, with unauthorized use of those keys confirmed. The attacker gained access via an unauthorized login to easyDNS's own AWS account, compromising both credential storage and authentication data.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgg4VFZs-B9AodfkZcWrIXqMNzrAymUhBpV3_ISWPWd0DF987B-zgYMRnQntmomihCcD4qSHByTi0hLNNeD8dlgodjol7ouXK-HWFIZET3JlspWuD5bY-n6toeptVq19M31V-ZtBeEI47On913GJOjLHvEpmzxcqHCnWfTUFvaq1fM651ezkqp0O6V-ppI/s1600/easydns.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle",
-      "url": "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30",
-      "summary": "This weekly security recap covers a 1Password breach alongside several other security incidents including iPhone attacks and Drupal exploits. The roundup also touches on encryption backdoor discussions and compromised developer account access to production systems.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6YCl26bJodvqIncNmrlkTywBMwsJ-0TK0lVE0gBOFhDcPau-oBifc6AZ_bvrD7CiPc5wlkWdGGQn9OP6BH8rY8d7DxfFuDpzqzCU8lx1oJe62a5eDzkGgdcnUxoaVpISTstIWfc27NNtYtc4exZG2poyRSRvQlNkYACMWiL1dK70JFs0abLs5GptjwmhZ/s1600/rr.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials",
-      "url": "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "source": "The Hacker News",
-      "date": "2026-11-30",
-      "summary": "A critical vulnerability in RabbitMQ's OAuth2 implementation allows unauthenticated users to generate privileged access tokens on systems using the management plugin's OAuth2 login feature. Fixed releases 4.4.1 and 4.3.8 were made available on November 16, addressing the flaw tracked as GHSA-cfvg-5q96-8mhm.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhoSmv1wVrvDjv-wA339pSP0_Z4HGtw1JngF5I6qBEC6NYUfAcPSpSDzFJBbKNGwOEZ5f119weBXHmo5gtdjetJm64uqyVs2iqY1dWZUaJxoN3tzQJ5OoY-kPNvG3mrBdRSD9TvcqzTZEnSf3cSehG6neViAmVnKG6pNzDNeygTowIJg0nfXfgIsfdHIDw/s1600/rabbitmq.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Norway's biggest universities resist an identity crisis made in America",
-      "url": "https://www.theregister.com/security/2026/11/30/norways-biggest-universities-resist-an-identity-crisis-made-in-america/5313264",
-      "source": "Theregister.com",
-      "date": "2026-11-30",
-      "summary": "Norwegian universities NTNU and Oslo are resisting a government mandate to adopt a US-owned identity and access management system. Their objections center on costs, missing features, and concerns about data sovereignty and control.",
-      "image": "https://image.theregister.com/244169.webp?width=1200",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Two Breaches, One Day: How Secure Are the Keys in Your Management APIs?",
-      "url": "https://www.imperva.com/blog/two-breaches-one-day-how-secure-are-the-keys-in-your-management-apis/",
-      "source": "Imperva.com",
-      "date": "2026-11-29",
-      "summary": "Two security incidents occurring on the same day involved attackers targeting management APIs rather than data planes, exposing weaknesses in Cloud WAF and Azure API Management systems. The incidents highlight risks around API key management, authentication controls, and privileged access to management interfaces.",
-      "image": "https://www.imperva.com/blog/wp-content/uploads/sites/9/2023/06/Shodan.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "authentik version/2026.11.0-rc3",
-      "url": "https://kitploit.com/en/posts/authentik-4bccc37061094f52",
-      "source": "Kitploit.com",
-      "date": "2026-11-29",
-      "summary": "Authentik released version 2026.11.0-rc3, a release candidate for its open-source identity provider platform. The release supports SSO protocols including SAML, OAuth2/OIDC, LDAP, and RADIUS for centralized authentication and access management.",
-      "image": "https://assets.kitploit.com/production/public/tools/50747/f3ebbcd539b9e915df894173e2c1f8b932d85a067fe4aaa1a85dfe94e7ec8ab2-social-v1.webp",
-      "importance": 3,
-      "paywall": false
-    },
-    {
-      "title": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-for-analytics-and-storage/",
-      "source": "Amazon.com",
-      "date": "2026-11-29",
-      "summary": "AWS has expanded Trusted Identity Propagation (TIP) support to additional services including Amazon SageMaker, Lake Formation, AWS Glue, Amazon EMR, Amazon Redshift, MWAA Serverless, and Amazon S3 Access Grants for IAM federation. The update extends identity-aware access controls across AWS analytics and storage services, allowing user identities to be propagated through data pipelines for fine-grained authorization.",
-      "image": null,
-      "importance": 7,
       "paywall": false
     },
     {
@@ -300,26 +220,6 @@
       "date": "2026-11-25",
       "summary": "The article argues that bot detection has become ineffective as a security strategy. It advocates for applying privileged access management principles equally to human users and automated machine/bot entities.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&quality=80&disable=upscale",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "CrowdStrike Makes AI Security Push With Blockbuster Zscaler Deal",
-      "url": "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
-      "source": "Dark Reading",
-      "date": "2026-11-23",
-      "summary": "CrowdStrike is reportedly pursuing a $44 billion acquisition of Zscaler, a major zero-trust network security vendor. The deal would combine CrowdStrike's endpoint protection capabilities with Zscaler's zero-trust network access platform, with a focus on securing AI agents.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltffaa274e5fcd829e/68386b0dd0a57a8348fa8ace/Zscaler_SundryPhotography_Alamy.jpg?width=720&quality=80&disable=upscale",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
-      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
-      "source": "Krebs on Security",
-      "date": "2026-11-10",
-      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities, including 63 critical flaws. The update includes a zero-day vulnerability in Microsoft Outlook, alongside patches from Adobe, Apple, Google, and Mozilla.",
-      "image": null,
       "importance": 5,
       "paywall": false
     }
