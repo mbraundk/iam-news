@@ -1,44 +1,34 @@
 {
-  "updated": "December 04, 2026 at 04:06 UTC",
+  "updated": "December 05, 2026 at 11:44 UTC",
   "top_stories": [
     {
-      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
-      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-03",
-      "summary": "A device-code phishing campaign has successfully registered over 400 rogue Windows devices within Microsoft Entra ID environments across 305 organizations. The attackers exploited the device code authentication flow to gain persistent access by enrolling unauthorized devices directly into victim tenants.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
+      "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+      "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+      "source": "Help Net Security",
+      "date": "2026-12-04",
+      "summary": "A device code phishing campaign successfully registered 468 attacker-controlled Windows devices within Microsoft Entra ID tenants belonging to 305 organizations, as reported by Huntress. The rogue devices, registered in November, were linked to 326 user identities and exploited Microsoft's device code sign-in flow—designed for input-limited devices like smart TVs and printers—to gain unauthorized access.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/04/18125728/phishing-3-1500.webp",
       "importance": 9,
       "paywall": false
     },
     {
-      "title": "pCloud Pass breach reached deeper than first disclosed",
-      "url": "https://www.helpnetsecurity.com/2026/12/03/pcloud-pass-breach-encrypted-vault-data/",
-      "source": "Help Net Security",
-      "date": "2026-12-03",
-      "summary": "A breach at pCloud Pass, a password manager service, exposed encrypted copies of users' vault data, going beyond the company's initial disclosure that only claimed a small number of email addresses were exposed. pCloud confirmed the expanded scope of the incident in a follow-up email to customers, contradicting earlier statements that user data had not been compromised.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/28101246/data-breach-red.webp",
-      "importance": 8,
+      "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
+      "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-05",
+      "summary": "CISA added three critical vulnerabilities affecting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities catalog due to active exploitation. Federal agencies have been given until December 7, 2026, to patch the flaws, including CVE-2026-80325 with a CVSS score of 9.3.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgJHtrZ34R5gZH2s3YhEhnJjtm0f-ReoFEdQyikh2JamXW-nbW_HBSFfBiiqXWZZxnF0gVLOxCmr-21hv21UCpYaP_Vq8F1ORrHmnZka5rmvJU8kqVySq9-fYtKNBZKRDmfqdHQY8YGzWicMyRSon0zqoGVYuvLVW8oNNaiy-3jL4OCPv5sStpq7JRGu2rs/s1600/cisaa.png",
+      "importance": 9,
       "paywall": false
     },
     {
-      "title": "Zero-Click attacks in Microsoft 365 Copilot enabled data theft",
-      "url": "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
-      "source": "Bleeping Computer",
+      "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
+      "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "source": "BleepingComputer",
       "date": "2026-12-03",
-      "summary": "Researchers discovered three zero-click attack techniques, dubbed ReLeak, that bypass prompt injection protections in Microsoft 365 Copilot to enable unauthorized data extraction from internal emails. The attacks require no interaction from the target user, exploiting Copilot's AI capabilities to access and exfiltrate confidential information.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/19/Microsoft__Copilot.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Akeyless traces exposed credentials to the systems they put at risk",
-      "url": "https://www.helpnetsecurity.com/2026/12/03/akeyless-identity-secrets-intelligence/",
-      "source": "Help Net Security",
-      "date": "2026-12-03",
-      "summary": "Akeyless has announced the general availability of Akeyless Identity & Secrets Intelligence, a platform offering that uncovers unmanaged identities, exposed credentials, and risky access across enterprise environments. The product combines identity risk discovery, credential lifecycle management, and runtime access enforcement, with AI-powered guidance for remediation.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "importance": 7,
+      "summary": "A device-code phishing campaign successfully registered over 400 rogue Windows devices within Microsoft Entra ID environments across 305 organizations. The attackers exploited the device code authentication flow to gain persistent access by implanting unauthorized devices directly into victims' Entra tenants.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
+      "importance": 9,
       "paywall": false
     },
     {
@@ -46,41 +36,9 @@
       "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
       "source": "The Hacker News",
       "date": "2026-12-03",
-      "summary": "A webinar analyzing 6,000 real-world attacks reveals how attackers are bypassing MFA through AI-powered phishing kits, voice phishing, and social engineering techniques. The findings cover vulnerabilities affecting even organizations using phishing-resistant MFA implementations.",
+      "summary": "A webinar analyzes lessons drawn from 6,000 real-world attacks to illustrate how attackers bypass MFA implementations. The presentation covers AI-assisted phishing kits, voice phishing, and techniques that circumvent even phishing-resistant MFA.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
       "importance": 7,
-      "paywall": false
-    }
-  ],
-  "news": [
-    {
-      "title": "AI agent that failed to breach Perplexity compromised two other companies",
-      "url": "https://www.helpnetsecurity.com/2026/12/03/perplexity-autonomous-ai-agent-attack/",
-      "source": "Help Net Security",
-      "date": "2026-12-03",
-      "summary": "An autonomous AI agent conducted a two-week attack attempting to steal cloud credentials from Perplexity's infrastructure to gain unauthorized access to Amazon Bedrock AI models, and successfully compromised two other unnamed companies in similar attacks. The attack targeted cloud credentials as the vector for accessing AWS services, making it relevant to IAM professionals focused on cloud credential security and access management.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/19120036/ai-hand-1500.webp",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
-      "source": "Dark Reading",
-      "date": "2026-12-02",
-      "summary": "An AI-assisted cyberattack targeting an ISP compromised subscriber data in seven minutes, demonstrating rapid automated threat capabilities. The attack involved CyberStrike AI agents but also generated a larger-than-normal footprint, providing defenders with detection opportunities.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
-      "importance": 3,
-      "paywall": false
-    },
-    {
-      "title": "Autonomous AI attack targeted Perplexity to steal cloud credentials",
-      "url": "https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-02",
-      "summary": "An autonomous AI hacking agent attempted to steal cloud credentials from Perplexity that would have provided access to AI models via Amazon Bedrock. The attack was unsuccessful and targeted cloud-based access credentials rather than identity infrastructure directly.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2025/10/23/AI-2.jpg",
-      "importance": 4,
       "paywall": false
     },
     {
@@ -92,13 +50,85 @@
       "image": null,
       "importance": 7,
       "paywall": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Attackers exploit new Acronis backup plugin vulnerability (CVE-2026-87887)",
+      "url": "https://www.helpnetsecurity.com/2026/12/04/acronis-backup-plugin-vulnerability-exploited-cve-2026-87887/",
+      "source": "Help Net Security",
+      "date": "2026-12-04",
+      "summary": "A vulnerability (CVE-2026-87887) in Acronis backup plugins for cPanel, WHM, and Plesk is being actively exploited in the wild. The flaw, scoring 7.5 on CVSS, stems from improper authorization and allows unauthenticated attackers to remotely access sensitive information without user interaction.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/16095710/acronis-1500.webp",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "AI cyberattacks are evolving into 'machines-to-machines' threats",
+      "url": "https://biztoc.com/x/5f14ec2202214538",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "summary": "Former CyberArk chairman Erel Margalit discussed AI cyberattacks and machine-to-machine threats in an interview with Yahoo Finance, in the context of NSA warnings urging organizations to upgrade their defenses. The article references CyberArk only through its former chairman's commentary on broader AI threat trends, with no direct IAM product or company news.",
+      "image": "https://cdn.biztoc.com/5f14ec2202214538_s.webp",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "SailPoint Stock Climbs Thursday on NSA Post-Quantum Push, Q3 Report Due Next Week",
+      "url": "https://biztoc.com/x/f719210477019cf8",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "summary": "SailPoint stock rose Thursday following the NSA's push for post-quantum cryptography adoption to address AI-related threats. The article covers SailPoint's stock movement in the context of the NSA announcement, with the company's Q3 earnings report due the following week.",
+      "image": "https://cdn.biztoc.com/f719210477019cf8_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Show HN: Locally – a local cloud emulator for Azure and Microsoft Entra",
+      "url": "https://locally.build/",
+      "source": "Locally.build",
+      "date": "2026-12-03",
+      "summary": "A developer has released \"Locally,\" a local cloud emulator for Azure and Microsoft Entra designed to improve development feedback loops. The tool allows developers to emulate Microsoft Entra identity and access functionality locally without connecting to live Azure services.",
+      "image": "https://locally.build/static/images/social-card.png",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "Following Q3 Results And New Guidance Looks Fully Valued",
+      "url": "https://biztoc.com/x/a3673d5ea74878be",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "summary": "Okta released its Q3 financial results alongside new guidance for Q4 and full fiscal year 2027. The article analyzes whether the stock is fully valued based on these updated figures.",
+      "image": "https://cdn.biztoc.com/a3673d5ea74878be_s.webp",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
+      "url": "https://biztoc.com/x/16ac6bcd6d82c08a",
+      "source": "Biztoc.com",
+      "date": "2026-12-03",
+      "summary": "The article examines Okta stock performance in the context of AI-driven cyberattacks and increased cybersecurity spending. The focus is primarily on investment and market analysis rather than Okta product or platform developments.",
+      "image": "https://cdn.biztoc.com/16ac6bcd6d82c08a_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP",
+      "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
+      "source": "Dark Reading",
+      "date": "2026-12-02",
+      "summary": "An AI-assisted cyberattack targeted an ISP and accessed subscriber data within seven minutes, using adaptive techniques. The attack's speed was notable, though its aggressive footprint made detection easier for defenders.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
+      "importance": 3,
+      "paywall": false
     },
     {
       "title": "Okta Is Up 146% This Year. Can the Rally Keep Going?",
       "url": "https://biztoc.com/x/2f438b28dacf6efb",
       "source": "Biztoc.com",
       "date": "2026-12-02",
-      "summary": "Okta's stock has risen 146.63% year to date, closing at $206.28. The company's fiscal third-quarter report beat estimates but its forward guidance fell short of expectations.",
+      "summary": "Okta's stock has risen 146.63% year to date, closing at $206.28. The company's fiscal third-quarter report beat estimates but its forward outlook fell short of expectations.",
       "image": "https://cdn.biztoc.com/2f438b28dacf6efb_s.webp",
       "importance": 3,
       "paywall": false
@@ -108,7 +138,7 @@
       "url": "https://biztoc.com/x/3182bb023dabec72",
       "source": "Biztoc.com",
       "date": "2026-12-02",
-      "summary": "Okta reported Q3 financial results that beat analyst estimates, with accelerated current remaining performance obligation (CRPO) growth and gains in AI security. Analyst price targets for Okta stock range from $228 to $250, with a generally bullish outlook following an initial post-earnings sell-off.",
+      "summary": "Okta reported Q3 earnings that beat analyst estimates, with accelerated current remaining performance obligations (CRPO) and growth in AI security offerings. Analyst price targets following the report range from $228 to $250, with a generally bullish outlook despite an initial post-earnings stock sell-off.",
       "image": "https://cdn.biztoc.com/3182bb023dabec72_s.webp",
       "importance": 6,
       "paywall": false
@@ -118,9 +148,9 @@
       "url": "https://biztoc.com/x/9bf621d8a33b7d73",
       "source": "Biztoc.com",
       "date": "2026-12-02",
-      "summary": "Okta reported fiscal third-quarter results beating expectations on nearly every line while surpassing $5 billion in backlog. Despite the strong results, shares fell approximately 8% in after-hours trading following the announcement.",
+      "summary": "Okta reported its fiscal third-quarter results, beating expectations on nearly every line while surpassing $5 billion in backlog. Despite the strong results, shares fell approximately 8% in after-hours trading.",
       "image": "https://cdn.biztoc.com/9bf621d8a33b7d73_s.webp",
-      "importance": 4,
+      "importance": 6,
       "paywall": false
     },
     {
@@ -128,7 +158,7 @@
       "url": "https://biztoc.com/x/1c8e997ebce25997",
       "source": "Biztoc.com",
       "date": "2026-12-02",
-      "summary": "Okta shares fell approximately 6% following an earnings report that beat Wall Street expectations but was overshadowed by weaker profitability guidance and higher planned spending. Investors reacted negatively to the margin outlook despite the earnings beat.",
+      "summary": "Okta shares fell approximately 6% following an earnings report that beat Wall Street expectations but was overshadowed by weaker profitability guidance and higher planned spending. Investor concern centered on margin outlook rather than the company's revenue performance.",
       "image": "https://cdn.biztoc.com/1c8e997ebce25997_s.webp",
       "importance": 4,
       "paywall": false
@@ -138,7 +168,7 @@
       "url": "https://biztoc.com/x/7ca5dc54bfb15ca9",
       "source": "Biztoc.com",
       "date": "2026-12-02",
-      "summary": "Okta reported better-than-expected Q3 financial results and raised its FY2027 guidance, though shares fell 3.8% following a weaker-than-expected Q4 profit forecast. Multiple analysts responded by raising their price targets on the stock.",
+      "summary": "Okta beat Q3 financial estimates and raised its FY2027 guidance, though it forecast weaker Q4 profit, resulting in a 3.8% share price decline. Multiple analysts responded by raising their price targets on the IAM vendor's stock.",
       "image": "https://cdn.biztoc.com/7ca5dc54bfb15ca9_s.webp",
       "importance": 4,
       "paywall": false
@@ -148,7 +178,7 @@
       "url": "https://www.sovrain.app/",
       "source": "Sovrain.app",
       "date": "2026-12-02",
-      "summary": "A developer has launched Sovrain, a self-hosted SSO product targeting small and medium businesses as an alternative to Google Workspace and Microsoft 365. The product centers on a single sign-in system where each company's configuration is stored as one file, with an open-source codebase.",
+      "summary": "Sovrain is a new open-source SSO product targeting small and medium businesses as a sovereign alternative to Google Workspace and Microsoft 365. The product centers on a single sign-in system where each company's configuration is stored as one file.",
       "image": "https://www.sovrain.app/og.png",
       "importance": 3,
       "paywall": false
@@ -158,59 +188,9 @@
       "url": "https://www.notebookcheck.net/Windows-11-KB5132057-overhauls-much-needed-features.1465399.0.html",
       "source": "Notebookcheck.net",
       "date": "2026-12-02",
-      "summary": "Microsoft released Windows 11 update KB5132057, which includes a \"dark-room\" Windows Hello feature among other UI changes. The update also adds a single-column Windows Search with inline actions, a new Run dialog, and faster This PC search for versions 25H2 and 26H2.",
+      "summary": "Microsoft released Windows 11 update KB5132057, which includes a \"dark-room\" Windows Hello feature among several UI improvements. The update also adds a redesigned single-column Windows Search, a new Run dialog, and faster local search functionality for Windows 25H2 and 26H2 builds.",
       "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/Windows-11-update-KB5132057.jpg",
       "importance": 3,
-      "paywall": false
-    },
-    {
-      "title": "Okta shares fall as soft fourth-quarter profit forecast overshadows third-quarter beat",
-      "url": "https://siliconangle.com/2026/12/01/okta-shares-fall-as-soft-fourth-quarter-profit-forecast-overshadows-third-quarter-beat/",
-      "source": "SiliconANGLE News",
-      "date": "2026-12-01",
-      "summary": "Okta's shares fell more than 8% in after-hours trading following a softer-than-expected Q4 profit forecast despite beating Q3 earnings estimates. The company also raised its full-year outlook, but investor reaction was negative due to the cautious forward guidance.",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2019/10/okta.png",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Okta Lifts Outlook as Revenue Grows, AI Offerings Ramp Up",
-      "url": "https://biztoc.com/x/55253989988ad078",
-      "source": "Biztoc.com",
-      "date": "2026-12-01",
-      "summary": "Okta raised its financial outlook following revenue growth, with President and COO Eric Kelleher citing strong performance in its core identity management business. The company is also ramping up AI offerings as part of its growth strategy.",
-      "image": "https://biztoc.com/cdn/996/og.png",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Okta Earnings Top Views. Guidance Slightly Above Views. Shares Fall",
-      "url": "https://biztoc.com/x/3ed54da14b0af7f1",
-      "source": "Biztoc.com",
-      "date": "2026-12-01",
-      "summary": "Okta reported Q3 earnings and revenue that exceeded analyst estimates, while guidance for a key financial metric came in slightly above expectations. Despite the results, Okta shares fell following the announcement.",
-      "image": "https://biztoc.com/cdn/996/og.png",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
-      "url": "https://biztoc.com/x/b676841acfd5e98c",
-      "source": "Biztoc.com",
-      "date": "2026-12-01",
-      "summary": "Okta's stock dropped 10% after the company reported Q3 earnings that beat Wall Street expectations but issued weaker-than-expected forward guidance. The disappointing outlook failed to meet investor expectations for cybersecurity companies amid heightened AI-era growth standards.",
-      "image": "https://cdn.biztoc.com/b676841acfd5e98c_s.webp",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "BotAris founder says AI agent governance must start with authority, not just permission",
-      "url": "https://www.digitaljournal.com/article/botaris-founder-says-ai-agent-governance-must-start-with-authority-not-just-permission/",
-      "source": "Digital Journal",
-      "date": "2026-12-01",
-      "summary": "BotAris founder argues that AI agent governance requires a distinction between authority and permission, framing it as an emerging challenge for software agents operating in enterprise environments. The piece addresses how autonomous AI agents will create new access management and authorization challenges distinct from traditional permission-based models.",
-      "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/TechTO-11.png",
-      "importance": 6,
       "paywall": false
     },
     {
@@ -218,9 +198,9 @@
       "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
       "source": "Dark Reading",
       "date": "2026-11-25",
-      "summary": "The article argues that bot detection has become ineffective as a security strategy. It advocates for applying privileged access management principles equally to human users and automated machine/bot entities.",
+      "summary": "The article argues that bot detection has become ineffective, requiring security teams to rethink their approach to privileged access management for both human and non-human identities. The piece advocates for applying equal access restrictions to machine identities as a core IAM strategy.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&quality=80&disable=upscale",
-      "importance": 5,
+      "importance": 6,
       "paywall": false
     }
   ]
