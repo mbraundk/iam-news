@@ -1,16 +1,6 @@
 {
-  "updated": "December 06, 2026 at 11:41 UTC",
+  "updated": "December 07, 2026 at 13:02 UTC",
   "top_stories": [
-    {
-      "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
-      "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
-      "source": "Help Net Security",
-      "date": "2026-12-04",
-      "summary": "A device code phishing campaign successfully registered 468 attacker-controlled Windows devices within Microsoft Entra ID tenants belonging to 305 organizations, as reported by Huntress. The rogue devices, registered in November, were linked to 326 compromised user identities and exploited Microsoft's device code sign-in flow—a method designed for input-limited devices like smart TVs and printers.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/04/18125728/phishing-3-1500.webp",
-      "importance": 9,
-      "paywall": false
-    },
     {
       "title": "CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation",
       "url": "https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html",
@@ -22,11 +12,21 @@
       "paywall": false
     },
     {
+      "title": "Hackers plant rogue devices in Microsoft Entra ID across 305 organizations",
+      "url": "https://www.helpnetsecurity.com/2026/12/04/microsoft-entra-id-device-code-phishing/",
+      "source": "Help Net Security",
+      "date": "2026-12-04",
+      "summary": "A device code phishing campaign successfully registered 468 attacker-controlled Windows devices within Microsoft Entra ID tenants across 305 organizations, as reported by Huntress. The rogue devices were tied to 326 compromised user identities and were registered in November, exploiting the device code authentication flow to gain persistent access.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/04/18125728/phishing-3-1500.webp",
+      "importance": 9,
+      "paywall": false
+    },
+    {
       "title": "Device-code phishing campaign plants rogue devices in 305 Entra tenants",
       "url": "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
       "source": "BleepingComputer",
       "date": "2026-12-03",
-      "summary": "A device-code phishing campaign has successfully registered over 400 rogue Windows devices within Microsoft Entra ID environments across 305 organizations. The attack exploits the device code authentication flow to gain unauthorized access and establish persistent footholds in victim tenants.",
+      "summary": "A device-code phishing campaign has successfully registered over 400 rogue Windows devices within Microsoft Entra ID environments across 305 organizations. The attackers exploited the device code authentication flow to gain persistent access by enrolling unauthorized devices directly into victim tenants.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/03/microsoft365.jpg",
       "importance": 9,
       "paywall": false
@@ -36,7 +36,7 @@
       "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/",
       "source": "Amazon.com",
       "date": "2026-12-04",
-      "summary": "AWS has launched a preview capability in IAM that assigns unique identities to individual AI agents and workloads within AWS Identity and Access Management. The feature enables centralized management of these identities across an organization, extending traditional IAM principles to non-human AI workload entities.",
+      "summary": "AWS has launched a preview of IAM agent and workload identity, a new capability that assigns unique identities to individual AI agents and workloads within AWS IAM. The feature enables centralized management of these identities across an organization, extending traditional IAM concepts to non-human workload entities.",
       "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/01/ahmedalmaslamani-ai-generated-8857204_1920-1260x630.jpg",
       "importance": 8,
       "paywall": false
@@ -46,7 +46,7 @@
       "url": "https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595",
       "source": "Theregister.com",
       "date": "2026-12-04",
-      "summary": "Phishing attackers targeting Microsoft 365 are registering their own devices within victims' Entra ID environments to maintain persistent access. Password resets are insufficient to remove the threat because the attackers' registered devices retain authentication tokens and access even after credentials are changed.",
+      "summary": "Phishing attackers targeting Microsoft 365 are registering their own devices within victims' Entra ID environments to maintain persistent access. Password resets alone are insufficient to remove the threat, as the attackers' registered devices retain authentication tokens and access even after credentials are changed.",
       "image": "https://image.theregister.com/225057.webp?width=1200",
       "importance": 8,
       "paywall": false
@@ -54,12 +54,22 @@
   ],
   "news": [
     {
-      "title": "F5 to acquire AI agent security specialist Zenity for $700M",
-      "url": "https://siliconangle.com/2026/12/04/f5-to-acquire-ai-agent-security-specialist-zenity-for-700m/",
-      "source": "SiliconANGLE News",
-      "date": "2026-12-04",
-      "summary": "F5 is acquiring AI agent security startup Zenity for approximately $700 million. Zenity specializes in preventing AI agents from misusing business data, which intersects with access control and authorization concerns for agentic AI systems.",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/F5.png",
+      "title": "CISA warns of actively exploited Microsoft Azure vulnerability",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-07",
+      "summary": "CISA has issued a directive ordering US government agencies to mitigate an actively exploited Microsoft Azure API Management vulnerability tracked as CVE-2026-139934. The flaw has been exploited in the wild to steal API credentials, prompting the mandatory remediation order.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/07/Microsoft-Azure.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "AI models found flaws in internet cryptography, OpenAI and Anthropic confirmed",
+      "url": "https://www.helpnetsecurity.com/2026/12/07/openai-anthropic-ai-models-cryptography-flaws/",
+      "source": "Help Net Security",
+      "date": "2026-12-07",
+      "summary": "OpenAI and Anthropic confirmed that AI models discovered previously unknown weaknesses in cryptographic algorithms protecting internet communications. The flaws exist in underlying mathematics, do not affect NIST post-quantum standards, and are not described as an immediate threat, though specific affected algorithms have not been disclosed.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/09/01133156/lock-red-melt.webp",
       "importance": 6,
       "paywall": false
     },
@@ -68,9 +78,9 @@
       "url": "https://github.com/murasamelabo/how-ad-works",
       "source": "Github.com",
       "date": "2026-12-04",
-      "summary": "A GitHub repository has been published containing Japanese-language technical documentation explaining how Active Directory Domain Services works in Windows Server 2025. The document is inspired by Microsoft's legacy TechNet \"How ~ Works\" article series and covers AD replication, domains, and forests.",
+      "summary": "A GitHub repository has been published containing Japanese-language technical documentation explaining how Active Directory Domain Services works in Windows Server 2025. The document is inspired by Microsoft's legacy TechNet \"How ~ Works\" article series and covers AD concepts including domains, forests, and replication models.",
       "image": "https://opengraph.githubassets.com/316417dc26e0247f2622414aaff42c2a0812e7088c0e9707e8c02bbbd2d6c5e9/murasamelabo/how-ad-works",
-      "importance": 5,
+      "importance": 4,
       "paywall": false
     },
     {
@@ -78,7 +88,7 @@
       "url": "https://biztoc.com/x/2151610ba4a148ea",
       "source": "Biztoc.com",
       "date": "2026-12-04",
-      "summary": "Okta is named alongside DoorDash and Perplexity as companies raising concerns about AI-powered hacking threats targeting user data. The article covers unauthorized access incidents where automated AI tools were used to breach customer information including names, emails, phone numbers, and delivery addresses.",
+      "summary": "DoorDash experienced a breach in which unauthorized users employed automated AI tools to access customer personal data including names, email addresses, phone numbers, and delivery addresses. Okta is mentioned alongside DoorDash and Perplexity in the context of AI-enabled hacking threats, indicating Okta has flagged concerns about AI-assisted unauthorized access.",
       "image": "https://biztoc.com/cdn/996/og.png",
       "importance": 6,
       "paywall": false
@@ -88,7 +98,7 @@
       "url": "https://biztoc.com/x/2439f8a3f8ed3ca6",
       "source": "Biztoc.com",
       "date": "2026-12-04",
-      "summary": "Wall Street analysts have revised their earnings expectations for SailPoint ahead of its Q3 earnings report scheduled for December 8. Analysts are forecasting earnings per share of 8 cents and revenue of $328.42M for the quarter.",
+      "summary": "Wall Street analysts have revised their earnings expectations for SailPoint ahead of its Q3 earnings report scheduled for December 8. Analysts are forecasting an earnings per share of 8 cents and revenue of $328.42M for the quarter.",
       "image": "https://cdn.biztoc.com/2439f8a3f8ed3ca6_s.webp",
       "importance": 4,
       "paywall": false
@@ -108,9 +118,19 @@
       "url": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
       "source": "The Hacker News",
       "date": "2026-12-03",
-      "summary": "A webinar analyzing 6,000 real-world attacks reveals how attackers are bypassing MFA through AI-enhanced phishing kits, voice phishing, and social engineering techniques. The analysis covers attack methods effective even against phishing-resistant MFA implementations.",
+      "summary": "A webinar analyzing 6,000 real-world attacks demonstrates how attackers are bypassing MFA controls through AI-enhanced phishing kits, voice phishing, and social engineering techniques. The findings cover vulnerabilities affecting organizations even when phishing-resistant MFA is deployed.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png",
       "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
+      "url": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-03",
+      "summary": "JetBrains disclosed a critical authentication bypass vulnerability (CVE-2026-136858) in on-premises TeamCity, scoring 9.1 on the CVSS scale. The flaw allows unauthenticated attackers to hijack authorized build agents on reachable TeamCity servers.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg",
+      "importance": 4,
       "paywall": false
     },
     {
@@ -118,7 +138,7 @@
       "url": "https://biztoc.com/x/5f14ec2202214538",
       "source": "Biztoc.com",
       "date": "2026-12-03",
-      "summary": "Former CyberArk chairman Erel Margalit spoke with Yahoo Finance about evolving AI cyberattacks, following an NSA advisory urging organizations to upgrade defenses against such threats. The discussion touches on machine-to-machine attack vectors, with CyberArk's connection providing the IAM vendor angle.",
+      "summary": "Former CyberArk chairman Erel Margalit discussed AI cyberattacks evolving into machine-to-machine threats in an interview with Yahoo Finance. The NSA has urged organizations to upgrade their systems to defend against AI-driven cyberattacks.",
       "image": "https://cdn.biztoc.com/5f14ec2202214538_s.webp",
       "importance": 5,
       "paywall": false
@@ -128,7 +148,7 @@
       "url": "https://biztoc.com/x/f719210477019cf8",
       "source": "Biztoc.com",
       "date": "2026-12-03",
-      "summary": "SailPoint stock rose following the NSA's push for post-quantum cryptography adoption to counter AI-related threats. The article is primarily a stock movement report tied to a broader NSA announcement, with SailPoint's Q3 earnings report due the following week.",
+      "summary": "SailPoint stock rose following the NSA's push for post-quantum cryptography adoption to counter AI-related threats. The article ties the market movement to the broader post-quantum security trend ahead of SailPoint's Q3 earnings report.",
       "image": "https://cdn.biztoc.com/f719210477019cf8_s.webp",
       "importance": 4,
       "paywall": false
@@ -138,28 +158,8 @@
       "url": "https://locally.build/",
       "source": "Locally.build",
       "date": "2026-12-03",
-      "summary": "A developer has released \"Locally,\" a local cloud emulator for Azure and Microsoft Entra, aimed at improving the development feedback loop for Azure-based projects. The tool emulates Microsoft Entra functionality locally, targeting developers working with Azure identity and access services.",
+      "summary": "A developer has released \"Locally,\" a local cloud emulator for Azure and Microsoft Entra designed to improve development feedback loops. The tool allows developers to emulate Microsoft Entra identity and access functionality locally without requiring live cloud connections.",
       "image": "https://locally.build/static/images/social-card.png",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Following Q3 Results And New Guidance Looks Fully Valued",
-      "url": "https://biztoc.com/x/a3673d5ea74878be",
-      "source": "Biztoc.com",
-      "date": "2026-12-03",
-      "summary": "Okta released its Q3 financial results alongside new guidance for Q4 and full fiscal year 2027. The article analyzes the company's valuation based on these results and updated projections.",
-      "image": "https://cdn.biztoc.com/a3673d5ea74878be_s.webp",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "AI Cyberattacks Put Okta Stock And Cybersecurity Spending In Focus",
-      "url": "https://biztoc.com/x/16ac6bcd6d82c08a",
-      "source": "Biztoc.com",
-      "date": "2026-12-03",
-      "summary": "The article examines Okta stock performance in the context of AI-driven cyberattacks and increased cybersecurity spending. The focus is primarily on investment and market analysis rather than IAM-specific product, policy, or security developments.",
-      "image": "https://cdn.biztoc.com/16ac6bcd6d82c08a_s.webp",
       "importance": 5,
       "paywall": false
     },
@@ -168,7 +168,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "source": "Dark Reading",
       "date": "2026-12-02",
-      "summary": "An AI-assisted cyberattack targeted an ISP and accessed subscriber data within seven minutes. The attack involved AI agents that, despite their speed and adaptive capabilities, generated a larger detectable footprint during the intrusion.",
+      "summary": "An AI-assisted cyberattack targeted an ISP and accessed subscriber data within seven minutes. The attack involved AI agents but left a larger detection footprint due to its speed and adaptive behavior.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
       "importance": 3,
       "paywall": false
@@ -178,7 +178,7 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at leading ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A concurrent study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
@@ -188,7 +188,7 @@
       "url": "https://www.darkreading.com/cyber-risk/bot-world-just-living",
       "source": "Dark Reading",
       "date": "2026-11-25",
-      "summary": "The article argues that bot detection has become ineffective and that security teams should apply equal privileged access controls to both human and machine identities. The piece frames the challenge around limiting privileged access for automated bots alongside human users, touching on PAM and machine identity concepts.",
+      "summary": "The article argues that bot detection has become ineffective as a security strategy. It advocates for applying privileged access management principles equally to human users and automated machine/bot accounts.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd16db4afaa70e4cc/6a91d9495d308674a5d86232/Bots-MASTER-Getty.jpg?width=720&quality=80&disable=upscale",
       "importance": 5,
       "paywall": false
