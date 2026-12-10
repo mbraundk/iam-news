@@ -1,23 +1,23 @@
 {
-  "updated": "December 09, 2026 at 16:19 UTC",
+  "updated": "December 10, 2026 at 17:57 UTC",
   "top_stories": [
-    {
-      "title": "AI-assisted hackers stole auth secrets in Apereo CAS attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-08",
-      "summary": "A threat actor using an LLM-assisted attack framework successfully compromised three organizations running Apereo Central Authentication Service (CAS), an open-source SSO solution, stealing authentication secrets. The attacks targeted authentication infrastructure directly, combining AI-assisted techniques with exploitation of the CAS platform to exfiltrate credentials.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/robot-hacker.jpg",
-      "importance": 8,
-      "paywall": false
-    },
     {
       "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
       "url": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
       "source": "The Hacker News",
       "date": "2026-12-07",
-      "summary": "An unknown threat actor used an LLM-assisted agentic workflow to breach Apereo CAS (Central Authentication Service) servers across three organizations between October 4-9, 2026, stealing approximately 9,000 MFA secrets. CrowdStrike Counter Adversary Operations documented the attacks, noting each successive intrusion was faster and more technically complex than the previous one.",
+      "summary": "An unknown threat actor used an LLM-assisted agentic workflow to breach Apereo CAS (Central Authentication Service) servers across three entities between October 4–9, 2026, stealing approximately 9,000 MFA secrets. CrowdStrike Counter Adversary Operations documented the attacks, noting each successive intrusion was faster and more technically complex than the previous one.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgewxcrVW-hJrpw0hkl5c2F27rB6feo2_iN77ObcXHTCZQakmzUwsh6BZ4pc4s6Myt9AnAHtgPISIFLdK_QJ-wczfGZh-zcA9543OX1x8d1sqCTZiu_HOJwKtqUCcO_vxP4jS4JRGEJQ-OUCZXssE3k2YBIDldrh4lE72B1XJB5sp1fl720uZIrI_XKTR6W/s1600/apereo.png",
+      "importance": 9,
+      "paywall": false
+    },
+    {
+      "title": "SailPoint Soars 12% as AI-Driven ARR Tops $120 Million: CEO Calls Non-Human Identity Security “Non-Negotiable”",
+      "url": "https://biztoc.com/x/1e767905307cb176",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "SailPoint reported its AI-driven ARR exceeded $120 million, surpassing its $100 million year-end target a quarter ahead of schedule, causing shares to jump 12%. The company's CEO characterized non-human identity security as \"non-negotiable,\" signaling a strategic focus on machine and service account identity governance.",
+      "image": "https://cdn.biztoc.com/1e767905307cb176_s.webp",
       "importance": 8,
       "paywall": false
     },
@@ -26,7 +26,7 @@
       "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures against machine-speed attacks. The advisory highlights the inadequacy of human-speed containment measures when responding to automated credential-based threats.",
+      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures against machine-speed attacks. The advisory directly addresses identity and access management responses, specifically highlighting the inadequacy of manual credential revocation processes against automated threat actors.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
@@ -36,41 +36,61 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "A critical zero-day vulnerability in Microsoft Exchange Server SE allows unauthenticated attackers to hijack Outlook Web Access sessions. The flaw affects on-premises Exchange deployments and remains unpatched, enabling session hijacking without any credentials.",
+      "summary": "A critical zero-day vulnerability in on-premises Microsoft Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions. The flaw remains unpatched and enables session hijacking without requiring any credentials, directly compromising authentication and access controls.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
     },
     {
-      "title": "Texas Workforce Commission down for days amid account hijack reports",
-      "url": "https://www.bleepingcomputer.com/news/security/texas-workforce-commission-down-for-days-amid-account-hijack-reports/",
+      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
+      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
       "source": "Bleeping Computer",
-      "date": "2026-12-08",
-      "summary": "The Texas Workforce Commission took its unemployment benefits portal offline for several days following reports of widespread account hijacking. Attackers compromised user accounts by changing email addresses, bank details, and MFA settings, suggesting an authentication or account takeover attack affecting the state agency's identity infrastructure.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/08/twc-header.jpg",
+      "date": "2026-12-09",
+      "summary": "Specops Software published an analysis of social engineering attacks in 2026 that exploited weaknesses in employee identity verification processes. The report covers attack vectors including IT support impersonation and fraudulent recruitment, with recommendations for strengthening identity security in onboarding and account recovery workflows.",
+      "image": "https://www.bleepstatic.com/content/posts/2026/12/06/specops-email.jpg",
       "importance": 7,
       "paywall": false
     }
   ],
   "news": [
     {
-      "title": "What Social Engineering Attacks in 2026 Taught Us About Identity Security",
-      "url": "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "title": "Emperador Ransomware Attack Spills From One Company to Another",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
+      "source": "Dark Reading",
+      "date": "2026-12-10",
+      "summary": "A threat group called Imperialis conducted a ransomware attack that leveraged credentials stolen from one company to pivot into an attack on a related sister company. The attack highlights credential-based lateral movement across organizational boundaries as the key attack vector.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "Texas, Maryland confirm cyber incidents as unemployment sites go dark",
+      "url": "https://www.bleepingcomputer.com/news/security/texas-maryland-confirm-cyber-incidents-as-unemployment-sites-go-dark/",
       "source": "Bleeping Computer",
-      "date": "2026-12-09",
-      "summary": "Specops Software published an analysis of social engineering attacks in 2026 that exploited weaknesses in employee identity verification processes. The piece examines attack vectors including IT support impersonation and fraudulent recruitment, with recommendations for strengthening identity security in onboarding and account recovery workflows.",
-      "image": "https://www.bleepstatic.com/content/posts/2026/12/06/specops-email.jpg",
+      "date": "2026-12-10",
+      "summary": "The Texas Workforce Commission confirmed a cyber incident causing prolonged outages to its unemployment portal, with reports of hijacked claimant accounts. The U.S. Labor Department has opened a criminal probe as similar attacks have affected unemployment systems in at least 17 states.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/10/unemployment-portal.jpg",
       "importance": 6,
       "paywall": false
     },
     {
-      "title": "Transmit Security brings real-time AI agent authorization to existing CIAM stacks",
-      "url": "https://www.helpnetsecurity.com/2026/12/09/transmit-security-agent-identity-firewall/",
+      "title": "Fortinet, F5 and Palo Alto Networks confirm attacks on their products",
+      "url": "https://www.helpnetsecurity.com/2026/12/10/fortinet-f5-palo-alto-attacks-confirmed/",
       "source": "Help Net Security",
-      "date": "2026-12-09",
-      "summary": "Transmit Security has launched Agent Identity Firewall, the second module of its Agentic Trust solution, which adds real-time authorization for AI agents to existing CIAM stacks. The product deploys inline via CDNs such as Cloudflare, Akamai, and Fastly, detecting undeclared AI agents and enforcing per-interaction policies including step-up authentication and blocking malicious automation without requiring platform migrations or code changes.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "date": "2026-12-10",
+      "summary": "Fortinet, F5, and Palo Alto Networks have all confirmed active in-the-wild exploitation of vulnerabilities in their respective products. Notable among these is CVE-2026-147577, an improper authentication vulnerability in FortiManager and FortiAnalyzer allowing unauthenticated access, alongside attacks on F5's BIG-IP APM and a PAN-OS signature validation flaw.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2025/09/23124652/attack-ddos-threat-1500.webp",
       "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability",
+      "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
+      "source": "The Hacker News",
+      "date": "2026-12-10",
+      "summary": "F5 has warned of two actively exploited security vulnerabilities affecting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team. The flaws include CVE-2026-144435 (CVSS v4 score: 8.5) and a critical BIG-IP RCE vulnerability, with BIG-IP APM being a widely deployed access management and VPN solution used in enterprise environments.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
+      "importance": 6,
       "paywall": false
     },
     {
@@ -78,8 +98,68 @@
       "url": "https://thehackernews.com/2026/12/ivanti-sap-and-watchguard-patch.html",
       "source": "The Hacker News",
       "date": "2026-12-09",
-      "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities, including three rated CVSS 10.0 that require no authentication to exploit. The most severe flaw enables remote code execution on Ivanti ITSM servers, while two SAP Commerce Cloud vulnerabilities allow unauthenticated access to read and modify protected data.",
+      "summary": "Ivanti, SAP, and WatchGuard released patches for critical vulnerabilities, including three rated CVSS 10.0 that require no authentication to exploit. The most severe flaw enables remote code execution on Ivanti ITSM servers, while two others allow unauthenticated read/write access to protected data in SAP Commerce Cloud.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrzRDd4h2XW65FRjkmO-5MfEJB8QYqAB-7EOSh1WaTJRqeq9D5dn_HGkwtRRyDDXdYseMUh7OhYE6keEZtNzgQzX9Cf8s-bqjTeXx-l3HkPyaAi3pL7X_T9HqzCcqt8tjymSaSRgqg-LTe7k4yMsBU3KDMyVay2Hq1bfW13WMB8LTNxVI7KwkWkrkBvGA/s1600/ivanti-sap.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "SailPoint Stock Reverses Lower as Investors Sell the News After Earnings Rally Despite Price Target Hikes",
+      "url": "https://www.ibtimes.com.au/sailpoint-shares-fall-after-earnings-rally-1880170",
+      "source": "Ibtimes.com.au",
+      "date": "2026-12-09",
+      "summary": "SailPoint shares dropped 6.34% following a post-earnings rally, as investors reacted to valuation concerns, weaker margins, and an in-line outlook. The sell-off came despite multiple analysts raising their price targets on the IAM vendor's stock.",
+      "image": "https://d.ibtimes.com.au/en/full/1897570/sailpoint-shares-surge-11-ai-driven-identity-security-demand-powers.png?w=1600&h=900&l=50&t=56&q=88&f=ea49887048a169b24d8388b526f99329",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "คุกกี้มอนสเตอร์: การขโมยและการเล่นซ้ำความไว้วางใจใน Okta",
+      "url": "https://hackernoon.com/lang/th/cookie-monster-stealing-and-replaying-trust-in-okta",
+      "source": "hackernoon.com",
+      "date": "2026-12-09",
+      "summary": "Varonis demonstrated an attack technique involving Okta session theft and OAuth token abuse using deceptive MCP (Model Context Protocol) integrations. The research showcases session hijacking and token replay attacks against Okta environments, highlighting risks in session protection.",
+      "image": "https://hackernoon.imgix.net/images/InxBRjRIs6M1kdhuWcyNHiiUrxm1-c983bku.jpeg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers",
+      "url": "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "source": "InfoQ.com",
+      "date": "2026-12-09",
+      "summary": "PayPal has developed an enterprise Model Context Protocol (MCP) gateway that connects nearly 200 servers and 3,318 tools, handling 3.6 million tool calls. The gateway centralizes identity, authorization, and discovery functions while preserving caller permissions for AI agent interactions.",
+      "image": "http://assets.infoq.com/resources/en/infoQ-logo-big.jpg",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "These Analysts Boost Their Forecasts On SailPoint After Q3 Results",
+      "url": "https://biztoc.com/x/d1205af125f0bcee",
+      "source": "Biztoc.com",
+      "date": "2026-12-09",
+      "summary": "SailPoint reported Q3 earnings with EPS of 8 cents meeting estimates and revenue of $328.6M exceeding forecasts. Analysts raised price targets on the IAM/IGA vendor following the results, though shares fell 6.1%.",
+      "image": "https://cdn.biztoc.com/d1205af125f0bcee_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Anthropic tests giving Claude agents their own credentials",
+      "url": "https://www.helpnetsecurity.com/2026/12/09/anthropic-workload-authorization-grant-ai-agents/",
+      "source": "Help Net Security",
+      "date": "2026-12-09",
+      "summary": "Anthropic has announced support for Workload Authorization Grant (WAG), an OAuth-based proposal that enables AI agents to request access to services using their own distinct identities. The feature is currently in public beta for Claude Tag and private beta for Claude Managed Agents.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/03/11120920/anthropic-1-1500.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Gets Double-Digit Boost From Strong Q3",
+      "url": "https://biztoc.com/x/1a54764b16342d73",
+      "source": "Biztoc.com",
+      "date": "2026-12-09",
+      "summary": "SailPoint (NASDAQ: SAIL) saw its stock price jump 11.12% to $26.19, snapping a two-day losing streak following a strong Q3 earnings performance. The IAM/IGA vendor's positive financial results drove significant investor interest amid broader market uncertainty.",
+      "image": "https://cdn.biztoc.com/1a54764b16342d73_s.webp",
       "importance": 6,
       "paywall": false
     },
@@ -98,9 +178,79 @@
       "url": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
       "source": "The Hacker News",
       "date": "2026-12-08",
-      "summary": "HashiCorp restricted new software releases and advised users to pause automated upgrades of Terraform, Vault, and other products following a CI/CD pipeline attack. The attack involved compromised automation accounts being used to run credential-stealing code in HashiCorp's repositories, with potential implications for Vault, HashiCorp's widely-used secrets management and privileged access tool.",
+      "summary": "HashiCorp restricted new software releases and advised users to pause automated upgrades of Terraform, Vault, and other products following a CI/CD pipeline attack. The attack involved compromised automation accounts being used to run credential-stealing code in HashiCorp's repositories, with direct implications for Vault, a widely used secrets management and privileged access tool.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg",
       "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Why SailPoint Stock Trounced the Market on Tuesday",
+      "url": "https://biztoc.com/x/752df2b68fbf82b2",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "SailPoint (NASDAQ: SAIL) reported better-than-expected financial results for Q3 fiscal 2027, beating estimates and raising guidance. The strong earnings report drove significant stock price gains on Tuesday.",
+      "image": "https://cdn.biztoc.com/752df2b68fbf82b2_s.webp",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+      "url": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-code-to-organization-invitations/",
+      "source": "Amazon.com",
+      "date": "2026-12-08",
+      "summary": "AWS Organizations has added one-time passcode (OTP) verification as a security measure for accepting organization invitations. The feature is designed to prevent unauthorized account transfers between organizations by requiring OTP confirmation when an invitation is received.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/12/08/otp-blog-main-image-1200x600-1.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Workload Authorization Grant: an open standard for secure agent access",
+      "url": "https://claude.com/resources/articles/workload-authorization-grant",
+      "source": "Claude.com",
+      "date": "2026-12-08",
+      "summary": "A new open standard called Workload Authorization Grant (WAG) has been introduced, built on OAuth to enable AI agents to access tools and systems with traceable identity and scoped permissions. The standard addresses authorization for non-human/workload identities in agentic workflows, extending OAuth for machine-to-machine and agent access scenarios.",
+      "image": "https://claude.com/resources/articles/workload-authorization-grant/opengraph-image/og",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Cybersecurity Stocks Catch a Triple Tailwind: Wedbush Hikes Targets, SailPoint Pops, State Department Hack…",
+      "url": "https://biztoc.com/x/cf2a4962fef1a9d9",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "SailPoint reported a strong quarterly earnings result, contributing to a rise in cybersecurity stock valuations alongside bullish price target increases from Wedbush analysts. A hack disrupting a State Department system was also cited as a market catalyst in the same reporting period.",
+      "image": "https://cdn.biztoc.com/cf2a4962fef1a9d9_s.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Okta Stock Jumps as Cybersecurity Rally Reignites: What's Going On?",
+      "url": "https://biztoc.com/x/5ab33efc0b89737f",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "Okta's stock price surged on Tuesday as part of a broader cybersecurity sector rally following a brief market pullback. The move was driven by investor sentiment across the cybersecurity space rather than any Okta-specific product or business development.",
+      "image": "https://cdn.biztoc.com/5ab33efc0b89737f_s.webp",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "SailPoint Jumps 11% After Hitting Its AI Revenue Target Early, and BUG Holders Own a Piece of It",
+      "url": "https://biztoc.com/x/609f5e11da5f05db",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "SailPoint shares jumped 10.9% after the identity security company announced it hit its AI revenue target ahead of schedule. The stock reached $26.14 as of the report time on December 8, reflecting investor confidence in SailPoint's AI-driven identity security offerings.",
+      "image": "https://cdn.biztoc.com/609f5e11da5f05db_s.webp",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "SailPoint Q3 Earnings Call Highlights",
+      "url": "https://biztoc.com/x/20c3569bce7f76df",
+      "source": "Biztoc.com",
+      "date": "2026-12-08",
+      "summary": "SailPoint reported Q3 earnings showing ARR rose 25% to $1.3 billion, SaaS ARR increased 37% to $916 million, and revenue grew 17% to $329 million. The company noted AI offerings outperformed expectations, with continued acceleration in cloud and revenue growth.",
+      "image": "https://cdn.biztoc.com/20c3569bce7f76df_s.webp",
+      "importance": 7,
       "paywall": false
     },
     {
@@ -108,69 +258,9 @@
       "url": "https://www.ibtimes.com.au/okta-shares-surge-cybersecurity-stocks-rebound-1880087",
       "source": "Ibtimes.com.au",
       "date": "2026-12-08",
-      "summary": "Okta shares rose 9.06% in early trading as part of a broader cybersecurity sector rebound, with no specific company announcement driving the move. The stock has gained more than 137% over the past year, with investors focused on AI-driven demand and broader market dynamics.",
+      "summary": "Okta shares rose 9.06% in early trading as part of a broader cybersecurity sector rebound, with no specific company announcement driving the move. The stock has gained more than 137% over the past year, with investor interest tied to AI-driven demand and general market conditions.",
       "image": "https://d.ibtimes.com.au/en/full/1892086/okta.jpg?w=1600&h=900&q=88&f=c71ff2d16ef03c92858dbca5d3864e46",
       "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "SailPoint Shares Surge 11% as AI-Driven Identity Security Demand Powers Earnings Beat and Faster SaaS Growth",
-      "url": "https://www.ibtimes.com.au/sailpoint-shares-jump-profit-beat-cloud-growth-1880095",
-      "source": "Ibtimes.com.au",
-      "date": "2026-12-08",
-      "summary": "SailPoint reported quarterly earnings that beat profit expectations, with shares rising 11% following the announcement. The company cited AI-driven demand for identity security as a key driver, along with stronger-than-expected SaaS growth and exceeding its AI revenue target.",
-      "image": "https://d.ibtimes.com.au/en/full/1897570/sailpoint-shares-surge-11-ai-driven-identity-security-demand-powers.png?w=1600&h=900&l=50&t=56&q=88&f=ea49887048a169b24d8388b526f99329",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "SailPoint stock jumps after earnings, lifting cybersecurity stocks as valuations come under fire",
-      "url": "https://biztoc.com/x/913e0a329c78b014",
-      "source": "Biztoc.com",
-      "date": "2026-12-08",
-      "summary": "SailPoint stock rose 8% on Tuesday after the identity security company matched Wall Street earnings expectations, following a 10% drop the previous day. The stock has gained more than 30% over the past month amid broader investor interest in cybersecurity companies.",
-      "image": "https://cdn.biztoc.com/913e0a329c78b014_s.webp",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "SailPoint Shares Rise as Third-Quarter Earnings Exceed Estimates and Annual Recurring Revenue Grows 25%",
-      "url": "https://biztoc.com/x/fe7fb71e786d5009",
-      "source": "Biztoc.com",
-      "date": "2026-12-08",
-      "summary": "SailPoint reported fiscal third-quarter earnings that exceeded analyst estimates, with annual recurring revenue growing 25%. The company also issued financial guidance broadly in line with market expectations.",
-      "image": "https://cdn.biztoc.com/fe7fb71e786d5009_s.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "SailPoint Earnings In Line But Stock Jumps On Key AI Metric",
-      "url": "https://biztoc.com/x/4946ecf99cbbd071",
-      "source": "Biztoc.com",
-      "date": "2026-12-08",
-      "summary": "SailPoint reported earnings that met analyst estimates, with its stock rising due to better-than-expected growth in an AI-related metric. The results highlight SailPoint's AI-driven developments within its identity governance platform.",
-      "image": "https://biztoc.com/cdn/996/og.png",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Two-thirds of Dutch consumers refuse AI agents payment details, Okta says",
-      "url": "https://thenextweb.com/news/ai-agent-shoppers-payment-details-okta-survey",
-      "source": "The Next Web",
-      "date": "2026-12-08",
-      "summary": "Okta conducted a survey revealing that a majority of consumers across the Netherlands (67%), France (64%), and the UK (60%) are unwilling to provide payment details to AI agents. The findings reflect consumer trust challenges around AI agent authorization, an area relevant to identity and access management as agentic AI becomes more prevalent.",
-      "image": "https://media.thenextweb.com/2026/12/woman-holding-baby-laptop-christmas-gifts-poinsettia1.jpg",
-      "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "SailPoint Announces Fiscal Third Quarter 2027 Results",
-      "url": "https://biztoc.com/x/da893babbef66e94",
-      "source": "Biztoc.com",
-      "date": "2026-12-08",
-      "summary": "SailPoint announced its fiscal third quarter 2027 financial results for the period ended October 31, 2026. The announcement covers the earnings release and presentation from the Nasdaq-listed enterprise identity security company.",
-      "image": "https://cdn.biztoc.com/da893babbef66e94_s.webp",
-      "importance": 6,
       "paywall": false
     },
     {
@@ -178,7 +268,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "CISA added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft issued a platform-side fix for the flaw in November, though key technical details about the vulnerability remain undisclosed.",
+      "summary": "CISA added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft had already issued a platform-side fix in November, though key technical details about the flaw remain undisclosed.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
       "paywall": false
@@ -188,58 +278,8 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "An article argues that current access review practices prioritize compliance over actual risk reduction. The piece offers alternative approaches to access reviews aimed at improving effectiveness rather than satisfying audit requirements.",
+      "summary": "An article argues that current access review practices prioritize compliance over actual risk reduction in identity governance. The piece offers alternative approaches to access reviews that focus on effectiveness rather than checkbox compliance.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&quality=80&disable=upscale",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Simplify single sign-on to Amazon Redshift with trusted identity propagation for IAM federation",
-      "url": "https://aws.amazon.com/blogs/big-data/simplify-single-sign-on-to-amazon-redshift-with-trusted-identity-propagation-for-iam-federation/",
-      "source": "Amazon.com",
-      "date": "2026-12-07",
-      "summary": "Amazon Redshift has added support for single sign-on via trusted identity propagation, integrating with IAM federation providers including Okta, Microsoft Entra ID, and Ping Identity. The feature enables per-user authentication, automatic user provisioning, and individual audit trails without requiring separate credential configuration for each data warehouse user.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/12/07/BDB-6389-featured-image.png",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
-      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
-      "source": "Amazon.com",
-      "date": "2026-12-07",
-      "summary": "Amazon Bedrock AgentCore Gateway introduces a unified authentication layer for AI agents accessing multiple backend services through a single MCP endpoint. The solution supports three outbound authentication strategies—three-legged OAuth (3LO), two-legged OAuth (2LO), and IAM—to consolidate credential management for AI agent workflows.",
-      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-featured-image.png",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Netwrix 1Secure maps the identities and credentials behind AI agents",
-      "url": "https://www.helpnetsecurity.com/2026/12/07/netwrix-1secure-innovations/",
-      "source": "Help Net Security",
-      "date": "2026-12-07",
-      "summary": "Netwrix has announced beta capabilities in its 1Secure platform to discover and secure agentic AI by mapping the identities and credentials associated with AI agents. The new features allow organizations to identify AI agents across their environments, detect ownership gaps, and assess what sensitive data each agent can access.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Exclusive: Dashlane adds shadow AI detection as Omnix AI Advisor reaches general availability",
-      "url": "https://siliconangle.com/2026/12/07/exclusive-dashlane-adds-shadow-ai-detection-as-omnix-ai-advisor-reaches-general-availability/",
-      "source": "SiliconANGLE News",
-      "date": "2026-12-07",
-      "summary": "Dashlane has announced the general availability of its Omnix AI Advisor, an AI assistant that allows admins to query credential risk information in plain language. The release also introduces shadow AI detection capabilities, which identifies unauthorized AI tool usage within organizations that may pose credential security risks.",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/dashlaneomnixaiadvisor.png",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Netwrix shows security teams which sensitive data their AI agents can reach",
-      "url": "https://siliconangle.com/2026/12/07/netwrix-shows-security-teams-which-sensitive-data-their-ai-agents-can-reach/",
-      "source": "SiliconANGLE News",
-      "date": "2026-12-07",
-      "summary": "Netwrix has announced new AI agent security capabilities for its Netwrix 1Secure platform targeting midsized organizations. The features are designed to give IT and security teams visibility into what sensitive data AI agents can access, addressing access management concerns around AI systems.",
-      "image": "https://images.siliconangle.com/blogs.dir/1/files/2026/12/netwrix.png",
       "importance": 6,
       "paywall": false
     },
@@ -248,7 +288,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
       "source": "Dark Reading",
       "date": "2026-12-02",
-      "summary": "An AI-assisted cyberattack targeted an ISP and accessed subscriber data within seven minutes. The attack involved AI agents that, despite their speed and adaptive capabilities, generated a larger detectable footprint during the intrusion.",
+      "summary": "An AI-assisted cyberattack targeted an ISP and accessed subscriber data within seven minutes. The attack involved AI agents but left a larger detection footprint due to its speed and adaptive behavior.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb282b3e31f84b53b/6b107641ec3e3063651ec91f/sound_wave-piranka-GettyImages-1287065728.jpg?width=720&quality=80&disable=upscale",
       "importance": 3,
       "paywall": false
@@ -258,7 +298,7 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A parallel study of ID verification kiosk vendors found many lack transparency around image handling and retention policies, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A concurrent study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
