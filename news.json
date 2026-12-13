@@ -1,23 +1,13 @@
 {
-  "updated": "December 12, 2026 at 17:59 UTC",
+  "updated": "December 13, 2026 at 17:22 UTC",
   "top_stories": [
     {
       "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
       "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
       "source": "Help Net Security",
       "date": "2026-12-11",
-      "summary": "Microsoft Entra has introduced a new resource policy feature in preview that allows organizations to block unwanted identity configuration changes before they take effect. The feature, part of Microsoft Entra Tenant Governance, evaluates Microsoft Graph requests against tenant-assigned rules and can prevent actions such as accidental deletion of active Conditional Access policies.",
+      "summary": "Microsoft has introduced a resource policy feature in Microsoft Entra (currently in preview) that allows administrators to block unauthorized or accidental identity configuration changes before they take effect. The feature, part of Microsoft Entra Tenant Governance, evaluates Microsoft Graph requests against tenant-assigned rules, with options for enforced blocking or report-only logging.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2025/06/12183518/microsoft_entra_id.webp",
-      "importance": 8,
-      "paywall": false
-    },
-    {
-      "title": "$10 million+ losses more common at firms hit by both AI agent and identity incidents",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/rsa-ai-agent-security-risk-report/",
-      "source": "Help Net Security",
-      "date": "2026-12-11",
-      "summary": "The 2027 RSA ID IQ Report found that nearly 80% of organizations take over an hour to revoke access for compromised AI agents or machine identities, or lack the capability entirely. The report also found that 40.7% of organizations had already experienced a security incident involving an AI agent, with $10 million+ losses more prevalent at firms experiencing both AI agent and identity incidents.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145043/agentic_ai-1-1500.webp",
       "importance": 8,
       "paywall": false
     },
@@ -26,7 +16,7 @@
       "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures against machine-speed attacks. The advisory directly addresses identity and access management controls, specifically highlighting the need for automated credential lifecycle management to respond to threats that outpace human intervention.",
+      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures against machine-speed attacks. The advisory emphasizes that traditional human-speed containment measures are insufficient to respond to the pace of these credential-based attacks.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
@@ -36,7 +26,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "A critical zero-day vulnerability in Microsoft Exchange Server SE allows unauthenticated attackers to hijack Outlook Web Access sessions. The flaw affects on-premises Exchange Server installations and remains unpatched, enabling session hijacking without requiring authentication.",
+      "summary": "A critical zero-day vulnerability in on-premises Microsoft Exchange Server SE allows unauthenticated attackers to hijack users' Outlook Web Access sessions. The flaw remains unpatched and enables session hijacking without requiring any credentials, directly undermining authentication controls.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
       "paywall": false
@@ -46,29 +36,29 @@
       "url": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
       "source": "The Hacker News",
       "date": "2026-12-11",
-      "summary": "Citrix has released security patches addressing six critical vulnerabilities in NetScaler ADC, NetScaler Gateway, and NetScaler Console products. The flaws include authentication bypass and remote code execution vulnerabilities in NetScaler Gateway, which is widely used as an enterprise access and SSO gateway.",
+      "summary": "Citrix has released security patches addressing six critical vulnerabilities in NetScaler ADC, NetScaler Gateway, and NetScaler Console products. The flaws include remote code execution and authentication bypass vulnerabilities in NetScaler Gateway, which is widely used for network access control and secure remote access.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh4opYCdqfXjieQEtLjsJBpvC2K29VypU6cZeFkbUh_vJ5cqsabKXmFOYcDcCaXsr35RkjsOCGNQkgqOiV0OvymK2J3BQamoIQPD8wvcGMjLmzNrJfj1qdztMH9gV_orHfkmd8L6LmnX-qZ2gJdn6zNOGCCmICfsAXEsq2o4JVr3EW-Yi37TwoeqgUNPYYR/s1600/citrix-flaws.png",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
+      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "source": "The Hacker News",
+      "date": "2026-12-10",
+      "summary": "Palo Alto Networks disclosed a critical PAN-OS vulnerability (CVE-2026-0342, CVSS 8.3) involving improper signature validation in the SAML authentication feature that is actively being exploited. The flaw affects the SAML authentication component of PAN-OS, allowing potential disruption of firewall operations.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
       "importance": 7,
       "paywall": false
     }
   ],
   "news": [
     {
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
-      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
-      "source": "The Hacker News",
-      "date": "2026-12-12",
-      "summary": "Microsoft reported that attackers using the ARTEX AI framework exploited the NemesIIS flaw in classic ASP.NET to hunt for machine keys, database credentials, and other secrets on compromised servers. The machine keys targeted are relevant to authentication and session management in ASP.NET applications, as possession of them could allow attackers to forge authentication tokens and maintain persistent access post-patch.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
-      "importance": 5,
-      "paywall": false
-    },
-    {
       "title": "GitHub says hackers breached 4,300 internal repos in May incident",
       "url": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
       "source": "Bleeping Computer",
       "date": "2026-12-11",
-      "summary": "GitHub disclosed that attackers breached approximately 4,300 internal repositories in a May 2026 security incident. The breach involved unauthorized access to internal code repositories, raising concerns about supply chain security and credential/token compromise relevant to IAM professionals.",
+      "summary": "GitHub disclosed that attackers breached approximately 4,300 internal repositories in a May 2026 security incident. The breach is relevant to IAM professionals as repository access control, authentication, and authorization mechanisms are central to understanding the scope and vector of such an intrusion.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/GitHub.jpg",
       "importance": 6,
       "paywall": false
@@ -88,7 +78,7 @@
       "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
       "source": "Bleeping Computer",
       "date": "2026-12-11",
-      "summary": "Microsoft confirmed a known issue where the December KB5135566 security update breaks Windows Hello sign-in for some users. Microsoft is actively working to resolve the authentication failure caused by the security update.",
+      "summary": "Microsoft confirmed a known issue where the December KB5135566 security update breaks Windows Hello sign-in for some users. The company is actively working on a resolution for the authentication failure affecting Windows Hello biometric and PIN-based login.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/11/Windows_Hello-error.jpg",
       "importance": 6,
       "paywall": false
@@ -98,7 +88,7 @@
       "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-iis-cve-2026-105519-exploitation/",
       "source": "Help Net Security",
       "date": "2026-12-11",
-      "summary": "Microsoft issued an emergency out-of-band patch for CVE-2026-105519, a CVSS 8.1 path equivalence vulnerability in Internet Information Services (IIS) being actively exploited. The flaw allows unauthenticated attackers to bypass application access restrictions via specially crafted requests, potentially exposing sensitive resources.",
+      "summary": "Microsoft issued an out-of-band emergency patch for CVE-2026-105519, a path equivalence vulnerability in Internet Information Services (IIS) with a CVSS score of 8.1 that is being actively exploited. The flaw allows unauthenticated attackers to bypass application access restrictions by sending a specially crafted request, potentially exposing sensitive resources.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/10100602/microsoft-iis-1500.webp",
       "importance": 6,
       "paywall": false
@@ -108,8 +98,28 @@
       "url": "https://www.helpnetsecurity.com/2026/12/11/verimorph-ai-security-framework-stolen-api-keys/",
       "source": "Help Net Security",
       "date": "2026-12-11",
-      "summary": "VERIMORPH is a proposed AI-driven security framework designed to shorten the lifespan of credentials and API keys dynamically based on detected threat levels. The framework was designed by Dr. Isuru Senarath of Cameron Digital University and aims to make stolen secrets expire within minutes during an active attack.",
+      "summary": "VERIMORPH is a proposed AI-driven security framework designed to automatically shorten the lifespan of credentials and API keys as threat levels increase, rendering stolen secrets worthless within minutes of an attack. The framework was designed by Dr. Isuru Senarath, CEO of Cameron Digital University, and addresses the problem of static credentials giving attackers unlimited time to exploit compromised secrets.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/18084539/ai-robot-llm-1500.webp",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Should organizations be required to maintain a human-controlled kill switch for AI agents?",
+      "url": "https://www.helpnetsecurity.com/2026/12/11/harness-ai-agent-incidents-report/",
+      "source": "Help Net Security",
+      "date": "2026-12-11",
+      "summary": "Harness' State of AI Agent Security 2026 report found that 81% of organizations experienced an AI agent-related security incident in the past year, with agents accessing data beyond their intended scope. The report covers issues of AI agents operating with excessive permissions and access to production systems, raising questions about authorization controls and access governance for non-human identities.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/06/10124436/ai-write.webp",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
+      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "source": "The Hacker News",
+      "date": "2026-12-11",
+      "summary": "GitHub confirmed that a May supply chain attack exposed enterprise customer data from approximately 4,300 internal repositories, about 500 more than initially reported. Affected enterprise customers were notified following completion of GitHub's internal review of the breach.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
       "importance": 6,
       "paywall": false
     },
@@ -118,7 +128,7 @@
       "url": "https://biztoc.com/x/468cf6aa465618e5",
       "source": "Biztoc.com",
       "date": "2026-12-11",
-      "summary": "Thoma Bravo sold approximately 26 million SailPoint shares worth $636 million on December 8, 2026, the same day SailPoint reported its fiscal third-quarter results. The sale represents a significant reduction in Thoma Bravo's stake in SailPoint, the identity governance and administration vendor it took private in 2022 before relisting on NASDAQ.",
+      "summary": "Thoma Bravo sold approximately 26 million SailPoint shares for $636 million on December 8, 2026, the same day SailPoint reported its fiscal third-quarter results. The sale represents a significant reduction in Thoma Bravo's stake in SailPoint, which the private equity firm took public after previously acquiring it.",
       "image": "https://cdn.biztoc.com/468cf6aa465618e5_s.webp",
       "importance": 6,
       "paywall": false
@@ -138,7 +148,7 @@
       "url": "https://biztoc.com/x/5db03fd7cc27b5c7",
       "source": "Biztoc.com",
       "date": "2026-12-11",
-      "summary": "Jefferies raised price targets on several cybersecurity stocks including Okta, maintaining Buy ratings while citing agentic AI as a source of estimate upside. The analysis covers multiple cybersecurity vendors with Okta mentioned as one of seven names receiving updated targets.",
+      "summary": "Jefferies raised price targets on several cybersecurity stocks including Okta (OKTA), maintaining Buy ratings while noting agentic AI as a source of estimate upside. The analysis covers multiple cybersecurity names with Okta being one of seven companies receiving updated targets.",
       "image": "https://cdn.biztoc.com/5db03fd7cc27b5c7_s.webp",
       "importance": 3,
       "paywall": false
@@ -148,7 +158,7 @@
       "url": "https://cloudtweaks.com/2026/12/leading-self-hosted-password-managers-for-business/",
       "source": "Cloudtweaks.com",
       "date": "2026-12-11",
-      "summary": "The article reviews five leading self-hosted password managers for business use in 2026. The evaluation criteria include deployment methods, identity integrations, and support models relevant to enterprise IAM environments.",
+      "summary": "The article reviews five leading self-hosted password management solutions for business use in 2026. The evaluation criteria include deployment methods, identity integrations, and support models relevant to enterprise IAM environments.",
       "image": "https://cloudtweaks.com/wp-content/uploads/2026/12/passwork.png",
       "importance": 6,
       "paywall": false
@@ -158,7 +168,7 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
       "source": "Amazon.com",
       "date": "2026-12-11",
-      "summary": "AWS IAM has extended its no-cost unused access analyzer period from 90 to 120 days and expanded eligibility to all accounts that disable role manager, not just new accounts. The unused access analyzer, available through IAM Access Analyzer, helps identify over-permissioned roles and unused access at no cost during this trial period.",
+      "summary": "AWS IAM has extended its no-cost unused access analyzer period from 90 to 120 days and expanded eligibility to all accounts that disable role manager, not just new accounts. The unused access analyzer, part of IAM Access Analyzer, helps identify over-permissioned users and roles at no additional cost during this trial period.",
       "image": null,
       "importance": 7,
       "paywall": false
@@ -168,19 +178,9 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
       "date": "2026-12-10",
-      "summary": "The Imperialis threat group conducted a ransomware attack using credentials harvested from one company to gain access to a related sister company. The attack demonstrates credential-based lateral movement across organizational boundaries as part of a coordinated intrusion campaign.",
+      "summary": "A threat group called Imperialis conducted a ransomware attack using credentials stolen from one company to pivot and compromise a related sister organization. The attack demonstrates credential-based lateral movement across organizational boundaries as part of a coordinated intrusion campaign.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
       "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls",
-      "url": "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
-      "source": "The Hacker News",
-      "date": "2026-12-10",
-      "summary": "Palo Alto Networks disclosed a critical PAN-OS vulnerability (CVE-2026-0342, CVSS 8.3) involving improper signature validation in the SAML authentication feature that is actively being exploited in the wild. The flaw affects the SAML authentication component, allowing potential disruption of firewall operations through authentication bypass or manipulation.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj48H28WYrEKBb0bxDdo8zArSZx7yHVix4G8d-r8dIOc-fYXVt37XAbpxfuuH3v9rvMV4rq3_Jeg9hrnWfHT_qpgNAN_h30pDSFLOwnlFeOEgOwMmcdb_bd5Jn2v9UO_BKtOlFC7WD3sNLSqxiTn4_FIrTx-up2zNumkcFt0w_apJtQS1SlorHifmHEBFIk/s1600/paloalto-net.jpg",
-      "importance": 7,
       "paywall": false
     },
     {
@@ -188,7 +188,7 @@
       "url": "https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html",
       "source": "The Hacker News",
       "date": "2026-12-10",
-      "summary": "F5 has warned of two actively exploited security vulnerabilities affecting BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team products. The flaws include CVE-2026-144435 (CVSS v4 score: 8.5) and a critical BIG-IP RCE vulnerability, both currently under active exploitation.",
+      "summary": "F5 has warned of two actively exploited security vulnerabilities affecting BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team products. The flaws include CVE-2026-144435 (CVSS v4 score: 8.5) affecting the Web Interface of F5 AI Guardrails and F5 AI Red Team, with active exploitation confirmed in the wild.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0jh2qbdHi_zh2PzPJPFgc3IVuzd2xTIL4MR5XNlk3MUzAT2niAodyGoHSrZZ_ORanXI_Ilo8pz_3TqnIt45onrlIO5-iGWYGjBWq90iQ-Q0mEY_AkhXUM5J8Kx9tT7V7IWcAPNdd2cwvdKh6TqaGYja1dXCfEV-8FlS4BBCAecQkOGLVKbrIlN96Ovtuc/s1600/f5-malware.jpg",
       "importance": 6,
       "paywall": false
@@ -198,7 +198,7 @@
       "url": "https://blogs.cisco.com/security/cisco-doubles-down-on-identity",
       "source": "Cisco.com",
       "date": "2026-12-10",
-      "summary": "Cisco expanded its identity security portfolio in 2026, increasing investment in response to AI-powered threats targeting identity systems. The article covers Cisco's strategic moves in the identity security space, including product and portfolio developments aimed at defending against modern adversaries.",
+      "summary": "Cisco expanded its identity security portfolio in 2026, increasing investment to address AI-powered threats targeting identity infrastructure. The article covers Cisco's strategic moves in the identity security space, including product and capability developments aimed at defending against modern adversaries.",
       "image": "https://blogs.cisco.com/gcs/ciscoblogs/1/2026/12/FY27_Q2_cisco-doubles-down-on-identity_blog_social_card.jpeg",
       "importance": 7,
       "paywall": false
@@ -208,7 +208,7 @@
       "url": "https://siliconangle.com/2026/12/10/exclusive-speakeasy-introduces-okta-for-agents/",
       "source": "SiliconANGLE News",
       "date": "2026-12-10",
-      "summary": "Speakeasy Development Inc. launched an identity management module specifically designed for AI agents, positioning it as an \"Okta for agents\" solution. The product targets enterprises deploying autonomous AI software that falls outside traditional identity management frameworks.",
+      "summary": "Speakeasy Development Inc. launched an identity management module specifically designed for AI agents, positioning it as an \"Okta for agents\" solution. The product addresses the challenge of managing identities for autonomous AI software that doesn't fit traditional IAM frameworks built for human users.",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/05/zerveaiagents.png",
       "importance": 7,
       "paywall": false
@@ -218,7 +218,7 @@
       "url": "https://siliconangle.com/2026/12/09/xage-security-raises-65m-to-protect-critical-infrastructure-and-ai-agents/",
       "source": "SiliconANGLE News",
       "date": "2026-12-09",
-      "summary": "Xage Security raised $65 million in new funding to expand its zero-trust, identity-based security platform. The company focuses on protecting critical infrastructure and AI agents using its identity-centric access control architecture.",
+      "summary": "Xage Security raised $65 million in new funding to expand its zero-trust, identity-based security platform targeting critical infrastructure and AI agents. The company, founded in 2017, focuses on identity-centric access control for operational technology and AI agent environments.",
       "image": "https://images.siliconangle.com/blogs.dir/1/files/2025/10/xage.png",
       "importance": 7,
       "paywall": false
@@ -228,9 +228,9 @@
       "url": "https://aws.amazon.com/blogs/big-data/manage-amazon-redshift-multi-warehouse-access-with-an-entitlement-table/",
       "source": "Amazon.com",
       "date": "2026-12-09",
-      "summary": "AWS published a technical guide on managing multi-warehouse access in Amazon Redshift using an entitlement table mapped to IAM Identity Center users. The approach applies row-level security on a materialized view to enforce dynamic, entitlement-based data access controls across consumer warehouses.",
+      "summary": "AWS published a technical guide on managing multi-warehouse access in Amazon Redshift using an entitlement table mapped to IAM Identity Center users. The approach applies row-level security on a materialized view to enforce dynamic, entitlement-based data access controls across Redshift consumer environments.",
       "image": "https://d2908q01vomqb2.cloudfront.net/b6692ea5df920cad691c20319a6fffd7a4a766b8/2026/11/16/BDB-6231-featured-image.png",
-      "importance": 4,
+      "importance": 5,
       "paywall": false
     },
     {
@@ -238,7 +238,7 @@
       "url": "https://biztoc.com/x/29a76db85499db85",
       "source": "Biztoc.com",
       "date": "2026-12-09",
-      "summary": "SailPoint stock declined Wednesday as investors took profits following a period of gains. Analysts have raised price targets up to $30, citing demand for AI-powered identity security solutions.",
+      "summary": "SailPoint stock declined Wednesday as investors took profits following a period of gains. Analysts raised price targets up to $30, citing demand for AI-powered identity security solutions.",
       "image": "https://cdn.biztoc.com/29a76db85499db85_s.webp",
       "importance": 3,
       "paywall": false
@@ -248,7 +248,7 @@
       "url": "https://www.ibtimes.com.au/sailpoint-shares-fall-after-earnings-rally-1880170",
       "source": "Ibtimes.com.au",
       "date": "2026-12-09",
-      "summary": "SailPoint stock declined 6.34% following a post-earnings rally as investors reacted to valuation concerns, weaker margins, and an in-line outlook. The sell-off came despite multiple analysts raising their price targets on the IAM vendor's shares.",
+      "summary": "SailPoint stock declined 6.34% as investors sold shares following a post-earnings rally. The pullback was driven by concerns over valuation, weaker margins, and an earnings outlook that met but did not exceed expectations.",
       "image": "https://d.ibtimes.com.au/en/full/1897570/sailpoint-shares-surge-11-ai-driven-identity-security-demand-powers.png?w=1600&h=900&l=50&t=56&q=88&f=ea49887048a169b24d8388b526f99329",
       "importance": 4,
       "paywall": false
@@ -258,7 +258,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "CISA has added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft issued a platform-side fix for the flaw in November, though key technical details about the vulnerability remain undisclosed.",
+      "summary": "CISA added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft issued a platform-side fix in November, though key technical details about the flaw remain undisclosed.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
       "paywall": false
@@ -268,7 +268,7 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "An article argues that access reviews as commonly practiced are compliance-focused rather than risk-reducing, and proposes alternative approaches. The piece targets IAM and identity governance professionals with recommendations on improving access review effectiveness beyond checkbox compliance.",
+      "summary": "An article argues that conventional access reviews prioritize compliance optics over genuine risk reduction in identity governance. The piece offers alternative approaches to access review practices aimed at improving security outcomes rather than satisfying audit requirements.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
       "paywall": false
