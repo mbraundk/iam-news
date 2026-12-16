@@ -1,23 +1,43 @@
 {
-  "updated": "December 15, 2026 at 22:55 UTC",
+  "updated": "December 16, 2026 at 14:10 UTC",
   "top_stories": [
     {
       "title": "Phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks",
-      "url": "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+      "url": "https://www.bleepingcomputer.com/news/security/phishing-kit-hijacks-2-800-microsoft-365-accounts-in-automated-attacks/",
       "source": "Bleeping Computer",
       "date": "2026-12-15",
-      "summary": "A phishing kit called Hostile Harbor has automated the takeover of over 2,800 Microsoft 365 accounts across 265 organizations, establishing persistent access in as little as 18 seconds. The attacks target Microsoft 365 credentials and session tokens, bypassing MFA protections through adversary-in-the-middle techniques to gain persistent unauthorized access.",
+      "summary": "A phishing kit called Hostile Harbor has automated over 2,800 Microsoft 365 account takeovers across 265 organizations, establishing persistent access in just 18 seconds per account. The attacks target Microsoft 365 credentials and session tokens, bypassing MFA protections through adversary-in-the-middle techniques to gain persistent unauthorized access.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/15/microsoft365.jpg",
       "importance": 8,
       "paywall": false
     },
     {
-      "title": "Attackers got Microsoft’s own servers to vouch for phishing emails spoofing  over 100 brands",
-      "url": "https://www.helpnetsecurity.com/2026/12/15/microsoft-365-softseal-spoofing-phishing/",
-      "source": "Help Net Security",
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "source": "Dark Reading",
       "date": "2026-12-15",
-      "summary": "Attackers exploited standard Microsoft 365 features for approximately two months to send phishing emails impersonating over 100 brands while bypassing email authentication checks, according to Guardio Labs research. The technique, dubbed SoftSeal, required only a free Microsoft 365 account maliciously configured to abuse Microsoft's own servers as a trust relay, defeating properly configured email authentication controls.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/08/08143621/microsoft-365-phishing.webp",
+      "summary": "IBM has revised its post-quantum cryptography (PQC) migration roadmap in response to AI-discovered cryptographic weaknesses. The accelerated timeline specifically targets identity systems, digital signatures, and public/private key infrastructure.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "NemesIIS hits Trend Micro; self-spreading worm hunts for vulnerable IIS servers",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/nemesiis-trend-micro-breach-autohunt-worm/",
+      "source": "Help Net Security",
+      "date": "2026-12-16",
+      "summary": "Attackers exploited the NemesIIS vulnerability (CVE-2026-142748) to breach a Trend Micro IIS server and steal partner portal credentials and personal data. The compromised data includes usernames, login passwords, email addresses, and company information from Trend Micro's partner portal, with the storage method of the passwords not disclosed.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/16084810/nemesiis-1500.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "source": "The Hacker News",
+      "date": "2026-12-16",
+      "summary": "Threat actors are actively exploiting CVE-2026-120017, a CVSS 10.0 missing authentication vulnerability in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The flaw targets privileged accounts and was patched by SAP last month, with active exploitation now confirmed in the wild.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
       "importance": 7,
       "paywall": false
     },
@@ -26,33 +46,33 @@
       "url": "https://thehackernews.com/2026/12/your-cicd-pipeline-has-production.html",
       "source": "The Hacker News",
       "date": "2026-12-14",
-      "summary": "The article addresses security governance of CI/CD pipelines, framing deployment workflows as privileged identities that require the same access controls applied to human users. It covers credential management, production system access controls, and the governance of which entities can modify deployment workflows.",
+      "summary": "The article addresses security governance of CI/CD pipelines, framing deployment workflows as privileged identities that require the same access controls applied to human users. It covers controlling who can modify workflows, how production systems are accessed, and how deployment credentials are managed within a PAM/identity governance context.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiguFMsoD-KSk8Xr41SntD7YxvawSE1mQeJNb9VlMbRH_uJvYgt7LJr3SzpRpJ5Xu-rXFRYyMayWw47k-4KGATCiFvgHktPqqYciwyEci7YN8YvuLYbsDQpe2RiC7YwPPaaStZbvJzCK_KnAu488jI4i5vXJCc0L2ro_4ugaZFuWvxfPb1CcRYYY0Nh-SY/s1600/keeper-sec.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-      "source": "Help Net Security",
-      "date": "2026-12-14",
-      "summary": "RSA has announced RSA ID Plus Sovereign, a deployment option for its IAM platform that will be generally available in January 2027. The solution enables organizations to run the complete RSA ID Plus platform in private cloud or data center environments, including air-gapped networks, with passwordless authentication capabilities.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Defence taps SailPoint, Salesforce for data program",
-      "url": "https://www.itnews.com.au/news/defence-taps-sailpoint-salesforce-for-data-program-630973",
-      "source": "iTnews",
-      "date": "2026-12-13",
-      "summary": "The Australian Department of Defence has signed agreements with SailPoint and Salesforce worth almost $22 million for a data program. SailPoint is an identity governance and administration (IGA) vendor, making this a significant government contract win for the company.",
-      "image": "https://i.nextmedia.com.au/News/defence_simulator.jpg",
       "importance": 7,
       "paywall": false
     }
   ],
   "news": [
+    {
+      "title": "Microsoft fixes Windows Hello issues caused by December updates",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-16",
+      "summary": "Microsoft fixed a known issue where December 2026 Windows security updates caused Windows Hello sign-in problems. The fix addresses authentication failures in the Windows Hello biometric and PIN-based login system.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "HarborMind launches self-hosted platform to trace attack paths to sensitive data",
+      "url": "https://www.helpnetsecurity.com/2026/12/16/harbormind-private-console/",
+      "source": "Help Net Security",
+      "date": "2026-12-16",
+      "summary": "HarborMind has launched its Private Console and Neural Fleet, a self-hosted platform that maps who has access to sensitive data and traces attack paths across AWS, Azure, Microsoft 365, GitHub, and Google Workspace. The platform runs entirely within the customer's own environment, eliminating the need for vendors to hold access maps to sensitive data.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "importance": 6,
+      "paywall": false
+    },
     {
       "title": "Cloud security: Credentials can be rotated, but trust can't",
       "url": "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
@@ -68,9 +88,9 @@
       "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
       "source": "The Hacker News",
       "date": "2026-12-15",
-      "summary": "A suspected AI-driven threat actor exploited CVE-2026-141110, a critical authentication bypass vulnerability (CVSS 9.4) in Citrix NetScaler SVM, stealing configurations in a six-hour attack. The flaw allows unauthenticated attackers to bypass authentication controls and access restricted resources on the appliance.",
+      "summary": "A suspected AI agent exploited CVE-2026-141110, a critical authentication bypass vulnerability (CVSS 9.4) in Citrix NetScaler Service Virtual Machine, stealing configurations in a six-hour attack. The flaw allows unauthenticated attackers to bypass authentication controls and access restricted resources on the appliance.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhIkQ_05yHpWh5q61W-FsDFPB-Zk9uZzLz0EV8uSCAHygUdsdcNq0N9XYh0Ub9gg-ogcR-G5OdHKmf2Hm1HCsq7zSUS4ELZXwnpEep_i2qBfnrk0s_AC0DdYHjLlxab3bYSz34gtKHM0gWB53vPj_KJ6cx2QP6vhD5-mweSHlB5bWycb8m8622bQsa2Ns1d/s1600/citrix-ai-agents.jpg",
-      "importance": 5,
+      "importance": 6,
       "paywall": false
     },
     {
@@ -78,8 +98,18 @@
       "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
       "source": "The Hacker News",
       "date": "2026-12-15",
-      "summary": "The article addresses security risks introduced by \"citizen developers\" using AI assistants to build applications, focusing on credential exposure and secret management as the credential attack surface expands. It covers topics including credential rotation, secrets management, and the security gap created when non-technical users in departments like finance and marketing inadvertently embed API keys and credentials into code, logs, and AI transcripts.",
+      "summary": "The article addresses security risks introduced by \"citizen developers\" using AI tools to build applications, focusing on how credentials and API keys are being mishandled through copy-paste into code, logs, and AI transcripts. It covers credential management, rotation practices, and the expansion of the credential attack surface as non-technical users gain the ability to create integrations and applications.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Univention Corporate Server: UCS 5.2-8 Is Here: Passkeys, AD Takeover up to Windows Server 2016 and a Preview of Delegated Administration with Guardian",
+      "url": "https://www.univention.com/blog-en/2026/12/ucs-5-2-8-release-passkeys-ad-takeover/",
+      "source": "Univention.com",
+      "date": "2026-12-15",
+      "summary": "Univention has released UCS 5.2-8, adding passkey support for passwordless authentication via Keycloak, expanded Active Directory takeover support up to Windows Server 2016, and a preview of delegated administration through its Guardian feature. The update introduces FIDO2/WebAuthn-based authentication options including fingerprint, face recognition, and security keys as alternatives to passwords.",
+      "image": "https://www.univention.de/wp-content/uploads/2026/12/UCS-5.2-8-Release-EN.png",
       "importance": 6,
       "paywall": false
     },
@@ -88,7 +118,7 @@
       "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "source": "The Hacker News",
       "date": "2026-12-14",
-      "summary": "A malicious campaign dubbed SoftSeal abused a Microsoft 365 flaw to spoof over 100 trusted brands and bypass email authentication checks, sending tens of millions of emails. The attack, running since October 2026, exploited Microsoft 365 infrastructure to circumvent standard email authentication mechanisms such as SPF, DKIM, and DMARC.",
+      "summary": "A campaign dubbed \"SoftSeal\" by Guardio exploited a Microsoft 365 flaw to spoof over 100 brands and bypass email authentication controls, running from October 2026 and sending tens of millions of emails. The attack circumvented standard email authentication checks (such as SPF, DKIM, or DMARC) by abusing Microsoft 365 infrastructure to deliver spoofed messages directly to user inboxes.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
       "importance": 6,
       "paywall": false
@@ -98,9 +128,9 @@
       "url": "https://kitploit.com/en/tools/github/synacktiv/cyberark-vault-dissector",
       "source": "Kitploit.com",
       "date": "2026-12-14",
-      "summary": "A toolkit called \"cyberark-vault-dissector\" has been released that performs offline decryption of CyberArk PAM PrivateArk Vault data. The tool can recover safe items, backups, .pass files, and server keys from Vault directories using server or recovery key material.",
+      "summary": "A toolkit called \"cyberark-vault-dissector\" has been developed for offline decryption of CyberArk PAM PrivateArk Vault data. The tool can recover safe items, backups, .pass files, and server keys from Vault directories using server or recovery key material.",
       "image": "https://assets.kitploit.com/production/public/tools/66521/2e71cb0c8992f4bdcca3588092ded0cf62a005d6487d365db52b4df15c6af86b-social-v1.webp",
-      "importance": 6,
+      "importance": 7,
       "paywall": false
     },
     {
@@ -108,9 +138,19 @@
       "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
       "source": "Amazon.com",
       "date": "2026-12-14",
-      "summary": "AWS has extended the maximum sign-in session duration to 90 days for AWS CLI and OAuth-enabled applications such as the AWS MCP server. The update also includes additional related authentication configuration options for these access methods.",
+      "summary": "AWS has extended the maximum sign-in session duration to 90 days for AWS CLI and OAuth-enabled applications such as the AWS MCP server. The update also includes additional related authentication configuration options for these tools.",
       "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2025/09/15/businessman-unlocking-lock-touch-screen-1260x630.jpg",
       "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
+      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
+      "source": "Help Net Security",
+      "date": "2026-12-14",
+      "summary": "RSA has announced RSA ID Plus Sovereign, a deployment option that brings the full RSA ID Plus IAM platform—including passwordless authentication—to air-gapped networks via private cloud or on-premises data centers. General availability is scheduled for January 2027.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "importance": 7,
       "paywall": false
     },
     {
@@ -118,7 +158,7 @@
       "url": "https://kitploit.com/en/posts/jumpserver-b531300ada2856ae",
       "source": "Kitploit.com",
       "date": "2026-12-14",
-      "summary": "JumpServer, an open-source Privileged Access Management platform, has released an update. The platform provides DevOps and IT teams with secure access to SSH, RDP, Kubernetes, Database, and RemoteApp endpoints through a web browser.",
+      "summary": "JumpServer, an open-source Privileged Access Management platform, has released an update. The platform provides DevOps and IT teams with secure access to SSH, RDP, Kubernetes, database, and RemoteApp endpoints via a web browser.",
       "image": "https://assets.kitploit.com/production/public/tools/9035/0f9c64e97e720e22b1483be483fa6ea8438dee812c3d54b8b018a55155b9fff8.png",
       "importance": 5,
       "paywall": false
@@ -128,19 +168,29 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
       "source": "Amazon.com",
       "date": "2026-12-14",
-      "summary": "AWS has updated its assistant feature to provide general guidance to all AWS Management Console users without requiring IAM permissions to be configured. The change removes a previous setup requirement, meaning administrators no longer need to configure IAM permissions for users to access the assistant's public AWS knowledge base.",
+      "summary": "AWS has updated its assistant to provide general guidance to all AWS Management Console users without requiring IAM permissions to be configured. The change removes a previous prerequisite where administrators needed to set up IAM permissions before users could access the assistant's public AWS knowledge base.",
       "image": null,
-      "importance": 4,
+      "importance": 5,
       "paywall": false
     },
     {
-      "title": "GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories",
-      "url": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+      "title": "Defence taps SailPoint, Salesforce for data program",
+      "url": "https://www.itnews.com.au/news/defence-taps-sailpoint-salesforce-for-data-program-630973",
+      "source": "iTnews",
+      "date": "2026-12-13",
+      "summary": "The Australian Department of Defence has signed agreements worth almost $22 million involving SailPoint and Salesforce for a data program. SailPoint, an identity governance and administration vendor, is among the contracted parties for this government initiative.",
+      "image": "https://i.nextmedia.com.au/News/defence_simulator.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
       "source": "The Hacker News",
-      "date": "2026-12-11",
-      "summary": "GitHub confirmed that a May supply chain attack exposed enterprise customer data from approximately 4,300 internal repositories, roughly 500 more than initially reported. Affected enterprise customers were notified following the completion of GitHub's internal review of the breach.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNHRRt27Z-yMlM0-hW4ADMrEfEL8kWTxRpqCcKrbo41rdmikNPBzCbc7lXodMo-HgfENbloFg8lMZDb7PwFu8_Kn-fXZerCOmLAT_DGenKfpnHrjyzetm9oUeSbwjt6WEoW6C-NIhVRkiW9zN9dAQZMHtqH0yt-kkeJ0Z7_WAjsLYpqjqsXnhMaoIVRqU/s1600/github-breach.jpg",
-      "importance": 6,
+      "date": "2026-12-12",
+      "summary": "Microsoft reported that attackers using the ARTEX AI framework exploited the NemesIIS vulnerability in classic ASP.NET to search for machine keys, database credentials, and other secrets on compromised servers. The attack technique involves harvesting ASP.NET machine keys, which could allow attackers to maintain access even after patches are applied.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg",
+      "importance": 4,
       "paywall": false
     },
     {
@@ -148,9 +198,9 @@
       "url": "https://biztoc.com/x/468cf6aa465618e5",
       "source": "Biztoc.com",
       "date": "2026-12-11",
-      "summary": "Thoma Bravo sold approximately 26 million SailPoint shares worth $636 million on December 8, 2026, coinciding with the company's fiscal third-quarter earnings release. The sale was executed at $24.49 per share on the same day SailPoint reported quarterly results on the NASDAQ exchange.",
+      "summary": "Thoma Bravo sold approximately 26 million SailPoint shares for $636 million on December 8, 2026, the same day SailPoint reported its fiscal third-quarter results. The sale represents a significant reduction in Thoma Bravo's stake in SailPoint, the identity governance and administration vendor it took private in 2022 before relisting on NASDAQ.",
       "image": "https://cdn.biztoc.com/468cf6aa465618e5_s.webp",
-      "importance": 5,
+      "importance": 6,
       "paywall": false
     },
     {
@@ -158,7 +208,7 @@
       "url": "https://gatecybertech.com/",
       "source": "Gatecybertech.com",
       "date": "2026-12-11",
-      "summary": "A company called GATE Cyber Technology LLC has developed an authentication system called GATE that eliminates typed passwords to prevent credential theft via recording or interception. The product is positioned as an interception-resistant authentication and encryption system for identity and access management.",
+      "summary": "A company called GATE Cyber Technology LLC has introduced an authentication system called GATE that eliminates typed passwords to prevent credential theft via recording or interception. The system is positioned as an interception-resistant authentication and encryption solution for identity and access management.",
       "image": "https://gatecybertech.com/GATE_1.PNG",
       "importance": 5,
       "paywall": false
@@ -168,7 +218,7 @@
       "url": "https://biztoc.com/x/5db03fd7cc27b5c7",
       "source": "Biztoc.com",
       "date": "2026-12-11",
-      "summary": "Jefferies raised price targets on several cybersecurity stocks including Okta, maintaining Buy ratings while citing agentic AI as a source of estimate upside. The analysis covers multiple cybersecurity names with Okta mentioned among seven companies receiving updated targets.",
+      "summary": "Jefferies raised price targets on several cybersecurity stocks including Okta, maintaining Buy ratings while citing agentic AI as a source of estimate upside. The analysis covers multiple cybersecurity vendors with Okta mentioned among a broader group including Palo Alto Networks, CrowdStrike, and others.",
       "image": "https://cdn.biztoc.com/5db03fd7cc27b5c7_s.webp",
       "importance": 3,
       "paywall": false
@@ -184,33 +234,13 @@
       "paywall": false
     },
     {
-      "title": "Microsoft Entra gives admins a way to block unwanted identity changes",
-      "url": "https://www.helpnetsecurity.com/2026/12/11/microsoft-entra-resource-policy/",
-      "source": "Help Net Security",
-      "date": "2026-12-11",
-      "summary": "Microsoft Entra has introduced a resource policy feature in preview that allows administrators to block unwanted identity configuration changes before they take effect. The feature includes protections such as preventing accidental deletion of active Conditional Access policies.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2025/06/12183518/microsoft_entra_id.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
-      "source": "Amazon.com",
-      "date": "2026-12-11",
-      "summary": "AWS IAM has extended the no-cost unused access analyzer period from 90 to 120 days and expanded eligibility to all accounts that disable role manager, not just new accounts. The unused access analyzer in IAM Access Analyzer helps identify unused permissions, roles, and access keys to support least-privilege access management.",
-      "image": null,
-      "importance": 6,
-      "paywall": false
-    },
-    {
       "title": "Emperador Ransomware Attack Spills From One Company to Another",
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
       "date": "2026-12-10",
-      "summary": "The Imperialis threat group conducted a lateral attack using credentials harvested from one company to gain access to a related sister organization. The incident illustrates credential-based lateral movement as a ransomware delivery mechanism across organizational boundaries.",
+      "summary": "A threat group called Imperialis conducted a ransomware attack using credentials stolen from one company to pivot into a related sister company. The attack illustrates credential-based lateral movement across organizational boundaries as a key threat vector.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
-      "importance": 6,
+      "importance": 5,
       "paywall": false
     },
     {
@@ -218,7 +248,7 @@
       "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "CISA has added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft issued a platform-side fix for the flaw in November, though key technical details about the vulnerability remain undisclosed.",
+      "summary": "CISA added a critical Microsoft Azure API vulnerability to its Known Exploited Vulnerabilities (KEV) catalog. Microsoft had issued a platform-side fix for the flaw in November, though key technical details about the vulnerability remain undisclosed.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
       "paywall": false
@@ -228,9 +258,9 @@
       "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures. The advisory argues that machine-speed attacks require automated identity and access responses rather than manual containment processes.",
+      "summary": "The FBI has issued an advisory on Artex abuse, recommending automated credential revocation and system isolation as countermeasures against machine-speed attacks. The advisory argues that traditional human-speed containment measures are insufficient to respond to Artex-based credential attacks.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale",
-      "importance": 6,
+      "importance": 7,
       "paywall": false
     },
     {
@@ -238,19 +268,9 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
       "source": "Dark Reading",
       "date": "2026-12-07",
-      "summary": "An article argues that current access review practices prioritize compliance optics over genuine risk reduction. The piece offers alternative approaches to access reviews aimed at improving effectiveness in identity governance programs.",
+      "summary": "An article argues that current access review practices prioritize compliance optics over actual risk reduction in identity governance. The piece offers alternative approaches to access reviews that aim to improve security effectiveness rather than checkbox compliance.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt2bb1939614cbdbbf/6b16fedfd23647a381eb0d7c/magnifying_glass_-_spawns_-_Getty-2251056437.jpg?width=720&quality=80&disable=upscale",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Attackers Exploit Critical Microsoft Exchange Zero-Day Flaw",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
-      "source": "Dark Reading",
-      "date": "2026-12-07",
-      "summary": "A critical zero-day vulnerability in on-premises Microsoft Exchange Server SE allows unauthenticated attackers to hijack Outlook Web Access sessions. The flaw is unpatched and enables session hijacking without requiring any credentials, directly compromising authentication and access controls.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt93702e2124ff952d/6a2b02be878b01264829203a/vulnerability-gorodenkoff-Getty-817486068.jpg?width=720&quality=80&disable=upscale",
-      "importance": 7,
+      "importance": 6,
       "paywall": false
     },
     {
@@ -258,7 +278,7 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A concurrent study of ID verification kiosk vendors found that many do not publicly disclose image handling and retention policies, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
