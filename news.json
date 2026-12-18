@@ -1,13 +1,23 @@
 {
-  "updated": "December 17, 2026 at 09:35 UTC",
+  "updated": "December 18, 2026 at 09:24 UTC",
   "top_stories": [
     {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "Bleeping Computer",
+      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+      "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "summary": "1Password suffered a security breach in which an attacker used a stolen developer token to push unreviewed code to a production service and download customer account records. The attack originated from a fake job interview used to compromise a developer, though encrypted vaults and their protective keys were not accessed.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
+      "importance": 8,
+      "paywall": false
+    },
+    {
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+      "source": "Amazon.com",
       "date": "2026-12-16",
-      "summary": "Hackers are actively exploiting a critical authentication bypass vulnerability in Fortinet FortiWeb to create unauthorized backdoor administrator accounts. The attack allows threat actors to steal device configurations and gain access to internal applications through the rogue admin accounts.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2023/03/13/Fortinet.jpg",
+      "summary": "AWS has launched Cross Organization Delegation and Access (CODA), a new feature within AWS Identity and Access Management, enabling partners, MSPs, and central IT teams to securely manage multiple customer AWS accounts at scale. The feature addresses previous limitations in provisioning and managing access across multiple AWS organizations.",
+      "image": null,
       "importance": 8,
       "paywall": false
     },
@@ -16,7 +26,7 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
       "source": "Amazon.com",
       "date": "2026-12-16",
-      "summary": "AWS IAM Identity Center has added support for connecting up to three external identity providers (IdPs) simultaneously to a single instance. The feature supports SAML 2.0 IdPs including Okta, Microsoft Entra ID, and Ping Identity, with each IdP provisioning its own users independently.",
+      "summary": "AWS IAM Identity Center has added support for connecting up to three external identity providers (IdPs) simultaneously to a single instance. Compatible IdPs include SAML 2.0 providers such as Okta, Microsoft Entra ID, and Ping Identity, with each IdP provisioning its own users independently.",
       "image": null,
       "importance": 8,
       "paywall": false
@@ -26,9 +36,81 @@
       "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
       "source": "Dark Reading",
       "date": "2026-12-15",
-      "summary": "IBM has revised its post-quantum cryptography (PQC) migration roadmap after AI-discovered cryptographic weaknesses prompted an accelerated timeline. The updated roadmap prioritizes identity, digital signatures, and public/private key infrastructure as core areas requiring faster migration.",
+      "summary": "IBM has revised its post-quantum cryptography (PQC) migration roadmap after AI-discovered cryptographic weaknesses prompted an accelerated timeline. The updated roadmap prioritizes identity, digital signatures, and public/private key infrastructure as areas requiring faster migration to quantum-resistant standards.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
       "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-18",
+      "summary": "SonicWall disclosed a critical authentication bypass vulnerability in its SMA1000 secure mobile access appliances that is being actively exploited in attacks. The flaw was patched on Thursday, with SonicWall urging customers to apply the fix immediately as attackers are already targeting the vulnerability.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
+      "importance": 7,
+      "paywall": false
+    }
+  ],
+  "news": [
+    {
+      "title": "1Password links November security breach to fake job interview",
+      "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-18",
+      "summary": "1Password disclosed that its November security breach originated from a developer's personal computer being infected with malware during a fake job interview. The attack vector involved social engineering to compromise an employee device, which subsequently led to customer data being stolen.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Steal a session and many ZTNA setups won’t ask who you are again",
+      "url": "https://www.helpnetsecurity.com/2026/12/18/vpn-to-ztna-survey/",
+      "source": "Help Net Security",
+      "date": "2026-12-18",
+      "summary": "A Versa survey of 293 security and IT leaders found that many organizations implementing ZTNA are operating it similarly to traditional VPNs, performing identity verification only at initial access rather than continuously. This gap means stolen sessions can persist undetected, undermining the core zero trust principle of continuous authentication and authorization.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/15131902/key-access-1500.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+      "source": "The Hacker News",
+      "date": "2026-12-18",
+      "summary": "CISA added a critical vulnerability in Ping Identity PingAM (CVE-2026-133146, CVSS 9.5) to its Known Exploited Vulnerabilities catalog due to evidence of active exploitation. The flaw is classified as an incomplete list of disallowed inputs vulnerability and is listed alongside vulnerabilities in Barracuda ESG and Drupal Core.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Booking.com warns of third-party breach exposing ID verification data",
+      "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-17",
+      "summary": "Booking.com disclosed a data breach at a third-party identity verification service provider that exposed sensitive personal information. The compromised data includes identification document data submitted during identity verification processes.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-17",
+      "summary": "Hackers are actively exploiting a maximum-severity SAP NetWeaver vulnerability that allows authentication bypass and user impersonation. The flaw enables attackers to circumvent access controls and assume the identity of other users within SAP NetWeaver environments.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/17/SAP.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Suspected Hack-for-Hire Group Targets Gulf Strategic Sectors With Targeted Credential Phishing",
+      "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-17",
+      "summary": "A threat group called TA393 has been conducting credential phishing campaigns targeting government, investment, and energy organizations in the UAE and Saudi Arabia, as well as associated consultancies and law firms. The activity, tracked by Proofpoint between November 2025 and September 2026, is characterized as espionage-motivated hack-for-hire operations focused on credential theft.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
+      "importance": 5,
       "paywall": false
     },
     {
@@ -36,7 +118,7 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
       "source": "The Hacker News",
       "date": "2026-12-17",
-      "summary": "A critical path traversal vulnerability (CVE-2026-142383, CVSS 9.8) in Fortinet FortiWeb is being actively exploited to allow unauthenticated attackers to bypass authentication and execute requests with administrator privileges. Attackers are planting admin backdoors that persist even after patching.",
+      "summary": "A critical path traversal vulnerability (CVE-2026-142383, CVSS 9.8) in Fortinet FortiWeb is being actively exploited to plant admin backdoors that persist after patching. The flaw allows remote unauthenticated attackers to bypass authentication and execute requests with administrator privileges.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
       "importance": 7,
       "paywall": false
@@ -46,51 +128,19 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
       "source": "The Hacker News",
       "date": "2026-12-16",
-      "summary": "Threat actors are actively exploiting CVE-2026-120017, a CVSS 10.0 missing authentication vulnerability in SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The flaw is being used to target privileged accounts and was patched by SAP last month.",
+      "summary": "Threat actors are actively exploiting a maximum-severity (CVSS 10.0) authentication flaw in SAP NetWeaver AS ABAP and ABAP Platform, tracked as CVE-2026-120017, to target privileged accounts. The vulnerability involves missing authentication and was patched by SAP last month, with exploitation details reported by Onapsis.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9uSxZETlJKJ4XxQSsAbyIv5p9LBD_-Q3iB4kAzNlbUrhBRDHIhFwRRDNGY84Z2TwDWdpgfuM4SD3QnTwzfSH4kAt0lWcjW4txdffoyBbEX0PIllTIf5TJzgaIravdzyIHN2NLrU3g9Bz-Gvmj9DYyOYsm2iTWZxT-HIElJ3Aa_h4JTUeA0eHTWwvLT8fe/s1600/sap-flaw.jpg",
       "importance": 7,
       "paywall": false
-    }
-  ],
-  "news": [
-    {
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-16",
-      "summary": "Microsoft resolved a known issue where December 2026 Windows security updates caused Windows Hello sign-in failures. The fix addresses authentication problems affecting users relying on Windows Hello for biometric and PIN-based login.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/Microsoft.jpg",
-      "importance": 4,
-      "paywall": false
     },
     {
-      "title": "CISA: Ransomware gangs now exploiting VMware auth bypass flaw",
-      "url": "https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/",
-      "source": "Bleeping Computer",
+      "title": "Trust in Depth at work: Let agents do more, on your terms",
+      "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
+      "source": "Amazon.com",
       "date": "2026-12-16",
-      "summary": "CISA issued a warning that ransomware groups are actively exploiting an authentication bypass vulnerability in VMware Tools. The flaw allows attackers to bypass authentication mechanisms, prompting CISA to add it to its Known Exploited Vulnerabilities catalog.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/16/VMware.jpg",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
-      "url": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16",
-      "summary": "An attacker hijacked two Redis engineers' GitHub accounts to push secret-dumping workflows to nine Redis code repositories, with some workflows targeting the Linux package-signing key. Redis confirmed the attack on December 16, and the attacker did obtain some secrets.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGpmyzpZyNcGiLDkBYMkaN6kEH9F7bV9PVlaW5qnR2uEbzAVM35yelmO4WLp3HLTXSQcP7WYtQ0F0FWClLQMJBTW3Seqgd2dnIw6CbAFF6UGeuLj8NR6TbhWi7QNhzAkdscYsqeHg_BXe8fHGr7RB5zW8Pz1MeKINdNSobhcv-v-wCz9ALAhX1QwWsDpQ/s1600/redis-breach.jpg",
-      "importance": 4,
-      "paywall": false
-    },
-    {
-      "title": "24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login",
-      "url": "https://thehackernews.com/2026/12/24-year-old-oracle24shell-database-flaw.html",
-      "source": "The Hacker News",
-      "date": "2026-12-16",
-      "summary": "Oracle patched a vulnerability dubbed \"Oracle24Shell\" in its monthly security update, affecting Oracle Database's XML DB component, which allows attackers to execute OS commands on the host server without requiring database credentials. The flaw was discovered by security firm Xint and requires only network access to exploit.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgHUlEmiInf514zv-mYPckv_rGCvE33quYX-VDRSeG1pUnTXU_HpQZONrj7gRYa72E7GZ2Wd3TbbdEJ_KjKe-oJExYwUgr2Q5Js75JTRYoqgX55SbG55Kw3IffS4JRFwLDagXTxL_Nlr-gmsm74xyc1mIWMbOQahINSEVXM9ORaCGNX-gxSKYfttjoNp7I/s1600/oracle24shell.jpg",
-      "importance": 4,
+      "summary": "AWS has published guidance on applying identity and access management principles to AI agents, using a framework called \"Trust in Depth\" to govern agent authorization. The post covers AWS IAM for agents and AWS Greenlight as mechanisms for controlling what actions AI agents can perform on behalf of organizations.",
+      "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22601-featured-image-1121x630.png",
+      "importance": 6,
       "paywall": false
     },
     {
@@ -98,19 +148,9 @@
       "url": "https://kitploit.com/en/posts/keycloak-51c2d37a84635103",
       "source": "Kitploit.com",
       "date": "2026-12-16",
-      "summary": "Keycloak released version 26.8.3 of its open source identity and access management platform. Keycloak provides authentication, authorization, and SSO capabilities for modern applications and services.",
+      "summary": "Keycloak released version 26.8.3 of its open source identity and access management platform. Keycloak is an open source IAM solution supporting modern applications and services with features such as SSO, identity brokering, and user federation.",
       "image": "https://assets.kitploit.com/production/public/tools/50743/f62b3e3d2e3b70008a97b2c459aaed5342b1b8144b52d491e5ef016d9b7ecc60-social-v1.webp",
       "importance": 3,
-      "paywall": false
-    },
-    {
-      "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-      "url": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-      "source": "The Hacker News",
-      "date": "2026-12-15",
-      "summary": "The article addresses security risks introduced by \"citizen developers\" using AI assistants to build applications, focusing on credential exposure and secrets management as the credential attack surface expands. It covers topics including credential rotation, secrets detection, and the challenges of managing API keys and credentials outside traditional developer workflows.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnsKgact25qvh_zA6qdji1mLMTu7wKiP2yUXgC3MATsQVa3xOo-zF2Ar1NJIuIAhu3m2mDcloGRJhyphenhyphenaSELL8rKMfYwkDyFSi44b6gKCBDpuPAnwpyymCcZiQRUgNV_n-5SQhEioyjM8nzt0ns_DEU0DtzlY2SI7GB3bqUyU0Tb8drDYfErUfoI9AuN-h4/s1600/git-main.gif",
-      "importance": 6,
       "paywall": false
     },
     {
@@ -118,7 +158,7 @@
       "url": "https://thegadgetflow.com/blog/know-your-agent-kya-definition/",
       "source": "Gadget Flow",
       "date": "2026-12-15",
-      "summary": "The article defines \"Know Your Agent\" (KYA) as a risk-based framework for verifying AI agent identity and binding it to an accountable human or organization before the agent acts. It distinguishes KYA from related concepts like KYC, KYH, and workforce identity in the context of non-human/agentic identity management.",
+      "summary": "The article defines \"Know Your Agent\" (KYA) as a risk-based framework for verifying AI agent identities and binding them to accountable human or organizational principals before the agent takes action. It contrasts KYA with related identity concepts including KYC, KYH, and workforce identity in the context of emerging agentic AI systems.",
       "image": "https://thegadgetflow.com/wp-content/uploads/2026/12/Know-Your-Agent-blog-featured.jpg",
       "importance": 7,
       "paywall": false
@@ -128,7 +168,7 @@
       "url": "https://github.com/sergiught/auth0-mock",
       "source": "Github.com",
       "date": "2026-12-15",
-      "summary": "A developer released \"auth0-mock,\" an open-source tool that simulates the Auth0 HTTP API for local testing and development environments. The mock server generates real RS256 JWTs and covers 400+ Management API endpoints without requiring code changes.",
+      "summary": "A developer released \"auth0-mock,\" an open-source tool that simulates the Auth0 HTTP API for local development and testing environments. The mock supports real RS256 JWTs and over 400 Management API endpoints without requiring code changes to existing applications.",
       "image": "https://repository-images.githubusercontent.com/780516775/29aaffac-ab7c-464d-817d-27e1874592cc",
       "importance": 4,
       "paywall": false
@@ -138,18 +178,8 @@
       "url": "https://www.univention.com/blog-en/2026/12/ucs-5-2-8-release-passkeys-ad-takeover/",
       "source": "Univention.com",
       "date": "2026-12-15",
-      "summary": "Univention Corporate Server released UCS 5.2-8, adding passkey support for passwordless authentication via Keycloak, expanded Active Directory takeover compatibility up to Windows Server 2016, and a preview of delegated administration through its Guardian feature. The update introduces FIDO2/WebAuthn-based authentication options including fingerprint, face recognition, and security keys as alternatives to passwords.",
+      "summary": "Univention released UCS 5.2-8, adding passkey support for passwordless authentication via Keycloak, expanded Active Directory takeover support up to Windows Server 2016, and a preview of delegated administration through its Guardian feature. The update introduces FIDO2-based authentication options including fingerprint, face recognition, and security keys as alternatives to passwords.",
       "image": "https://www.univention.de/wp-content/uploads/2026/12/UCS-5.2-8-Release-EN.png",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "source": "The Hacker News",
-      "date": "2026-12-14",
-      "summary": "A malicious campaign dubbed SoftSeal abused a Microsoft 365 flaw to spoof over 100 brands and bypass email authentication checks, sending tens of millions of emails. The attackers impersonated organizations including GitHub, Cisco, and Accenture by exploiting Microsoft 365 infrastructure to circumvent standard email authentication mechanisms.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg",
       "importance": 6,
       "paywall": false
     },
@@ -168,39 +198,9 @@
       "url": "https://aws.amazon.com/blogs/security/extend-aws-sign-in-duration-up-to-90-days-for-aws-cli-sdk-and-mcp/",
       "source": "Amazon.com",
       "date": "2026-12-14",
-      "summary": "AWS has extended the maximum sign-in session duration to 90 days for AWS CLI, SDK, and OAuth-enabled applications such as the AWS MCP server. This update affects authentication and re-authentication frequency for developers and administrators using AWS identity and access tooling.",
+      "summary": "AWS has extended the maximum sign-in session duration to 90 days for AWS CLI and OAuth-enabled applications such as the AWS MCP server. The update also includes additional related authentication configuration capabilities for these tools.",
       "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2025/09/15/businessman-unlocking-lock-touch-screen-1260x630.jpg",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "RSA ID Plus Sovereign brings passwordless authentication to air-gapped networks",
-      "url": "https://www.helpnetsecurity.com/2026/12/14/rsa-id-plus-sovereign/",
-      "source": "Help Net Security",
-      "date": "2026-12-14",
-      "summary": "RSA has announced RSA ID Plus Sovereign, a deployment option for its ID Plus IAM platform that will be generally available in January 2027. The solution enables organizations to run the complete IAM platform in private cloud, data center, or air-gapped network environments with passwordless authentication capabilities.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "jumpserver — Updated!",
-      "url": "https://kitploit.com/en/posts/jumpserver-b531300ada2856ae",
-      "source": "Kitploit.com",
-      "date": "2026-12-14",
-      "summary": "JumpServer, an open-source Privileged Access Management platform, has released an update. The platform provides DevOps and IT teams with secure access to SSH, RDP, Kubernetes, database, and RemoteApp endpoints via a web browser.",
-      "image": "https://assets.kitploit.com/production/public/tools/9035/0f9c64e97e720e22b1483be483fa6ea8438dee812c3d54b8b018a55155b9fff8.png",
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "The AWS assistant now provides general guidance to AWS Management Console users without IAM permissions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assistant-without-iam-permissions/",
-      "source": "Amazon.com",
-      "date": "2026-12-14",
-      "summary": "AWS has updated its assistant to provide general guidance to all AWS Management Console users without requiring IAM permissions to be configured. The change removes a previous requirement for administrators to set up IAM permissions before users could access the assistant's public AWS knowledge base.",
-      "image": null,
-      "importance": 5,
       "paywall": false
     },
     {
@@ -208,9 +208,9 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
       "date": "2026-12-10",
-      "summary": "The Imperialis threat group conducted a ransomware attack that pivoted between two related companies using credentials harvested from an initial intrusion. The attack demonstrates credential-based lateral movement across organizational boundaries, using stolen access credentials as the primary attack vector.",
+      "summary": "The Imperialis threat group conducted a ransomware attack using credentials harvested from one company to pivot and compromise a related sister company. The attack demonstrates credential-based lateral movement across organizational boundaries, highlighting risks in shared identity infrastructure between affiliated entities.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
-      "importance": 5,
+      "importance": 6,
       "paywall": false
     },
     {
@@ -228,7 +228,7 @@
       "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "source": "Krebs on Security",
       "date": "2026-11-10",
-      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities, including 63 critical flaws. Among the fixes is a zero-day vulnerability in Microsoft Outlook, alongside updates from other vendors including Adobe, Apple, Google, and Mozilla.",
+      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities, including 63 critical flaws. The update includes a zero-day vulnerability in Microsoft Outlook, alongside patches from Adobe, Apple, Google, and Mozilla.",
       "image": null,
       "importance": 5,
       "paywall": false
