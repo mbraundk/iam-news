@@ -1,12 +1,12 @@
 {
-  "updated": "December 19, 2026 at 09:04 UTC",
+  "updated": "December 20, 2026 at 09:14 UTC",
   "top_stories": [
     {
       "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
       "url": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
       "source": "The Hacker News",
       "date": "2026-12-18",
-      "summary": "1Password suffered a security breach in which an attacker used a stolen developer token to push unreviewed code to a production service and download customer account records. The attack originated from a fake job interview used to compromise a developer, though encrypted vaults and their protective keys were not accessed.",
+      "summary": "A threat actor used a stolen developer token to push unreviewed code to a 1Password production service and download customer account records. The attack originated from a fake job interview used to compromise developer credentials, though encrypted vaults and their protection keys were not accessed.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg",
       "importance": 8,
       "paywall": false
@@ -16,7 +16,7 @@
       "url": "https://securityaffairs.com/205827/hacking/u-s-cisa-adds-barracuda-drupal-and-ping-identity-pingam-flaws-to-its-known-exploited-vulnerabilities-catalog.html",
       "source": "Securityaffairs.com",
       "date": "2026-12-17",
-      "summary": "CISA added Ping Identity PingAM vulnerabilities to its Known Exploited Vulnerabilities catalog, alongside flaws in Barracuda and Drupal. The inclusion in the KEV catalog indicates these Ping Identity PingAM flaws are being actively exploited in the wild, requiring federal agencies to remediate them within a mandatory timeframe.",
+      "summary": "CISA added vulnerabilities affecting Ping Identity PingAM, Barracuda, and Drupal to its Known Exploited Vulnerabilities catalog. The inclusion of PingAM flaws signals active exploitation of a major IAM platform, requiring organizations to prioritize patching.",
       "image": "https://securityaffairs.com/wp-content/uploads/2020/07/CISA.jpeg",
       "importance": 8,
       "paywall": false
@@ -26,7 +26,7 @@
       "url": "https://1password.com/blog/security-incident-technical-analysis-nov-2026",
       "source": "1password.com",
       "date": "2026-12-17",
-      "summary": "1Password published a detailed post-incident report on a security breach in which attackers gained access to production systems within 21 minutes via a fake interview attack vector. The report covers root causes, the attack chain, and subsequent security improvements made to the password manager and identity platform.",
+      "summary": "1Password published a detailed post-incident report covering a security breach in which attackers moved from a fake interview to production access in 21 minutes. The report details root causes and the security improvements implemented in response.",
       "image": "https://images.ctfassets.net/3091ajzcmzlr/3yu0DTU3edoU7HK8MxkW54/c5e7801fb8c0d7d52295da96af7e8013/business_2x.webp",
       "importance": 8,
       "paywall": false
@@ -36,29 +36,39 @@
       "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
       "source": "Amazon.com",
       "date": "2026-12-16",
-      "summary": "AWS has launched Cross Organization Delegation and Access (CODA), a new feature within AWS Identity and Access Management. The feature enables AWS Partners, MSPs, and central IT teams to securely manage multiple customer AWS accounts at scale without the previous provisioning limitations.",
+      "summary": "AWS has launched Cross Organization Delegation and Access (CODA), a new feature within AWS Identity and Access Management. The feature enables AWS Partners, MSPs, and central IT teams to securely manage multiple customer AWS accounts at scale without the previous provisioning complexities.",
       "image": null,
       "importance": 8,
       "paywall": false
     },
     {
-      "title": "AWS IAM Identity Center now supports multiple external identity providers",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
-      "source": "Amazon.com",
-      "date": "2026-12-16",
-      "summary": "AWS IAM Identity Center has added support for connecting up to three external identity providers (IdPs) simultaneously to a single instance. The feature supports SAML 2.0 IdPs including Okta, Microsoft Entra ID, and Ping Identity, with each IdP provisioning its own users independently.",
-      "image": null,
-      "importance": 8,
+      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
+      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
+      "source": "Dark Reading",
+      "date": "2026-12-15",
+      "summary": "IBM has revised its post-quantum cryptography (PQC) migration roadmap in response to AI-discovered cryptographic weaknesses. The accelerated timeline specifically targets identity systems, digital signatures, and public/private key infrastructure.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
+      "importance": 7,
       "paywall": false
     }
   ],
   "news": [
     {
+      "title": "Week in review: Deloitte breach exposes staff data, NemesIIS attacks escalate to ransomware",
+      "url": "https://www.helpnetsecurity.com/2026/12/20/week-in-review-deloitte-breach-exposes-staff-data-nemesiis-attacks-escalate-to-ransomware/",
+      "source": "Help Net Security",
+      "date": "2026-12-20",
+      "summary": "This week-in-review article covers multiple security stories including research showing that signed credentials from digital identity systems like the EU Digital Identity Wallet can be exploited for automated bribery attacks. Researchers demonstrated four working attacks pairing signed identity records with smart contracts or hardware to execute the scheme.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2023/12/01112502/cybersecurity_week_in_review1.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
       "title": "Side-channel attack could leak 1Password vault data to any site",
       "url": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
       "source": "Bleeping Computer",
       "date": "2026-12-18",
-      "summary": "A vulnerability in the 1Password browser extension can leak sensitive vault data, including email addresses, names, and credit card information, to any website visited while the vault is unlocked. The flaw exists in the extension's default configuration and operates as a side-channel attack.",
+      "summary": "A vulnerability in 1Password's browser extension can leak sensitive vault data including email addresses, names, and credit card information to any website visited while the vault is unlocked. The flaw exists in the extension's default configuration and operates as a side-channel attack.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1password.jpg",
       "importance": 6,
       "paywall": false
@@ -68,7 +78,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
       "source": "Bleeping Computer",
       "date": "2026-12-18",
-      "summary": "SonicWall disclosed a critical authentication bypass vulnerability in its SMA1000 appliances that is actively being exploited in attacks. A patch was released to address the flaw, which allows attackers to bypass authentication controls on the secure mobile access platform.",
+      "summary": "SonicWall has disclosed a critical authentication bypass vulnerability in its SMA1000 secure mobile access appliances that is being actively exploited. A patch was released and customers are being warned to apply it immediately.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall.jpg",
       "importance": 7,
       "paywall": false
@@ -78,9 +88,9 @@
       "url": "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
       "source": "Bleeping Computer",
       "date": "2026-12-18",
-      "summary": "1Password disclosed that its November security breach originated from a fake job interview attack that infected a developer's personal computer with malware. The compromised device provided attackers access that led to the theft of customer data from the password manager provider.",
+      "summary": "1Password disclosed that a November security breach resulting in customer data theft originated from malware installed on a developer's personal computer during a fake job interview. The attack vector involved social engineering through a fraudulent job interview process that compromised an employee's personal device, leading to access of customer data.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/1Password.jpg",
-      "importance": 6,
+      "importance": 7,
       "paywall": false
     },
     {
@@ -88,18 +98,8 @@
       "url": "https://www.helpnetsecurity.com/2026/12/18/persona-voice-attestation/",
       "source": "Help Net Security",
       "date": "2026-12-18",
-      "summary": "Persona has launched Voice Attestation, a feature that requires users to read randomized digits aloud and verbally state the action they are authorizing in a short video selfie. The capability builds on Persona's existing identity verification and liveness detection to confirm user presence and explicit consent during sensitive transactions, targeting phishing and injection attack vectors.",
+      "summary": "Persona has launched Voice Attestation, a feature that requires users to read randomized digits aloud and verbally state what action they are authorizing in a short video selfie. The capability builds on Persona's existing identity verification and liveness detection to confirm user presence and explicit consent during authentication events.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Booking.com discloses second breach this year, customers’ ID verification data exposed",
-      "url": "https://www.helpnetsecurity.com/2026/12/18/booking-com-identity-verification-data-breach/",
-      "source": "Help Net Security",
-      "date": "2026-12-18",
-      "summary": "Booking.com disclosed a data breach at a third-party identity verification service provider that exposed customers' ID verification data. The company did not name the provider, disclose the attack vector, the timing of unauthorized access, or the number of affected customers.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/04/14132441/booking-com-1500.webp",
       "importance": 7,
       "paywall": false
     },
@@ -108,8 +108,38 @@
       "url": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
       "source": "The Hacker News",
       "date": "2026-12-18",
-      "summary": "CISA added a critical vulnerability in Ping Identity PingAM (CVE-2026-133146, CVSS 9.5) to its Known Exploited Vulnerabilities catalog alongside flaws in Barracuda ESG and Drupal Core. The PingAM flaw is classified as an incomplete list of disallowed inputs vulnerability and is confirmed to be under active exploitation.",
+      "summary": "CISA has added a critical vulnerability in Ping Identity PingAM (CVE-2026-133146, CVSS 9.5) to its Known Exploited Vulnerabilities catalog alongside flaws in Barracuda ESG and Drupal Core. The PingAM vulnerability, classified as an incomplete list of disallowed inputs flaw, is under active exploitation according to CISA.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
+      "url": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
+      "source": "HackRead",
+      "date": "2026-12-18",
+      "summary": "Hackers impersonated IT support staff via Microsoft Teams calls to gain access and steal files from SharePoint at two organizations. Cynet's investigation found evidence of Microsoft 365 session token reuse, indicating session hijacking techniques were used to bypass authentication controls.",
+      "image": "https://hackread.com/wp-content/uploads/2026/12/hackers-it-support-microsoft-teams-sharepoint-files.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Securing and Governing AI Agents: Predictions CIOs, CISOs, and CAIOs Can’t Ignore",
+      "url": "https://drive.starcio.com/2026/12/securing-and-governing-ai-agents-predictions-cios-cisos-and-caios-cant-ignore/",
+      "source": "Starcio.com",
+      "date": "2026-12-18",
+      "summary": "A compiled set of expert predictions addresses the security and governance of AI agents through 2027, focusing on agent identity, least-privilege access, and accountability frameworks. Key themes include evolving agent identity management, dedicated oversight roles, and defenses against AI agent manipulation.",
+      "image": "https://i0.wp.com/drive.starcio.com/wp-content/uploads/2026/12/2027-Predictions-Part-1-Securing-and-Governing-AI-Agents.jpg?fit=1600%2C900&ssl=1",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "Privileged Access Has Outgrown the Admin: See Findings in the 2026 Gartner® Magic Quadrant™ for PAM",
+      "url": "https://www.infosecurity-magazine.com/blogs/privileged-access-has-outgrown-the/",
+      "source": "Infosecurity Magazine",
+      "date": "2026-12-18",
+      "summary": "Gartner has released its 2026 Magic Quadrant for Privileged Access Management (PAM), evaluating vendors across the evolving PAM landscape. The report addresses expanded privileged identity coverage across cloud environments, automation, and AI workloads.",
+      "image": "https://assets.infosecurity-magazine.com/webpage/og/c0a3e3ed-5b90-409c-a201-0213c817c251.jpg",
       "importance": 7,
       "paywall": false
     },
@@ -118,7 +148,7 @@
       "url": "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
       "source": "Bleeping Computer",
       "date": "2026-12-17",
-      "summary": "Booking.com disclosed a data breach at a third-party identity verification service provider that exposed sensitive personal information. The compromised data includes identification document data, highlighting risks associated with outsourced identity verification services.",
+      "summary": "Booking.com has issued a warning about a data breach at a third-party identity verification service provider. The breach exposed sensitive personal information including identification document data belonging to Booking.com users.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/04/13/Booking.jpg",
       "importance": 7,
       "paywall": false
@@ -128,7 +158,7 @@
       "url": "https://thehackernews.com/2026/12/suspected-hack-for-hire-group-targets.html",
       "source": "The Hacker News",
       "date": "2026-12-17",
-      "summary": "Proofpoint researchers identified a hack-for-hire threat group called TA393 conducting credential phishing campaigns targeting government, investment, and energy organizations in the UAE and Saudi Arabia. The campaign, observed between November 2025 and September 2026, also targets consultancies, law firms, and advisory institutions operating in those sectors.",
+      "summary": "A threat group called TA393 has been conducting credential phishing campaigns targeting government, investment, and energy organizations in the UAE and Saudi Arabia, as well as associated consultancies and law firms. The activity was observed by Proofpoint between November 2025 and September 2026 and is attributed to an espionage-motivated hack-for-hire cluster.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjNiDawotjbO0dNrkROOZvTtxqw6Lk0-QNgbfcZGJfxs5g5POipArnn3OLsqi2X08xywg9PmNv7rg4sg_9xfUKvS0Jcy99aqswJagGLHN7ecQHXDMSQ0kp30pfwwgxKLMu1dReB7o1icgvg0GWt95QFfncq7qDf1RcYCspLzX9S4zkjiBS8_oJZkaWqe-cX/s1600/phishing-hook.jpg",
       "importance": 5,
       "paywall": false
@@ -138,7 +168,7 @@
       "url": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
       "source": "The Hacker News",
       "date": "2026-12-17",
-      "summary": "A critical path traversal vulnerability (CVE-2026-142383, CVSS 9.8) in Fortinet FortiWeb is being actively exploited to plant admin backdoors that persist after patching. The flaw allows remote unauthenticated attackers to bypass authentication and execute requests with administrator privileges.",
+      "summary": "A critical path traversal vulnerability (CVE-2026-142383, CVSS 9.8) in Fortinet FortiWeb is being actively exploited in the wild, allowing remote unauthenticated attackers to bypass authentication and execute requests as administrator. Attackers are planting admin backdoors that persist even after patching has been applied.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg",
       "importance": 7,
       "paywall": false
@@ -148,7 +178,7 @@
       "url": "https://www.digitaljournal.com/article/facesign-launches-new-human-verification-technology-to-tackle-ai-fraud-and-unauthorised-transactions/",
       "source": "Digital Journal",
       "date": "2026-12-17",
-      "summary": "FaceSign, a cybersecurity startup founded by SMS authentication pioneers, has raised $3.7 million to develop human verification technology. The technology aims to verify both user identity and genuine intent behind digital transactions, targeting AI fraud and unauthorized transaction scenarios.",
+      "summary": "FaceSign, a cybersecurity startup founded by SMS authentication pioneers, has raised $3.7 million to develop human verification technology. The technology aims to verify both user identity and genuine intent behind digital transactions, targeting AI fraud and unauthorized transactions.",
       "image": "https://www.digitaljournal.com/wp-content/uploads/primages/Facial2a.jpg",
       "importance": 6,
       "paywall": false
@@ -158,7 +188,7 @@
       "url": "https://aws.amazon.com/blogs/security/manage-time-bound-access-to-customer-accounts-with-aws-iam-cross-organization-delegation-and-access/",
       "source": "Amazon.com",
       "date": "2026-12-17",
-      "summary": "AWS has announced IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management. CODA enables service providers to manage time-bound access to AWS accounts outside their organization without requiring permanent provisioning of IAM identities.",
+      "summary": "AWS has announced IAM Cross Organization Delegation and Access (CODA), a new capability in AWS Identity and Access Management. CODA enables service providers to manage time-bound access to AWS accounts outside their organization without requiring traditional provisioning steps.",
       "image": "https://d2908q01vomqb2.cloudfront.net/22d200f8670dbdb3e253a90eee5098477c95c23d/2026/05/04/lock1-pixabay-1260x630.jpg",
       "importance": 7,
       "paywall": false
@@ -168,7 +198,7 @@
       "url": "https://www.centarro.io/blog/single-sign-across-separate-domains-drupal-without-identity-provider",
       "source": "Centarro.io",
       "date": "2026-12-17",
-      "summary": "Centarro has published a method for implementing single sign-on across separate Drupal domains without a dedicated identity provider. The approach targets multi-brand companies running separate domains who want seamless authentication between sister brand websites.",
+      "summary": "Centarro has published a method for implementing Single Sign-On across separate Drupal domains without a dedicated identity provider. The approach targets multi-brand companies running separate domains who want seamless authentication between sister brand websites.",
       "image": "https://www.centarro.io/sites/default/files/styles/hero/public/2026-12/SingleSignOn.png?itok=d7rXo0Oi",
       "importance": 4,
       "paywall": false
@@ -178,59 +208,9 @@
       "url": "https://aws.amazon.com/blogs/machine-learning/trust-in-depth-at-work-let-agents-do-more-on-your-terms/",
       "source": "Amazon.com",
       "date": "2026-12-16",
-      "summary": "AWS has published guidance on applying identity and access management principles to AI agents, using a framework called \"Trust in Depth\" structured around four questions for governing agent permissions. The post covers AWS Greenlight and AWS IAM controls specifically designed for AI agents acting on behalf of organizations.",
+      "summary": "AWS has published guidance on applying identity and access management principles to AI agents, framing agent authorization through a \"Trust in Depth\" model. The post covers how AWS Greenlight and AWS IAM can be used to control and scope the permissions granted to AI agents acting on behalf of organizations.",
       "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/15/ML-22601-featured-image-1121x630.png",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "keycloak v26.8.3",
-      "url": "https://kitploit.com/en/posts/keycloak-51c2d37a84635103",
-      "source": "Kitploit.com",
-      "date": "2026-12-16",
-      "summary": "Keycloak released version 26.8.3 of its open source identity and access management platform. This is a maintenance/patch release for the widely used open source IAM solution supporting modern applications and services.",
-      "image": "https://assets.kitploit.com/production/public/tools/50743/f62b3e3d2e3b70008a97b2c459aaed5342b1b8144b52d491e5ef016d9b7ecc60-social-v1.webp",
-      "importance": 3,
-      "paywall": false
-    },
-    {
-      "title": "IBM Resets PQC Timeline, Moves Trust Roots Up",
-      "url": "https://www.darkreading.com/cybersecurity-operations/ibm-resets-pqc-timeline-moves-trust-roots",
-      "source": "Dark Reading",
-      "date": "2026-12-15",
-      "summary": "IBM has revised its post-quantum cryptography (PQC) migration roadmap after AI-discovered cryptographic weaknesses prompted urgency. The accelerated timeline prioritizes identity, digital signatures, and public/private key infrastructure components.",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltdf57e923c66578ef/6b229390b448d9272e5771ee/Crisis-Planning-XiXinXing-Alamy.jpg?width=720&quality=80&disable=upscale",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Know Your Agent (KYA) definition: how it differs from KYC, KYH and workforce identity",
-      "url": "https://thegadgetflow.com/blog/know-your-agent-kya-definition/",
-      "source": "Gadget Flow",
-      "date": "2026-12-15",
-      "summary": "The article defines \"Know Your Agent\" (KYA) as a risk-based framework for verifying AI agent identity and binding it to an accountable human or organization before the agent takes action. It contrasts KYA with related concepts including KYC, KYH, and workforce identity, addressing the emerging IAM challenge of non-human/agentic identity management.",
-      "image": "https://thegadgetflow.com/wp-content/uploads/2026/12/Know-Your-Agent-blog-featured.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026",
-      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/",
-      "source": "Microsoft.com",
-      "date": "2026-12-15",
-      "summary": "Microsoft has been named an Overall Leader in the KuppingerCole Analysts Leadership Compass for AI Security Posture Management (AI-SPM) 2026. The recognition covers Microsoft's capabilities in managing AI security risks across agents, identities, sensitive data, and cloud environments.",
-      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/12/KuppingerCole-2.jpg",
-      "importance": 4,
-      "paywall": true
-    },
-    {
-      "title": "Show HN: Auth0-mock – a local Auth0 for tests that remembers what you create",
-      "url": "https://github.com/sergiught/auth0-mock",
-      "source": "Github.com",
-      "date": "2026-12-15",
-      "summary": "A developer released \"auth0-mock,\" an open-source tool that simulates the Auth0 HTTP API for local testing and development environments. The tool generates real RS256 JWTs and covers 400+ Management API endpoints without requiring code changes.",
-      "image": "https://repository-images.githubusercontent.com/780516775/29aaffac-ab7c-464d-817d-27e1874592cc",
-      "importance": 4,
       "paywall": false
     },
     {
@@ -238,7 +218,7 @@
       "url": "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
       "source": "Dark Reading",
       "date": "2026-12-10",
-      "summary": "The Imperialis threat group conducted a ransomware attack that pivoted between two related companies using credentials harvested from an initial intrusion. The attack demonstrates credential-based lateral movement across organizational boundaries as a key attack vector.",
+      "summary": "The Imperialis threat group conducted a ransomware attack using credentials harvested from one company to gain access to a related sister company. The attack demonstrates credential-based lateral movement across organizational boundaries as part of a coordinated intrusion campaign.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt70f9395e2bb26a45/6b1ad29a7f34885e90586181/waves-Jordan_Lye-Getty-1514121703.jpg?width=720&quality=80&disable=upscale",
       "importance": 5,
       "paywall": false
@@ -248,7 +228,7 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "U.S. House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
