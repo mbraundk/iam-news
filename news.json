@@ -1,12 +1,12 @@
 {
-  "updated": "December 23, 2026 at 09:48 UTC",
+  "updated": "December 24, 2026 at 10:04 UTC",
   "top_stories": [
     {
       "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
       "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
       "source": "Help Net Security",
       "date": "2026-12-23",
-      "summary": "Ivanti shut down all commercial cloud environments of its ITSM platform after an AI-driven attack compromised a database containing customer credentials used for email, login systems, and business application integrations. Hundreds of customers reported exploitation attempts against those stolen credentials, according to Ivanti's security advisory.",
+      "summary": "Ivanti shut down all commercial cloud environments of its ITSM platform after an AI-driven attack compromised a database containing customer credentials used for integrations with email, login systems, and business applications. Hundreds of customers have reported exploitation attempts against the stolen credentials, which were used to connect Ivanti's platform to external systems.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/09/25140511/ivanti-2-1500.webp",
       "importance": 9,
       "paywall": false
@@ -16,17 +16,27 @@
       "url": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
       "source": "The Hacker News",
       "date": "2026-12-23",
-      "summary": "Hackers who breached Ivanti's cloud service desk stole credentials to access customer Microsoft tenants, then created their own application secrets to maintain persistent access. Microsoft confirmed that simply replacing the originally stolen credentials is insufficient remediation, as attacker-created app secrets provide continued access.",
+      "summary": "Microsoft revealed that attackers who breached Ivanti's cloud service desk used stolen credentials to access customer Microsoft tenants, where they created their own application secrets to maintain persistent access. Simply replacing the originally stolen credentials is insufficient for remediation, as the attacker-created app secrets provide an independent path back into compromised environments.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg",
       "importance": 9,
       "paywall": false
+    },
+    {
+      "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
+      "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
+      "source": "Microsoft.com",
+      "date": "2026-12-23",
+      "summary": "Threat actor Storm-3429 exploited valid Ivanti-linked application credentials to gain unauthorized access to Microsoft Entra tenants and conduct mailbox reconnaissance via Microsoft Graph. The attack leveraged compromised app secrets from Ivanti integrations to authenticate into Entra environments, with guidance provided on investigation, containment, and recovery steps.",
+      "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg",
+      "importance": 9,
+      "paywall": true
     },
     {
       "title": "Critical Keycloak flaw reportedly exploited to hijack accounts",
       "url": "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
       "source": "BleepingComputer",
       "date": "2026-12-21",
-      "summary": "A critical authentication bypass vulnerability in Keycloak is reportedly being actively exploited, allowing attackers to hijack user accounts including administrator accounts without credentials or MFA. The flaw enables complete account takeover by bypassing both password authentication and multi-factor authentication controls.",
+      "summary": "A critical authentication bypass vulnerability in Keycloak is reportedly being actively exploited, enabling attackers to hijack user accounts including administrator accounts. The exploit allows account takeover without requiring passwords or completing MFA challenges.",
       "image": "https://www.bleepstatic.com/content/hl-images/2022/10/09/cyber-key.jpg",
       "importance": 9,
       "paywall": false
@@ -36,29 +46,79 @@
       "url": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
       "source": "The Hacker News",
       "date": "2026-12-22",
-      "summary": "A newly discovered adversary-in-the-middle phishing kit called \"Demon Cookies\" enables attackers to bypass MFA and take over Microsoft 365 accounts by stealing session cookies. The kit was identified by ZeroBEC following a phishing campaign disguised as an Adobe Sign request, using AitM techniques to intercept authenticated sessions.",
+      "summary": "A newly discovered adversary-in-the-middle phishing kit called \"Demon Cookies\" bypasses Microsoft 365 MFA by stealing session cookies during phishing attacks. The kit was identified by ZeroBEC following a phishing campaign disguised as an Adobe Sign request, allowing account takeover despite MFA protections being in place.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg",
-      "importance": 8,
-      "paywall": false
-    },
-    {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "date": "2026-12-22",
-      "summary": "Microsoft has disclosed details of an AI-assisted threat campaign, tracked as Storm-3429, targeting Ivanti service principals and application integrations within Microsoft Entra ID tenants since December 19, 2026. The campaign involved unauthorized access and abuse of application credentials tied to Entra ID, directly implicating identity infrastructure and service principal security.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
       "importance": 8,
       "paywall": false
     }
   ],
   "news": [
     {
+      "title": "Healthcare has the worst record on identity recovery testing",
+      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
+      "source": "Help Net Security",
+      "date": "2026-12-24",
+      "summary": "Quest's State of ITDR 2027 report finds that 65% of organizations struggle to monitor or secure non-human identities, up from 51% the previous year. Service accounts, API keys, application identities, and AI agents are identified as the primary challenges, with healthcare organizations performing worst on identity recovery testing.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/14074133/identity-face-1500.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
+      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "summary": "A critical vulnerability (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated attackers to reset passwords of any local user account, including the Global Owner admin account. The flaw affects installations with self-registration enabled, which MongoDB describes as the default configuration.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+      "url": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "summary": "Redis confirmed that credentials stolen during a recent breach of its development systems were subsequently used to gain unauthorized access. The company has restricted the identified unauthorized access but continues to observe attempts to use the exposed credentials, with no additional affected customers identified.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg",
+      "importance": 4,
+      "paywall": false
+    },
+    {
+      "title": "Why Helpdesk Verification Has to Work Both Ways",
+      "url": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "summary": "The article addresses helpdesk social engineering attacks, specifically scenarios where attackers impersonate IT service desk personnel via Microsoft Teams to gain remote access through tools like Quick Assist. The piece focuses on bidirectional identity verification at the helpdesk level as a defense against vishing and impersonation-based access attacks.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+      "url": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+      "source": "The Hacker News",
+      "date": "2026-12-23",
+      "summary": "An attacker regained access to Scylla Cloud using stolen credentials that ScyllaDB had already deleted from its Jenkins server, because the issuing services had not revoked them. The incident highlights a credential lifecycle management failure where credential deletion at the source did not propagate to revocation across dependent services.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Identity Security 2027: Four Predictions and Recommendations",
+      "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+      "source": "Dark Reading",
+      "date": "2026-12-22",
+      "summary": "An identity security forecast outlines four predicted trends for 2027: agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation. The piece offers accompanying recommendations alongside each prediction for identity security practitioners.",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
+      "importance": 6,
+      "paywall": false
+    },
+    {
       "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
       "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
       "source": "Bleeping Computer",
       "date": "2026-12-22",
-      "summary": "Dicker Data, a major Australian technology distributor, confirmed hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed several customer tenancies. The attack targeted CSP management infrastructure, which provides privileged administrative access to manage Microsoft cloud environments on behalf of customers.",
+      "summary": "Dicker Data, a major Australian technology distributor, confirmed hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed multiple customer tenancies. The breach targeted CSP management infrastructure, which provides privileged administrative access to customer Microsoft cloud environments.",
       "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
       "importance": 7,
       "paywall": false
@@ -68,9 +128,19 @@
       "url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
       "source": "The Hacker News",
       "date": "2026-12-22",
-      "summary": "The W3C suffered a breach via its public HTML validator, forcing a full password reset after an attacker copied hashed account passwords. The attacker had 32 hours of internal access before being cut off, exposing credential data across the organization's accounts.",
+      "summary": "The W3C suffered a breach via a vulnerability in its public HTML validator, resulting in the theft of hashed account passwords for all user accounts. The attacker had 32 hours of internal access before being cut off, prompting the organization to reset all account passwords.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg",
       "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
+      "url": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "source": "The Hacker News",
+      "date": "2026-12-22",
+      "summary": "Microsoft has linked credential abuse targeting Ivanti service principals and Entra ID application integrations to a threat actor tracked as Storm-3429, active since December 19, 2026. The campaign involved unauthorized access and use of application credentials within Microsoft Entra ID tenants, with Microsoft noting AI-assisted techniques were employed in the attacks.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0MEfBnWNIrrsV-37K-tak5zNSqgFcjuZDkrhgMDNXdJOuPWqxh3RlvP9KiJPPzam5OK-jobUdFuISO8OUhQfRqG1oZavkslNFBU34AZrAhOWb2_ooyhRmas9GXGUCqR-QHrESris9iFI7FPEDv3659mwgKtz9IuShC1eoldxh7vL32Yrgno4HUWm45Dgc/s1600/ivanti-hacks.jpg",
+      "importance": 8,
       "paywall": false
     },
     {
@@ -78,7 +148,7 @@
       "url": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
       "source": "The Hacker News",
       "date": "2026-12-22",
-      "summary": "Marketing automation platform ClickDimensions took its service offline after hackers abused customer application secrets across 18 tenants. The incident involves unauthorized access to app secrets/credentials, raising concerns about secrets management and application-level access controls.",
+      "summary": "Marketing automation platform ClickDimensions took its service offline after hackers abused customer application secrets across 18 tenants. The incident involves unauthorized access to app secrets/credentials, which are a core concern for IAM and secrets management professionals.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVToHsiF5fqHzUwWqm9qkXI7-5BjpvM8g0Bk1DUHMULhE2s3aXz2ndr0aGc71BuJRKn1mgWqOyasT0le3wG47iOdgDwccCC9Iiq8KX6eklJIRr83IGY2Fe76Ms0d_Y8nTYnq5kOIZPvj5K0qdlzJW8iNKiD4Fzn6h8HeBHPYmaTo5UnuDwHsFhyphenhyphenr0dQD-I/s1600/click-down.jpg",
       "importance": 6,
       "paywall": false
@@ -88,9 +158,49 @@
       "url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
       "source": "The Hacker News",
       "date": "2026-12-22",
-      "summary": "Ivanti took its cloud-hosted ITSM service offline after attackers accessed a database containing customer credentials stored on the platform. The harvested credentials were subsequently used against a limited number of customer Microsoft 365 environments, constituting a credential compromise and unauthorized access incident.",
+      "summary": "Ivanti took its cloud-hosted ITSM service offline after attackers accessed a database of customer credentials stored on the platform. The stolen credentials were subsequently used against a limited number of customer Microsoft 365 environments.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPD4tmTaKxjqo0k9Bs1qsvnZ3KwNogv_NjET0N-ArjmlHTxExFoPkqa8SuZMdD1foI0TMaaZMBPxdlrRHRKB8p7Dl0SJNmVR-TLz3ZM4evfg7eSM2_-Kdu-GmtN1MXoDP8Hua4c1TBFsv6EjRz5F1Xw1UfYNf1T1tvdLzpxnG99nxqPYyc-iNCiGg_rII/s1600/ivanti-down.jpg",
       "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "NSPM-19: Find Every Endpoint in 30 Days. Good Luck With That.",
+      "url": "https://www.forrester.com/blogs/nspm-19-find-every-endpoint-in-30-days-good-luck-with-that/",
+      "source": "Forrester.com",
+      "date": "2026-12-22",
+      "summary": "The White House released NSPM-19 on December 11, directing federal agencies to identify all externally connected IT and OT assets within 30 days and implement appropriate security controls. The memorandum requires agencies to assess risks and vulnerabilities across their endpoint inventory, which has direct implications for access management and zero trust implementation in federal environments.",
+      "image": "https://go.forrester.com/wp-content/uploads/2026/12/NSPM-19-Find-Every-Endpoint-in-30-Days.-Good-Luck-With-That-scaled.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
+      "title": "Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement)",
+      "url": "https://seclists.org/oss-sec/2026/q4/1275",
+      "source": "Seclists.org",
+      "date": "2026-12-22",
+      "summary": "Apache Syncope released versions 4.2.0 and 4.1.5 on December 18, 2026, fixing 24 CVEs across affected versions. The vulnerabilities impact Apache Syncope 3.0.0-M0 through 3.0.16 and 4.0.0-M0 and later versions.",
+      "image": "https://seclists.org/images/oss-sec-img.png",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Airia expands AI control plane with agent identity and delegation controls",
+      "url": "https://www.helpnetsecurity.com/2026/12/22/airia-ai-agent-identity/",
+      "source": "Help Net Security",
+      "date": "2026-12-22",
+      "summary": "Airia has expanded its enterprise AI control plane to include built-in agent identity and delegation controls for AI agents. Each model and tool call made through the platform is bound to a verified agent identity, with granular controls over how agents exercise and delegate authority.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/11/28150559/hns-large_logo.webp",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Palo Alto, Okta and Fortinet Stocks Are All on Pace for Their Best Years Ever",
+      "url": "https://biztoc.com/x/0b899b3e9bec4be9",
+      "source": "Biztoc.com",
+      "date": "2026-12-22",
+      "summary": "Palo Alto Networks, Okta, and Fortinet stocks are on pace for their best annual performance since their respective IPOs entering the final trading sessions of 2026. The article focuses on stock price performance and market gains rather than product, security, or IAM-specific developments.",
+      "image": "https://cdn.biztoc.com/0b899b3e9bec4be9_s.webp",
+      "importance": 2,
       "paywall": false
     },
     {
@@ -98,7 +208,7 @@
       "url": "https://kitploit.com/en/posts/vault-3d78e3d96d4f1ac4",
       "source": "Kitploit.com",
       "date": "2026-12-22",
-      "summary": "Vault version 2.2.3 has been released as a tool covering secrets management, encryption as a service, and privileged access management. No specific details about changes, fixes, or new features in this release are provided in the description.",
+      "summary": "Vault version 2.2.3 has been released, a tool covering secrets management, encryption as a service, and privileged access management. No specific details about changes, fixes, or new features in this release are provided in the description.",
       "image": "https://assets.kitploit.com/production/public/tools/3483/71f7d3dd33330158ec748ca22c865bfea9f2f8dc0ca778ff88ec6ca33a0cfe12.png",
       "importance": 3,
       "paywall": false
@@ -108,29 +218,9 @@
       "url": "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
       "source": "Dark Reading",
       "date": "2026-12-21",
-      "summary": "SelectQuote implemented access control improvements driven by SOX compliance requirements over a four-year period. The $1.6 billion insurance marketplace achieved broader security and operational benefits through the initiative, illustrating how regulatory compliance can drive identity governance improvements.",
+      "summary": "SelectQuote implemented access control improvements driven by SOX compliance requirements over a four-year period. The $1.6 billion insurance marketplace achieved broader security and operational benefits through the initiative.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt1db328306159ad8d/6b1b1bb1a1c916cced0cd3f8/access_Andrey_Popov_shutterstok.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "LastPass warns of new phishing attacks targeting master passwords",
-      "url": "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-21",
-      "summary": "LastPass has issued a warning about an active phishing campaign targeting users' master passwords and MFA codes. The attack uses fraudulent security notification messages to trick users into revealing their credentials.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/06/23/lastpass.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Coinbase discloses vendor data breach exposing KYC verification info",
-      "url": "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
-      "source": "Bleeping Computer",
-      "date": "2026-12-21",
-      "summary": "Coinbase disclosed that attackers breached AU10TIX, an identity verification service provider, stealing KYC (Know Your Customer) data belonging to some Coinbase customers. The compromised information includes identity verification data submitted as part of the KYC process, exposing a third-party identity verification vendor as the point of compromise.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/21/coinbase.jpg",
-      "importance": 7,
       "paywall": false
     },
     {
@@ -138,7 +228,7 @@
       "url": "https://www.helpnetsecurity.com/2026/12/21/vapor-panda-artex-ai-attacks/",
       "source": "Help Net Security",
       "date": "2026-12-21",
-      "summary": "A China-linked threat actor dubbed Vapor Panda used the ARTEX agentic AI framework to target approximately 290 organizations across nearly 60 countries, according to CrowdStrike. Okta subsequently published details on similar ARTEX-based attack techniques, directly involving the IAM vendor in threat intelligence reporting on this campaign.",
+      "summary": "A China-linked threat actor dubbed Vapor Panda used the ARTEX agentic AI framework to target approximately 290 organizations across nearly 60 countries. Okta released details on similar ARTEX-based attack techniques shortly after CrowdStrike's report, making this directly relevant to IAM professionals given Okta's involvement in analyzing the threat.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2025/06/25090250/ai_agent-1500.webp",
       "importance": 7,
       "paywall": false
@@ -148,9 +238,9 @@
       "url": "https://www.infosecurity-magazine.com/news/ico-record-year-cyberrelated-data/",
       "source": "Infosecurity Magazine",
       "date": "2026-12-21",
-      "summary": "The UK's Information Commissioner's Office (ICO) has recorded 3,270 cyber incidents resulting in personal data breaches, marking a record year. The report tracks breach volumes across sectors but does not focus specifically on identity or access management failures.",
+      "summary": "The UK's Information Commissioner's Office (ICO) has recorded 3,270 cyber incidents resulting in personal data breaches, marking a record year. The report tracks breach volumes reported to the regulator but does not focus on identity or access management specifics.",
       "image": "https://assets.infosecurity-magazine.com/webpage/og/efdd58fa-f62f-416b-a852-aa566a89cac2.jpg",
-      "importance": 4,
+      "importance": 3,
       "paywall": false
     },
     {
@@ -158,28 +248,8 @@
       "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_89ee171e-0a52-4777-b814-8aabe147039d",
       "source": "Yahoo Entertainment",
       "date": "2026-12-20",
-      "summary": "A financial analysis article identifies six AI-driven cybersecurity investment themes, including non-human identity security, citing Okta and Microsoft among key investment targets. The article is primarily an investment guide covering multiple security categories rather than focusing specifically on IAM developments.",
+      "summary": "A financial analysis article identifies six AI-driven cybersecurity investment themes, including non-human identity security and AI governance. Okta and Microsoft are listed among the recommended investment targets alongside CrowdStrike and Rubrik.",
       "image": null,
-      "importance": 5,
-      "paywall": false
-    },
-    {
-      "title": "Hackers Pose as IT Support on Microsoft Teams to Steal SharePoint Files",
-      "url": "https://hackread.com/hackers-it-support-microsoft-teams-sharepoint-files/",
-      "source": "HackRead",
-      "date": "2026-12-18",
-      "summary": "Hackers impersonated IT support staff via Microsoft Teams to gain access and steal files from SharePoint at two organizations. Cynet's investigation found evidence of Microsoft 365 session reuse, indicating authentication token or session hijacking techniques were employed.",
-      "image": "https://hackread.com/wp-content/uploads/2026/12/hackers-it-support-microsoft-teams-sharepoint-files.jpg",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Securing and Governing AI Agents: Predictions CIOs, CISOs, and CAIOs Can’t Ignore",
-      "url": "https://drive.starcio.com/2026/12/securing-and-governing-ai-agents-predictions-cios-cisos-and-caios-cant-ignore/",
-      "source": "Starcio.com",
-      "date": "2026-12-18",
-      "summary": "A compiled set of expert predictions addresses the security and governance of AI agents through 2027, focusing on agent identity, least-privilege access, and accountability frameworks. Key themes include evolving agent identity management, dedicated oversight roles, and defenses against AI manipulation.",
-      "image": "https://i0.wp.com/drive.starcio.com/wp-content/uploads/2026/12/2027-Predictions-Part-1-Securing-and-Governing-AI-Agents.jpg?fit=1600%2C900&ssl=1",
       "importance": 5,
       "paywall": false
     },
@@ -198,9 +268,19 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "US House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions frequently delegated to commercial customers and system integrators.",
+      "summary": "U.S. House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Microsoft Fixes Nearly 1,100 Security Vulnerabilities",
+      "url": "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
+      "source": "Krebs on Security",
+      "date": "2026-11-10",
+      "summary": "Microsoft released a Patch Tuesday update addressing nearly 1,100 security vulnerabilities across Windows and supported software, including 63 critical flaws. The update includes a zero-day vulnerability in Microsoft Outlook, alongside patches from Adobe, Apple, Google, and Mozilla.",
+      "image": null,
+      "importance": 5,
       "paywall": false
     }
   ]
