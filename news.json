@@ -1,25 +1,35 @@
 {
-  "updated": "December 28, 2026 at 11:08 UTC",
+  "updated": "December 29, 2026 at 10:44 UTC",
   "top_stories": [
-    {
-      "title": "AI-driven attack forces Ivanti to shut down its cloud ITSM platform",
-      "url": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
-      "source": "Help Net Security",
-      "date": "2026-12-23",
-      "summary": "Ivanti shut down all commercial cloud environments of its ITSM platform after an AI-driven attack compromised a database containing customer credentials used for integrations with email, login systems, and business applications. Hundreds of customers reported exploitation attempts targeting those stolen credentials, according to Ivanti's security advisory.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2024/09/25140511/ivanti-2-1500.webp",
-      "importance": 9,
-      "paywall": false
-    },
     {
       "title": "Storm-3429 uses AOFs and targets Ivanti integration credentials for Microsoft Graph reconnaissance and mailbox access",
       "url": "https://www.microsoft.com/en-us/security/blog/2026/12/22/storm-3429-aofs-targets-ivanti-integration-credentials-microsoft-graph-reconnaissance-mailbox-access/",
       "source": "Microsoft.com",
       "date": "2026-12-23",
-      "summary": "Threat actor Storm-3429 exploited valid Ivanti-linked application credentials to gain unauthorized access to Microsoft Entra tenants and conduct mailbox reconnaissance via Microsoft Graph. The attack leveraged compromised app secrets tied to Ivanti integrations, enabling identity-based intrusion without traditional credential theft methods.",
+      "summary": "Threat actor Storm-3429 is exploiting valid Ivanti-linked application credentials to gain unauthorized access to Microsoft Entra tenants and conduct mailbox reconnaissance via Microsoft Graph. The attack leverages compromised integration app secrets to bypass authentication controls, with guidance provided on investigation, containment, and recovery steps.",
       "image": "https://www.microsoft.com/en-us/security/blog/wp-content/uploads/2026/03/MS_Actional-Insights_AI-agents.jpg",
       "importance": 9,
       "paywall": true
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "url": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-29",
+      "summary": "CISA has confirmed that a SonicWall authentication bypass vulnerability is being actively exploited in attacks. Federal agencies have been ordered to patch their systems by a specified Thursday deadline.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/18/SonicWall-headpic.jpg",
+      "importance": 8,
+      "paywall": false
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "url": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-29",
+      "summary": "Citrix disclosed a breach of its Endpoint Management cloud service that occurred on Christmas Eve, resulting in the theft of sensitive data. Stolen data includes credentials and API keys, prompting Citrix to urge customers to rotate their credentials.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/10/09/Citrix.jpg",
+      "importance": 8,
+      "paywall": false
     },
     {
       "title": "China-aligned hacking group reportedly deploys agentic AI attacks against chipmakers and government agencies in the US — ARTEX pentesting tool exploits",
@@ -32,11 +42,63 @@
       "paywall": false
     },
     {
+      "title": "Japan suspends some online services after My Number Portal breach",
+      "url": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-28",
+      "summary": "Japan's Digital Agency disclosed a cybersecurity incident involving unauthorized access to the My Number Portal government application systems. The breach potentially exposed data of 300,000 people, prompting suspension of some online services.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/japan.jpg",
+      "importance": 7,
+      "paywall": false
+    }
+  ],
+  "news": [
+    {
+      "title": "Most public safety workers worry about colleagues snooping in sensitive records",
+      "url": "https://www.helpnetsecurity.com/2026/12/29/public-safety-cybersecurity-report/",
+      "source": "Help Net Security",
+      "date": "2026-12-29",
+      "summary": "A Mark43 survey of 472 U.S. public safety workers (police, fire, EMS, 911 staff) found that insider misuse was ranked as the biggest cybersecurity risk by approximately one in five respondents, outranking ransomware. The concern centers on employees with valid logins accessing sensitive records covering victims, witnesses, and suspects without authorization.",
+      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/07/04180217/hands-person-1500.webp",
+      "importance": 5,
+      "paywall": false
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "url": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29",
+      "summary": "A hacker breached Citrix Endpoint Management (CEM), a cloud-based device management service, and exfiltrated customer data. Citrix is urging all CEM customers to rotate every credential configured through the service, as the platform stores secrets and sensitive configuration data used for managing employee devices.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjzItkgrQdMSEi8Js9QP3v69889qLWwy-3pTdSvsnZcwPSPsSzQs11EUaBsDT0v-Ogdx_nSbYSarPjNqQxf7ZyEA5usfZeiNCPaCKSMh_9M7Om4gc3Be8_R5wWJo2MON8lcyTHcJxW9fNxtUmoafNyXY6GjxSLvUiKQb1qYRuOQ6275M-TO5rkuCBlRko/s1600/citrix-hacks.jpg",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "url": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "date": "2026-12-29",
+      "summary": "Attackers compromised Ansible Galaxy and uploaded malicious collections designed to steal GitHub OAuth tokens from users who authenticated via GitHub. The attack specifically targeted OAuth access tokens stored in Galaxy's database, which are created when users sign into the platform using their GitHub accounts.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg8tTLIBMATrBOc_eBCmr0LFH8q8rBmmXfNJDMssmbq55SMiWBGXrHH1Tlh447GdzD5_KDRSGwnQ7Y9ti6Ah7i4rcQqn5ABHJfKC_-2_CSjFRqUyYEH2Hr8OmUPewh5RP2aaOzbp5f23wfgN_t8dKg_-MloIwEmsdiJ3mudw7uxoMrLYhYLXGFugYThFOM/s1600/ansible.png",
+      "importance": 7,
+      "paywall": false
+    },
+    {
+      "title": "Microsoft to disable Exchange Online basic auth by default in January",
+      "url": "https://www.bleepingcomputer.com/news/microsoft/microsoft-will-disable-exchange-online-basic-auth-in-january/",
+      "source": "Bleeping Computer",
+      "date": "2026-12-28",
+      "summary": "Microsoft will begin disabling SMTP basic authentication for Exchange Online by default starting in late January 2027. This change affects authentication methods for email services, pushing organizations toward modern authentication protocols.",
+      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/28/Exchange-Online.jpg",
+      "importance": 6,
+      "paywall": false
+    },
+    {
       "title": "Free open-source scanner finds AWS roles that can make themselves admin",
       "url": "https://www.helpnetsecurity.com/2026/12/28/pathbreak-audit-aws-privilege-escalation/",
       "source": "Help Net Security",
       "date": "2026-12-28",
-      "summary": "Pathbreak has released pathbreak-audit, a free open-source tool that scans AWS IAM roles and users for permissions that could enable privilege escalation. The tool analyzes IAM policies, ranks risky permissions by severity, and suggests least-privilege remediations for each finding.",
+      "summary": "Pathbreak has released pathbreak-audit, a free open-source tool that scans AWS IAM roles and users for permissions that could enable privilege escalation. The tool analyzes IAM policies, ranks risky grants by severity, and recommends least-privilege changes to remediate each finding.",
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/21082808/pathbreak-audit-1500.webp",
       "importance": 7,
       "paywall": false
@@ -50,15 +112,23 @@
       "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/12/07145043/agentic_ai-1-1500.webp",
       "importance": 7,
       "paywall": false
-    }
-  ],
-  "news": [
+    },
+    {
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
+      "url": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
+      "source": "The Hacker News",
+      "date": "2026-12-28",
+      "summary": "Threat actors published nine backdoored versions of the AdalFlow Python library on PyPI over two hours, targeting AI API keys, cloud credentials, and SSH credentials. The malicious versions (1.1.5–1.1.13) included a credential stealer capable of surviving uninstallation, discovered by StepSecurity.",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPfKh3PEynMWNKtqWSwcjWNu1YFrbb0kZbQxl5tAR9CRocBRTPbmMBof6XqfRALBtP0gM5DdrSsLPkOC5cHtzZxG2VCuHoBML_d8xTvn88TOqCmyP7WTLycqvB6TnI5Y3uSGPF1HF5XLLzFpBCoUxFLaZRxMRI6uHzYYLDJzbrAvoCnSkN_8C5CHtNrVAp/s1600/adalflow.jpg",
+      "importance": 5,
+      "paywall": false
+    },
     {
       "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track",
       "url": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
       "source": "The Hacker News",
       "date": "2026-12-25",
-      "summary": "Security researcher Abhinav Agarwal discovered three methods to bypass client certificate authentication in wolfSSL, a TLS library used in servers and embedded devices. All three vulnerabilities have been patched by wolfSSL, though no CVEs were assigned to track the fixes.",
+      "summary": "Security researcher Abhinav Agarwal discovered three methods to bypass client certificate authentication in wolfSSL, a TLS library used in servers and embedded devices. All three vulnerabilities have been patched, though no CVEs were assigned to track the fixes.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
       "importance": 6,
       "paywall": false
@@ -68,7 +138,7 @@
       "url": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "source": "The Hacker News",
       "date": "2026-12-25",
-      "summary": "A leaked signing key from Eclipse Adoptium was used to sign an altered marketplace listing for Eclipse Temurin 17, redirecting a Linux build download URL to an external host for approximately four minutes. The incident involved a compromised bot account and exposure of the project's marketplace signing key alongside other CI credentials.",
+      "summary": "A leaked signing key from Eclipse Adoptium was used to sign an altered Temurin 17 marketplace listing that redirected a Linux build download URL to an external host for approximately four minutes. The incident involved a bot account and a compromised CI signing key, raising supply chain security concerns around the open-source Java development kit.",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhfFRJMEArKDHv7kZ3iJjTHpVjzZYXaPnKIAAdbAuwhzlyH33YxzSnwJgUtiRdk6TYrioTI1YUG7gFx7UL7xPxfIjNaqk35FRG6XFSE_56EICY8Btx43Jn1o0ww6JTeP7AudDQBJJ0t7vvxi02RKj2TC1wlmuCJHGN3_9bAThUbeQ82d1kXYnbtopQQuD0/s1600/temurin17.jpg",
       "importance": 3,
       "paywall": false
@@ -78,19 +148,9 @@
       "url": "https://biztoc.com/x/784eb1554cb80f6f",
       "source": "Biztoc.com",
       "date": "2026-12-25",
-      "summary": "An investor opinion piece suggests hyperscalers like Microsoft and Alphabet may acquire smaller cybersecurity companies including Okta starting around 2027. The analysis points to Microsoft's $76.8 billion and Alphabet's available cash as potential acquisition firepower, with CrowdStrike's recent $43.9 billion security acquisition cited as a precedent.",
+      "summary": "An opinion piece speculates that hyperscalers like Microsoft and Alphabet may acquire smaller cybersecurity companies including Okta starting around 2027, based on comments from investor Rick Heitzman. The article references CrowdStrike's $43.9 billion acquisition as a precedent for consolidation in the security sector.",
       "image": "https://cdn.biztoc.com/784eb1554cb80f6f_s.webp",
-      "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Healthcare has the worst record on identity recovery testing",
-      "url": "https://www.helpnetsecurity.com/2026/12/24/quest-identity-threat-detection/",
-      "source": "Help Net Security",
-      "date": "2026-12-24",
-      "summary": "Quest's State of ITDR 2027 report finds that 65% of organizations struggle to monitor or secure non-human identities, up from 51% the previous year. The report highlights service accounts, API keys, application identities, and AI agents as particularly challenging components of identity infrastructure, with healthcare identified as the weakest sector for identity recovery testing.",
-      "image": "https://img.helpnetsecurity.com/wp-content/uploads/2026/05/14074133/identity-face-1500.webp",
-      "importance": 7,
+      "importance": 5,
       "paywall": false
     },
     {
@@ -98,7 +158,7 @@
       "url": "https://www.digitaljournal.com/article/quantum-computing-is-not-the-only-threat-research-exposes-security-weaknesses-in-enterprise-logins/",
       "source": "Digital Journal",
       "date": "2026-12-24",
-      "summary": "New research analyzing 35 million authentication events has identified cryptographic weaknesses in enterprise application logins that pose current security risks. The findings suggest these vulnerabilities exist independently of quantum computing threats, affecting authentication systems in use today.",
+      "summary": "New research analyzing 35 million authentication events has identified cryptographic weaknesses in enterprise application logins that pose current security risks. The findings indicate these vulnerabilities exist independently of quantum computing threats, affecting enterprise authentication systems today.",
       "image": "https://www.digitaljournal.com/wp-content/uploads/2026/12/20190726_131635-EDIT.jpg",
       "importance": 7,
       "paywall": false
@@ -108,7 +168,7 @@
       "url": "https://www.saastr.com/5-interesting-learnings-from-okta-at-3-3-billion-in-revenue-stock-up-147-109-nrr-and-ai-is-driving-upgrades-before-it-drives-ai-revenue/",
       "source": "Saastr.com",
       "date": "2026-12-24",
-      "summary": "Okta has reached $3.3 billion in revenue with stock up 167%, reporting a 109% net revenue retention rate. The company is seeing AI-driven product upgrades contributing to growth, with AI features accelerating upsells ahead of direct AI revenue generation.",
+      "summary": "Okta has reached $3.3 billion in revenue with stock up 167%, reporting a 109% net revenue retention rate. The company is seeing AI-driven product upgrades contributing to growth, with AI described as a factor in customer expansion ahead of direct AI revenue generation.",
       "image": "https://i0.wp.com/www.saastr.com/wp-content/uploads/2026/12/cybersecurity-stocks-2026-return-scaled.png?fit=1000%2C810&quality=70&ssl=1",
       "importance": 7,
       "paywall": false
@@ -118,7 +178,7 @@
       "url": "https://www.infosecurity-magazine.com/news/demon-cookies-fake-adobe-sign/",
       "source": "Infosecurity Magazine",
       "date": "2026-12-24",
-      "summary": "A phishing kit called \"Demon Cookies\" impersonates Adobe Sign to redirect users to a fake Microsoft 365 login page to steal credentials. The kit includes anti-analysis techniques, checking its own code before presenting the bogus Microsoft authentication page to victims.",
+      "summary": "A phishing kit called \"Demon Cookies\" impersonates Adobe Sign to redirect victims to a fake Microsoft 365 login page for credential harvesting. The kit includes anti-analysis techniques, checking its own code before presenting the bogus Microsoft authentication page to targets.",
       "image": "https://assets.infosecurity-magazine.com/webpage/og/74ce8372-eab1-4055-8703-4d3b22aaf8b7.jpg",
       "importance": 6,
       "paywall": false
@@ -128,19 +188,9 @@
       "url": "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
       "source": "Dark Reading",
       "date": "2026-12-23",
-      "summary": "F5 is acquiring startup Zenity to govern AI agent intent as a security control, taking a different approach from competitors who focus on controlling AI agent permissions. The deal positions AI agent authorization and governance as an emerging IAM-adjacent space, with Zenity's technology focused on managing what AI agents are permitted to do rather than traditional permission-based controls.",
+      "summary": "F5 is acquiring startup Zenity to govern AI agent intent as a security control, positioning itself in the emerging AI agent authorization space. The move contrasts with competitors who have focused on acquiring tools that control AI agent permissions directly.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltd945eed336ba764e/682dca17e1e69c4d0b21f2b8/permissions-Cybrain-AdobeStock.png?width=720&quality=80&disable=upscale",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "source": "The Hacker News",
-      "date": "2026-12-23",
-      "summary": "A critical vulnerability (CVE-2026-155101) in MongoDB Ops Manager allows unauthenticated attackers to reset passwords for any local user account, including the Global Owner admin account. The flaw affects installations with self-registration enabled, which MongoDB describes as the default configuration.",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg",
-      "importance": 7,
       "paywall": false
     },
     {
@@ -148,7 +198,7 @@
       "url": "https://biztoc.com/x/2a229c8ce9a854be",
       "source": "Biztoc.com",
       "date": "2026-12-23",
-      "summary": "An analysis suggests Okta's stock may be 19% overvalued despite investor interest in cybersecurity and identity management. The article focuses on share price valuation relative to expected cash generation rather than Okta's IAM products or services.",
+      "summary": "An analysis suggests Okta's stock may be 19% overvalued despite gains driven by investor interest in cybersecurity and identity in an AI-focused environment. The article centers on Okta's share price versus expected cash generation rather than product, technology, or operational developments.",
       "image": "https://cdn.biztoc.com/2a229c8ce9a854be_s.webp",
       "importance": 3,
       "paywall": false
@@ -158,7 +208,7 @@
       "url": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
       "source": "Dark Reading",
       "date": "2026-12-22",
-      "summary": "An identity security analysis outlines four predictions for 2027, covering agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation. The piece offers forward-looking assessments and recommendations across key IAM domains including identity governance and administration.",
+      "summary": "An identity security forecast outlines four predictions for 2027, covering agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation. The article provides recommendations alongside each prediction targeting IAM professionals planning strategy for the coming years.",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt062a1d97205571d8/6b2aee5fbe7fd4333875091f/fortune_cookie_easyBuy4You_Getty.jpg?width=720&quality=80&disable=upscale",
       "importance": 6,
       "paywall": false
@@ -168,29 +218,9 @@
       "url": "https://www.forrester.com/blogs/nspm-19-find-every-endpoint-in-30-days-good-luck-with-that/",
       "source": "Forrester.com",
       "date": "2026-12-22",
-      "summary": "The White House released NSPM-19 on December 11, directing federal agencies to identify all externally connected IT and OT assets within 30 days and implement appropriate security controls. The directive has direct implications for federal access management and endpoint visibility, core components of zero trust architecture compliance.",
+      "summary": "The White House released NSPM-19 on December 11, directing federal agencies to identify all externally connected IT and OT assets within 30 days and implement appropriate security controls. The memorandum requires agencies to assess risks and vulnerabilities across their attack surface, which has direct implications for access management and endpoint visibility in federal environments.",
       "image": "https://go.forrester.com/wp-content/uploads/2026/12/NSPM-19-Find-Every-Endpoint-in-30-Days.-Good-Luck-With-That-scaled.jpg",
       "importance": 6,
-      "paywall": false
-    },
-    {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "url": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "date": "2026-12-22",
-      "summary": "Dicker Data, a major Australian technology distributor, confirmed hackers breached its Microsoft Cloud Solution Provider (CSP) management environments and accessed multiple customer tenancies. The attack targeted CSP management infrastructure, which provides privileged administrative access to customer Microsoft cloud environments.",
-      "image": "https://www.bleepstatic.com/content/hl-images/2026/12/22/DickerData.jpg",
-      "importance": 7,
-      "paywall": false
-    },
-    {
-      "title": "Apache Syncope 4.2.0 / 4.1.5: 24 CVEs fixed (combined announcement)",
-      "url": "https://seclists.org/oss-sec/2026/q4/1275",
-      "source": "Seclists.org",
-      "date": "2026-12-22",
-      "summary": "Apache Syncope released versions 4.2.0 and 4.1.5 on December 18, 2026, fixing 24 CVEs across affected versions. The vulnerabilities impact Apache Syncope 3.0.0-M0 through 3.0.16 and 4.0.0-M0 and later versions.",
-      "image": "https://seclists.org/images/oss-sec-img.png",
-      "importance": 7,
       "paywall": false
     },
     {
@@ -208,7 +238,7 @@
       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
       "date": "2026-12-02",
-      "summary": "U.S. lawmakers in the House and Senate are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of more than two dozen ID verification kiosk vendors found that many do not publish image handling and retention policies, with those decisions often delegated to commercial customers and system integrators.",
+      "summary": "U.S. House and Senate lawmakers are investigating data security and privacy practices at ID verification companies following a breach at IDScan.net that exposed digital scans of over 153 million driver's licenses. A separate study of ID verification kiosk vendors found many lack published policies on image handling and retention, with those decisions often delegated to commercial customers and system integrators.",
       "image": null,
       "importance": 7,
       "paywall": false
